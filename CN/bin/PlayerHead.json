@@ -130,27 +130,6 @@
     "TrQty": 20000,
     "Icon": "Icon/PlayerHead/playerhead_130013_XXL"
   },
-  "1300141": {
-    "Id": 1300141,
-    "HeadType": 4,
-    "Desc": "PlayerHead.1300141.1",
-    "IsShow": true,
-    "GenderGroup": 130014,
-    "TrId": 1,
-    "TrQty": 20000,
-    "Icon": "Icon/PlayerHead/playerhead_130014_FP_XXL"
-  },
-  "1300142": {
-    "Id": 1300142,
-    "HeadType": 4,
-    "Desc": "PlayerHead.1300142.1",
-    "IsShow": true,
-    "Gender": true,
-    "GenderGroup": 130014,
-    "TrId": 1,
-    "TrQty": 20000,
-    "Icon": "Icon/PlayerHead/playerhead_130014_MP_XXL"
-  },
   "1310011": {
     "Id": 1310011,
     "HeadType": 4,
@@ -171,6 +150,27 @@
     "TrId": 1,
     "TrQty": 20000,
     "Icon": "Icon/PlayerHead/playerhead_131001_MP_XXL"
+  },
+  "1300141": {
+    "Id": 1300141,
+    "HeadType": 4,
+    "Desc": "PlayerHead.1300141.1",
+    "IsShow": true,
+    "GenderGroup": 130014,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/PlayerHead/playerhead_130014_FP_XXL"
+  },
+  "1300142": {
+    "Id": 1300142,
+    "HeadType": 4,
+    "Desc": "PlayerHead.1300142.1",
+    "IsShow": true,
+    "Gender": true,
+    "GenderGroup": 130014,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/PlayerHead/playerhead_130014_MP_XXL"
   },
   "10301": {
     "Id": 10301,
@@ -1215,6 +1215,24 @@
     "UnlockChar": 162,
     "UnlockSkin": 16202,
     "Icon": "Icon/Head/head_16202_XXL"
+  },
+  "12101": {
+    "Id": 12101,
+    "HeadType": 3,
+    "Desc": "PlayerHead.12101.1",
+    "IsShow": true,
+    "UnlockChar": 121,
+    "UnlockSkin": 12101,
+    "Icon": "Icon/Head/head_12101_XXL"
+  },
+  "12102": {
+    "Id": 12102,
+    "HeadType": 3,
+    "Desc": "PlayerHead.12102.1",
+    "IsShow": true,
+    "UnlockChar": 121,
+    "UnlockSkin": 12102,
+    "Icon": "Icon/Head/head_12102_XXL"
   },
   "16101": {
     "Id": 16101,

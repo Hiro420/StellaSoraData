@@ -594,6 +594,15 @@
     "SubRes": "Icon/HonorTitle/HonorTitle_116018_S",
     "BGType": 2
   },
+  "116019": {
+    "Id": 116019,
+    "Name": "Honor.116019.1",
+    "Type": 1,
+    "TabType": 3,
+    "MainRes": "Icon/HonorTitle/HonorTitle_116019_L_lang",
+    "SubRes": "Icon/HonorTitle/HonorTitle_116019_S",
+    "BGType": 2
+  },
   "117001": {
     "Id": 117001,
     "Name": "Honor.117001.1",
@@ -1446,6 +1455,18 @@
     "SubRes": "Icon/HonorTitle/HonorTitle_Affinity_120_S",
     "BGType": 1
   },
+  "112121": {
+    "Id": 112121,
+    "Name": "Honor.112121.1",
+    "Type": 2,
+    "TabType": 2,
+    "Params": [
+      121
+    ],
+    "MainRes": "Icon/HonorTitle/HonorTitle_Affinity_121_L_lang",
+    "SubRes": "Icon/HonorTitle/HonorTitle_Affinity_121_S",
+    "BGType": 1
+  },
   "112123": {
     "Id": 112123,
     "Name": "Honor.112123.1",
@@ -1789,6 +1810,15 @@
     "TabType": 1,
     "MainRes": "Icon/HonorTitle/HonorTitle_140001_L_lang",
     "SubRes": "Icon/HonorTitle/HonorTitle_140001_S",
+    "BGType": 2
+  },
+  "113011": {
+    "Id": 113011,
+    "Name": "Honor.113011.1",
+    "Type": 1,
+    "TabType": 3,
+    "MainRes": "Icon/HonorTitle/HonorTitle_113011_L_lang",
+    "SubRes": "Icon/HonorTitle/HonorTitle_113011_S",
     "BGType": 2
   }
 }

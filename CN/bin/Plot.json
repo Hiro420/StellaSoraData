@@ -1573,5 +1573,40 @@
     "UnlockAffinityLevel": 10,
     "Rewards": "{\"2\":30}",
     "PicSource": "Icon/MapEpisode/ep_character_16003"
+  },
+  "12101": {
+    "Id": 12101,
+    "Char": 121,
+    "Name": "Plot.12101.1",
+    "Desc": "Plot.12101.2",
+    "AvgId": "CG_121_01",
+    "PlotType": 1,
+    "UnlockAffinityLevel": 1,
+    "Rewards": "{\"2\":30}",
+    "PicSource": "Icon/MapEpisode/ep_character_12101"
+  },
+  "12102": {
+    "Id": 12102,
+    "Char": 121,
+    "Name": "Plot.12102.1",
+    "Desc": "Plot.12102.2",
+    "AvgId": "CG_121_02",
+    "PlotType": 1,
+    "PrePlot": 12101,
+    "UnlockAffinityLevel": 5,
+    "Rewards": "{\"2\":30}",
+    "PicSource": "Icon/MapEpisode/ep_character_12102"
+  },
+  "12103": {
+    "Id": 12103,
+    "Char": 121,
+    "Name": "Plot.12103.1",
+    "Desc": "Plot.12103.2",
+    "AvgId": "CG_121_03",
+    "PlotType": 1,
+    "PrePlot": 12102,
+    "UnlockAffinityLevel": 10,
+    "Rewards": "{\"2\":30}",
+    "PicSource": "Icon/MapEpisode/ep_character_12103"
   }
 }

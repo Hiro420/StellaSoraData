@@ -502,6 +502,16 @@
     "Desc": "MailTemplate.4020.3",
     "Type": 1
   },
+  "4027": {
+    "Id": 4027,
+    "Explanation": "活动结束补偿邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.4027.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.4027.2",
+    "Desc": "MailTemplate.4027.3",
+    "Type": 1
+  },
   "5001": {
     "Id": 5001,
     "Explanation": "问卷调查奖励邮件",
@@ -1180,6 +1190,36 @@
     "LetterPaper": "background2",
     "Subject": "MailTemplate.11303.2",
     "Desc": "MailTemplate.11303.3",
+    "Type": 1
+  },
+  "11401": {
+    "Id": 11401,
+    "Explanation": "百花缭乱，甜酿飘香 活动结束倒计时邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.11401.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.11401.2",
+    "Desc": "MailTemplate.11401.3",
+    "Type": 1
+  },
+  "11402": {
+    "Id": 11402,
+    "Explanation": "百花缭乱，甜酿飘香 活动结束货币转换邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.11402.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.11402.2",
+    "Desc": "MailTemplate.11402.3",
+    "Type": 1
+  },
+  "11403": {
+    "Id": 11403,
+    "Explanation": "百花缭乱，甜酿飘香 活动任务结束未领取邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.11403.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.11403.2",
+    "Desc": "MailTemplate.11403.3",
     "Type": 1
   }
 }

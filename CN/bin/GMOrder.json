@@ -66,130 +66,138 @@
     "Order": "resetInfinityTower"
   },
   "17": {
-    "Order": "addEquipment",
+    "Order": "infinityTowerSeasonComplete",
     "ParamCount": 3
   },
   "18": {
-    "Order": "resetDailyAgent"
+    "Order": "infinityTowerSeasonReset",
+    "ParamCount": 3
   },
   "19": {
-    "Order": "resetWeeklyAgent"
+    "Order": "addEquipment",
+    "ParamCount": 3
   },
   "20": {
+    "Order": "resetDailyAgent"
+  },
+  "21": {
+    "Order": "resetWeeklyAgent"
+  },
+  "22": {
     "Order": "towerGrowthResetNode",
     "ParamCount": 1
   },
-  "21": {
+  "23": {
     "Order": "towerGrowthUnlockGroup",
     "ParamCount": 1
   },
-  "22": {
+  "24": {
     "Order": "towerGrowthUnlockNode",
     "ParamCount": 1
   },
-  "23": {
+  "25": {
     "Order": "towerGrowthResetGroup",
     "ParamCount": 1
   },
-  "24": {
+  "26": {
     "Order": "characterReadPlot",
     "ParamCount": 1
   },
-  "25": {
+  "27": {
     "Order": "setDisc",
     "ParamCount": 4
   },
-  "26": {
+  "28": {
     "Order": "setWorldClassLv",
     "ParamCount": 1
   },
-  "27": {
+  "29": {
     "Order": "worldClassCompleteQuest"
   },
-  "28": {
+  "30": {
     "Order": "stSubNoteSkillInfo"
   },
-  "29": {
+  "31": {
     "Order": "refreshAgent"
   },
-  "30": {
+  "32": {
     "Order": "clearAllSkillInstance"
   },
-  "31": {
+  "33": {
     "Order": "chatDisplay",
     "ParamCount": 1
   },
-  "32": {
+  "34": {
     "Order": "periodicActivityOpenStatusSet",
     "ParamCount": 2
   },
-  "33": {
+  "35": {
     "Order": "periodicQuestComplete",
     "ParamCount": 2
   },
-  "34": {
+  "36": {
     "Order": "skipPrologue"
   },
-  "35": {
+  "37": {
     "Order": "addFriend"
   },
-  "36": {
+  "38": {
     "Order": "clearAllActivityBreakoutLevels"
   },
-  "37": {
+  "39": {
     "Order": "changeTrekkerVersusLevelExp",
     "ParamCount": 3
   },
-  "38": {
+  "40": {
     "Order": "clearAllActivityIceCreamLevels"
   },
-  "39": {
+  "41": {
     "Order": "sdAddBuffCard",
     "ParamCount": 1
   },
-  "40": {
+  "42": {
     "Order": "sdAddChess",
     "ParamCount": 3
   },
-  "41": {
+  "43": {
     "Order": "sdAddCoin",
     "ParamCount": 1
   },
-  "42": {
+  "44": {
     "Order": "sdChangeHp",
     "ParamCount": 1
   },
-  "43": {
+  "45": {
     "Order": "sdChangeShopInfo",
     "ParamCount": 2
   },
-  "44": {
+  "46": {
     "Order": "sdDataSave"
   },
-  "45": {
+  "47": {
     "Order": "sdResetRewardLevel"
   },
-  "46": {
+  "48": {
     "Order": "sdSetGradeChallengeId",
     "ParamCount": 1
   },
-  "47": {
+  "49": {
     "Order": "sdSetRewardLevelAndExp",
     "ParamCount": 2
   },
-  "48": {
+  "50": {
     "Order": "sdSkipNode",
     "ParamCount": 1
   },
-  "49": {
+  "51": {
     "Order": "activityReturneeQuestComplete",
     "ParamCount": 1
   },
-  "50": {
+  "52": {
     "Order": "activityReturneeSetQuestPoint",
     "ParamCount": 1
   },
-  "51": {
+  "53": {
     "Order": "setActivityReturneeOpen",
     "ParamCount": 2
   }
