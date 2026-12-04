@@ -9,28 +9,6 @@
     "Model_SD": "Actor_SD/NPC/910101/910101_Actor",
     "Icon": "Icon/Head/head_9101"
   },
-  "910201": {
-    "Id": 910201,
-    "RoleType": 2,
-    "Model_SD": "Actor_SD/NPC/910201/910201",
-    "UnlockChar": 910200,
-    "TrId": 1,
-    "TrQty": 20000
-  },
-  "910002": {
-    "Id": 910002,
-    "Model_SD": "Actor_SD/NPC/910001/910001_Actor",
-    "UnlockChar": 910000,
-    "TrId": 1,
-    "TrQty": 20000
-  },
-  "910102": {
-    "Id": 910102,
-    "Model_SD": "Actor_SD/NPC/910101/910101",
-    "UnlockChar": 910100,
-    "TrId": 1,
-    "TrQty": 20000
-  },
   "10301": {
     "Id": 10301,
     "RoleType": 1,
@@ -58,6 +36,13 @@
     "Model_SD": "Actor_SD/Character/11201/11201_Actor",
     "UnlockChar": 112,
     "Icon": "Icon/Head/head_11201"
+  },
+  "12101": {
+    "Id": 12101,
+    "RoleType": 1,
+    "Model_SD": "Actor_SD/Character/12101/12101_Actor",
+    "UnlockChar": 121,
+    "Icon": "Icon/Head/head_12101"
   },
   "13301": {
     "Id": 13301,

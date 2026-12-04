@@ -377,6 +377,25 @@
     "EndType": 2,
     "EndTime": "2026-11-03T04:00:00+08:00"
   },
+  "24": {
+    "Id": 24,
+    "SortId": 24,
+    "PopUpType": 3,
+    "PopUpRes": "UI/MallPkgPopup/Popup_19",
+    "ScriptName": "OwnPopUp.MallPkgPopupCtrl",
+    "ScriptParams": "[\"pack.20_res\", \"pack.20_gift\", \"pack.20_disc_l\", \"pack.20_role_l\"]",
+    "PopRefreshType": 3,
+    "PopJumpType": 3,
+    "JumpToParams": 18,
+    "StartCondType": 71,
+    "StartCondParams": [
+      2
+    ],
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-22T10:59:59+08:00"
+  },
   "1000": {
     "Id": 1000,
     "SortId": 1000,
@@ -610,6 +629,16 @@
     "PopRefreshType": 2,
     "PopJumpType": 2
   },
+  "1023": {
+    "Id": 1023,
+    "SortId": 1023,
+    "PopUpType": 2,
+    "ActivityId": 10114,
+    "PopUpRes": "UI_Activity/10114/PopUp",
+    "ScriptName": "ActivityPopUp.ActivityMapleLeaf_10114PopUpCtrl",
+    "PopRefreshType": 2,
+    "PopJumpType": 2
+  },
   "2005": {
     "Id": 2005,
     "SortId": 2005,
@@ -827,6 +856,16 @@
     "SortId": 3011,
     "PopUpType": 1,
     "ActivityId": 103007,
+    "PopUpRes": "UI_Activity/_103001/PopUp",
+    "ScriptName": "ActivityPopUp.ActivityDoubleDrop_103001PopUpCtrl",
+    "PopRefreshType": 2,
+    "PopJumpType": 2
+  },
+  "2025": {
+    "Id": 2025,
+    "SortId": 3011,
+    "PopUpType": 1,
+    "ActivityId": 103008,
     "PopUpRes": "UI_Activity/_103001/PopUp",
     "ScriptName": "ActivityPopUp.ActivityDoubleDrop_103001PopUpCtrl",
     "PopRefreshType": 2,

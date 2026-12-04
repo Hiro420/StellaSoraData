@@ -69,6 +69,16 @@
     "ModelScale": 16000,
     "ColliderScale": 10000
   },
+  "1000108": {
+    "Id": 1000108,
+    "MonsterManual": 1000111,
+    "Model": "Actor/Monster/10001TuBoShu/10001TuBoShu_Actor",
+    "RunAnimationSpd": 15000,
+    "WalkAnimationSpd": 15000,
+    "BarHeight": 8000,
+    "ModelScale": 14000,
+    "ColliderScale": 10000
+  },
   "1000199": {
     "Id": 1000199,
     "MonsterManual": 1000100,
@@ -250,7 +260,7 @@
   },
   "1001001": {
     "Id": 1001001,
-    "MonsterManual": 1001061,
+    "MonsterManual": 1001066,
     "Model": "Actor/Monster/10010BanShenShu/10010BanShenShu_Actor",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 60000,
@@ -1697,6 +1707,7 @@
   },
   "1101101": {
     "Id": 1101101,
+    "MonsterManual": 1101100,
     "Model": "Actor/Monster/11011ZhongYeJingYing/11011ZhongYeJingYing_Actor",
     "RunAnimationSpd": 15000,
     "WalkAnimationSpd": 10000,
@@ -6165,6 +6176,16 @@
     "BarHeight": 8000,
     "ModelScale": 13000,
     "ColliderScale": 10000,
+    "ForbiddenBehitRot": true
+  },
+  "3200101": {
+    "Id": 3200101,
+    "Model": "Actor/Monster/99900EmptyMonster/99900EmptyMonster_Actor",
+    "RunAnimationSpd": 35000,
+    "WalkAnimationSpd": 15000,
+    "BarHeight": 8000,
+    "ModelScale": 10000,
+    "ColliderScale": 5000,
     "ForbiddenBehitRot": true
   },
   "11601111": {

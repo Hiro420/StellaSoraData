@@ -61,5 +61,15 @@
     "DigConsumeItemId": 120006,
     "ConfigMaxLayer": 20,
     "GridListPrefab": "Cell1"
+  },
+  "400019": {
+    "Id": 400019,
+    "UseType": 2,
+    "UIAssets": "ActivityMining_1",
+    "CtrlName": "ActivityMiningCtrl",
+    "Desc": "MiningControl.400019.1",
+    "DigConsumeItemId": 120007,
+    "ConfigMaxLayer": 20,
+    "GridListPrefab": "Cell1"
   }
 }

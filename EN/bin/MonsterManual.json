@@ -245,7 +245,7 @@
     "Name": "MonsterManual.1000300.1",
     "Desc": "MonsterManual.1000300.2",
     "SkillDesc": "MonsterManual.1000300.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -262,7 +262,7 @@
     ],
     "Desc": "MonsterManual.1000311.2",
     "SkillDesc": "MonsterManual.1000311.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -279,7 +279,7 @@
     ],
     "Desc": "MonsterManual.1000321.2",
     "SkillDesc": "MonsterManual.1000321.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -296,7 +296,7 @@
     ],
     "Desc": "MonsterManual.1000331.2",
     "SkillDesc": "MonsterManual.1000331.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -313,7 +313,7 @@
     ],
     "Desc": "MonsterManual.1000341.2",
     "SkillDesc": "MonsterManual.1000341.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -330,7 +330,7 @@
     ],
     "Desc": "MonsterManual.1000351.2",
     "SkillDesc": "MonsterManual.1000351.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -347,7 +347,7 @@
     ],
     "Desc": "MonsterManual.1000361.2",
     "SkillDesc": "MonsterManual.1000361.3",
-    "EpicLv": 4,
+    "EpicLv": 3,
     "HP": 1,
     "ATK": 2,
     "DEF": 1
@@ -6000,6 +6000,17 @@
     "EpicLv": 2,
     "HP": 1,
     "ATK": 1,
+    "DEF": 2
+  },
+  "1101100": {
+    "Id": 1101100,
+    "Icon": "Icon/Monster/monsterhead_11011ZhongYeJingYing_Com_L",
+    "Name": "MonsterManual.1101100.1",
+    "Desc": "MonsterManual.1101100.2",
+    "SkillDesc": "MonsterManual.1101100.3",
+    "EpicLv": 4,
+    "HP": 2,
+    "ATK": 2,
     "DEF": 2
   }
 }

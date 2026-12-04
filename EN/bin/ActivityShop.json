@@ -202,5 +202,18 @@
     "CurrencyItemId": 73118,
     "ExchangeItemId": 1,
     "Rate": 300.0
+  },
+  "1020": {
+    "Id": 1020,
+    "Name": "ActivityShop.1020.1",
+    "Sequence": 1,
+    "CurrencyItemId": 73119,
+    "ExchangeItemId": 1,
+    "Rate": 300.0,
+    "OtherExchangeItem1": [
+      120007,
+      1,
+      200000
+    ]
   }
 }

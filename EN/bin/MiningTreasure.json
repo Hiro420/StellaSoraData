@@ -758,5 +758,130 @@
     "MiningItemType": 4,
     "MiningItemRarity": 1,
     "Score": 120
+  },
+  "1701": {
+    "Id": 1701,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_01",
+    "Name": "MiningTreasure.1701.1",
+    "Des": "MiningTreasure.1701.2",
+    "MiningItemType": 1,
+    "MiningItemRarity": 2,
+    "Score": 80
+  },
+  "1702": {
+    "Id": 1702,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_02",
+    "SelfRotate": 45,
+    "Name": "MiningTreasure.1702.1",
+    "Des": "MiningTreasure.1702.2",
+    "MiningItemType": 1,
+    "MiningItemRarity": 2,
+    "Score": 100
+  },
+  "1703": {
+    "Id": 1703,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_03",
+    "Name": "MiningTreasure.1703.1",
+    "Des": "MiningTreasure.1703.2",
+    "MiningItemType": 1,
+    "MiningItemRarity": 1,
+    "Score": 120
+  },
+  "2701": {
+    "Id": 2701,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_04",
+    "Name": "MiningTreasure.2701.1",
+    "Des": "MiningTreasure.2701.2",
+    "MiningItemType": 2,
+    "MiningItemRarity": 2,
+    "Score": 80
+  },
+  "2702": {
+    "Id": 2702,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_05",
+    "SelfRotate": 45,
+    "Name": "MiningTreasure.2702.1",
+    "Des": "MiningTreasure.2702.2",
+    "MiningItemType": 2,
+    "MiningItemRarity": 2,
+    "Score": 100
+  },
+  "2703": {
+    "Id": 2703,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_06",
+    "Name": "MiningTreasure.2703.1",
+    "Des": "MiningTreasure.2703.2",
+    "MiningItemType": 2,
+    "MiningItemRarity": 1,
+    "Score": 120
+  },
+  "3701": {
+    "Id": 3701,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_07",
+    "SelfRotate": 45,
+    "Name": "MiningTreasure.3701.1",
+    "Des": "MiningTreasure.3701.2",
+    "MiningItemType": 3,
+    "MiningItemRarity": 2,
+    "Score": 80
+  },
+  "3702": {
+    "Id": 3702,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_08",
+    "SelfRotate": 45,
+    "Name": "MiningTreasure.3702.1",
+    "Des": "MiningTreasure.3702.2",
+    "MiningItemType": 3,
+    "MiningItemRarity": 2,
+    "Score": 100
+  },
+  "3703": {
+    "Id": 3703,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_09",
+    "SelfRotate": 45,
+    "Name": "MiningTreasure.3703.1",
+    "Des": "MiningTreasure.3703.2",
+    "MiningItemType": 3,
+    "MiningItemRarity": 1,
+    "Score": 120
+  },
+  "4701": {
+    "Id": 4701,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_10",
+    "Name": "MiningTreasure.4701.1",
+    "Des": "MiningTreasure.4701.2",
+    "MiningItemType": 4,
+    "MiningItemRarity": 2,
+    "Score": 80
+  },
+  "4702": {
+    "Id": 4702,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_11",
+    "Name": "MiningTreasure.4702.1",
+    "Des": "MiningTreasure.4702.2",
+    "MiningItemType": 4,
+    "MiningItemRarity": 2,
+    "Score": 100
+  },
+  "4703": {
+    "Id": 4703,
+    "ActivityId": 400019,
+    "Icon": "UI_Activity/_400019/SpriteAtlas/Item/MiningItem_12",
+    "Name": "MiningTreasure.4703.1",
+    "Des": "MiningTreasure.4703.2",
+    "MiningItemType": 4,
+    "MiningItemRarity": 1,
+    "Score": 120
   }
 }

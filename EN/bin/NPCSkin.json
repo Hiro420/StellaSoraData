@@ -796,5 +796,19 @@
     "L2D": "Actor2D/Character/16101/16101_L.prefab",
     "InteractiveAction": true,
     "InteractiveActionId": 10003
+  },
+  "812101": {
+    "Id": 812101,
+    "IsShow": true,
+    "CharId": 8121,
+    "Type": 1,
+    "SourceDesc": 1,
+    "ModelScale": 10000,
+    "Model": "Actor/Character/12101/12101_Actor",
+    "Portrait": "Actor2D/Character/12101/12101_a.spriteatlas",
+    "Offset": "Actor2D/Character/12101/12101.asset",
+    "L2D": "Actor2D/Character/12101/12101_L.prefab",
+    "InteractiveAction": true,
+    "InteractiveActionId": 10003
   }
 }

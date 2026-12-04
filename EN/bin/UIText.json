@@ -19,6 +19,10 @@
     "Id": "FireMark_Trigger_Effect_05",
     "Text": "UIText.FireMark_Trigger_Effect_05.1"
   },
+  "FireMark_Trigger_Effect_06": {
+    "Id": "FireMark_Trigger_Effect_06",
+    "Text": "UIText.FireMark_Trigger_Effect_06.1"
+  },
   "WaterMark_Trigger_Effect_01": {
     "Id": "WaterMark_Trigger_Effect_01",
     "Text": "UIText.WaterMark_Trigger_Effect_01.1"
@@ -1802,6 +1806,154 @@
   "Infinity_Clear": {
     "Id": "Infinity_Clear",
     "Text": "UIText.Infinity_Clear.1"
+  },
+  "Infinity_New_Record": {
+    "Id": "Infinity_New_Record",
+    "Text": "UIText.Infinity_New_Record.1"
+  },
+  "Infinity_SeasonLevel_Lv": {
+    "Id": "Infinity_SeasonLevel_Lv",
+    "Text": "UIText.Infinity_SeasonLevel_Lv.1"
+  },
+  "Infinity_SeasonLevel_PlusTitle1": {
+    "Id": "Infinity_SeasonLevel_PlusTitle1",
+    "Text": "UIText.Infinity_SeasonLevel_PlusTitle1.1"
+  },
+  "Infinity_SeasonLevel_PlusTitle2": {
+    "Id": "Infinity_SeasonLevel_PlusTitle2",
+    "Text": "UIText.Infinity_SeasonLevel_PlusTitle2.1"
+  },
+  "Infinity_SeasonLevel_PlusTitle3": {
+    "Id": "Infinity_SeasonLevel_PlusTitle3",
+    "Text": "UIText.Infinity_SeasonLevel_PlusTitle3.1"
+  },
+  "Infinity_SeasonLevel_PlusTitle4": {
+    "Id": "Infinity_SeasonLevel_PlusTitle4",
+    "Text": "UIText.Infinity_SeasonLevel_PlusTitle4.1"
+  },
+  "Infinity_SeasonLevel_LevelTime": {
+    "Id": "Infinity_SeasonLevel_LevelTime",
+    "Text": "UIText.Infinity_SeasonLevel_LevelTime.1"
+  },
+  "Infinity_SeasonLevel_BtnEnd": {
+    "Id": "Infinity_SeasonLevel_BtnEnd",
+    "Text": "UIText.Infinity_SeasonLevel_BtnEnd.1"
+  },
+  "Infinity_SeasonLevel_NextLevel": {
+    "Id": "Infinity_SeasonLevel_NextLevel",
+    "Text": "UIText.Infinity_SeasonLevel_NextLevel.1"
+  },
+  "Infinity_SeasonLevel_TotalScore": {
+    "Id": "Infinity_SeasonLevel_TotalScore",
+    "Text": "UIText.Infinity_SeasonLevel_TotalScore.1"
+  },
+  "Infinity_SeasonLevel_Point": {
+    "Id": "Infinity_SeasonLevel_Point",
+    "Text": "UIText.Infinity_SeasonLevel_Point.1"
+  },
+  "Infinity_SeasonLevel_PointEmpty": {
+    "Id": "Infinity_SeasonLevel_PointEmpty",
+    "Text": "UIText.Infinity_SeasonLevel_PointEmpty.1"
+  },
+  "Infinity_SeasonLevel_Multiplier": {
+    "Id": "Infinity_SeasonLevel_Multiplier",
+    "Text": "UIText.Infinity_SeasonLevel_Multiplier.1"
+  },
+  "InfinityTower_SeasonNew": {
+    "Id": "InfinityTower_SeasonNew",
+    "Text": "UIText.InfinityTower_SeasonNew.1"
+  },
+  "InfinityTower_SeasonLock": {
+    "Id": "InfinityTower_SeasonLock",
+    "Text": "UIText.InfinityTower_SeasonLock.1"
+  },
+  "InfinityTower_SeasonNow": {
+    "Id": "InfinityTower_SeasonNow",
+    "Text": "UIText.InfinityTower_SeasonNow.1"
+  },
+  "InfinityTower_Season_BossPointNone": {
+    "Id": "InfinityTower_Season_BossPointNone",
+    "Text": "UIText.InfinityTower_Season_BossPointNone.1"
+  },
+  "InfinityTower_Season_HighScore": {
+    "Id": "InfinityTower_Season_HighScore",
+    "Text": "UIText.InfinityTower_Season_HighScore.1"
+  },
+  "InfinityTower_Season_UseTime": {
+    "Id": "InfinityTower_Season_UseTime",
+    "Text": "UIText.InfinityTower_Season_UseTime.1"
+  },
+  "InfinityTower_Season_MonsterInfo": {
+    "Id": "InfinityTower_Season_MonsterInfo",
+    "Text": "UIText.InfinityTower_Season_MonsterInfo.1"
+  },
+  "InfinityTower_Season_LockChar": {
+    "Id": "InfinityTower_Season_LockChar",
+    "Text": "UIText.InfinityTower_Season_LockChar.1"
+  },
+  "InfinityTower_Season_Reward": {
+    "Id": "InfinityTower_Season_Reward",
+    "Text": "UIText.InfinityTower_Season_Reward.1"
+  },
+  "InfinityTower_Season_SeasonReward": {
+    "Id": "InfinityTower_Season_SeasonReward",
+    "Text": "UIText.InfinityTower_Season_SeasonReward.1"
+  },
+  "InfinityTower_Season_RewardStarTotal": {
+    "Id": "InfinityTower_Season_RewardStarTotal",
+    "Text": "UIText.InfinityTower_Season_RewardStarTotal.1"
+  },
+  "InfinityTower_Season_RewardOneKey": {
+    "Id": "InfinityTower_Season_RewardOneKey",
+    "Text": "UIText.InfinityTower_Season_RewardOneKey.1"
+  },
+  "InfinityTower_Season_GetStar": {
+    "Id": "InfinityTower_Season_GetStar",
+    "Text": "UIText.InfinityTower_Season_GetStar.1"
+  },
+  "InfinityTower_ReplaceTitle": {
+    "Id": "InfinityTower_ReplaceTitle",
+    "Text": "UIText.InfinityTower_ReplaceTitle.1"
+  },
+  "InfinityTower_ReplaceOtherLvTips": {
+    "Id": "InfinityTower_ReplaceOtherLvTips",
+    "Text": "UIText.InfinityTower_ReplaceOtherLvTips.1"
+  },
+  "InfinityTower_Btn_Confirm": {
+    "Id": "InfinityTower_Btn_Confirm",
+    "Text": "UIText.InfinityTower_Btn_Confirm.1"
+  },
+  "InfinityTower_Btn_Cancel": {
+    "Id": "InfinityTower_Btn_Cancel",
+    "Text": "UIText.InfinityTower_Btn_Cancel.1"
+  },
+  "InfinityTower_Season_HighPoint": {
+    "Id": "InfinityTower_Season_HighPoint",
+    "Text": "UIText.InfinityTower_Season_HighPoint.1"
+  },
+  "Infinity_SeasonLevel_Evaluate": {
+    "Id": "Infinity_SeasonLevel_Evaluate",
+    "Text": "UIText.Infinity_SeasonLevel_Evaluate.1"
+  },
+  "InfinityTower_Season_RatingCond": {
+    "Id": "InfinityTower_Season_RatingCond",
+    "Text": "UIText.InfinityTower_Season_RatingCond.1"
+  },
+  "InfinityTower_Season_Select": {
+    "Id": "InfinityTower_Season_Select",
+    "Text": "UIText.InfinityTower_Season_Select.1"
+  },
+  "InfinityTower_Season_Not_Unlock": {
+    "Id": "InfinityTower_Season_Not_Unlock",
+    "Text": "UIText.InfinityTower_Season_Not_Unlock.1"
+  },
+  "InfinityTower_Season_HotIncrease": {
+    "Id": "InfinityTower_Season_HotIncrease",
+    "Text": "UIText.InfinityTower_Season_HotIncrease.1"
+  },
+  "InfinityTower_Season_RatingCondTitle": {
+    "Id": "InfinityTower_Season_RatingCondTitle",
+    "Text": "UIText.InfinityTower_Season_RatingCondTitle.1"
   },
   "WuYu_Perfume_Player": {
     "Id": "WuYu_Perfume_Player",
@@ -4871,6 +5023,14 @@
     "Id": "Reengagement_BuildInvalid",
     "Text": "UIText.Reengagement_BuildInvalid.1"
   },
+  "FastAdvance_NoneMat": {
+    "Id": "FastAdvance_NoneMat",
+    "Text": "UIText.FastAdvance_NoneMat.1"
+  },
+  "FastAdvance_CoinNotEnough": {
+    "Id": "FastAdvance_CoinNotEnough",
+    "Text": "UIText.FastAdvance_CoinNotEnough.1"
+  },
   "Level_2_5_1": {
     "Id": "Level_2_5_1",
     "Text": "UIText.Level_2_5_1.1"
@@ -5671,6 +5831,14 @@
     "Id": "TraceHunt_Tips_ControlInterrupt",
     "Text": "UIText.TraceHunt_Tips_ControlInterrupt.1"
   },
+  "TraceHunt_Tips_RaidHuntItemNotEnough": {
+    "Id": "TraceHunt_Tips_RaidHuntItemNotEnough",
+    "Text": "UIText.TraceHunt_Tips_RaidHuntItemNotEnough.1"
+  },
+  "TraceHunt_Tips_RaidWithoutReward": {
+    "Id": "TraceHunt_Tips_RaidWithoutReward",
+    "Text": "UIText.TraceHunt_Tips_RaidWithoutReward.1"
+  },
   "TraceHunt_Log_Percent": {
     "Id": "TraceHunt_Log_Percent",
     "Text": "UIText.TraceHunt_Log_Percent.1"
@@ -5698,6 +5866,10 @@
   "TraceHunt_HandBook_HelpTitle": {
     "Id": "TraceHunt_HandBook_HelpTitle",
     "Text": "UIText.TraceHunt_HandBook_HelpTitle.1"
+  },
+  "TraceHunt_HandBook_DifficultyTitle": {
+    "Id": "TraceHunt_HandBook_DifficultyTitle",
+    "Text": "UIText.TraceHunt_HandBook_DifficultyTitle.1"
   },
   "TraceHunt_Help_BossEmpty": {
     "Id": "TraceHunt_Help_BossEmpty",
@@ -5874,6 +6046,42 @@
   "TraceHunt_HuntCountNumMax": {
     "Id": "TraceHunt_HuntCountNumMax",
     "Text": "UIText.TraceHunt_HuntCountNumMax.1"
+  },
+  "TraceHunt_Btn_Raid": {
+    "Id": "TraceHunt_Btn_Raid",
+    "Text": "UIText.TraceHunt_Btn_Raid.1"
+  },
+  "TraceHunt_RaidLock": {
+    "Id": "TraceHunt_RaidLock",
+    "Text": "UIText.TraceHunt_RaidLock.1"
+  },
+  "TraceHunt_Tips_RaidLock": {
+    "Id": "TraceHunt_Tips_RaidLock",
+    "Text": "UIText.TraceHunt_Tips_RaidLock.1"
+  },
+  "TraceHunt_RaidWindow_MaxStarDesc": {
+    "Id": "TraceHunt_RaidWindow_MaxStarDesc",
+    "Text": "UIText.TraceHunt_RaidWindow_MaxStarDesc.1"
+  },
+  "TraceHunt_RaidWindow_RewardWarning": {
+    "Id": "TraceHunt_RaidWindow_RewardWarning",
+    "Text": "UIText.TraceHunt_RaidWindow_RewardWarning.1"
+  },
+  "TraceHunt_RaidWindow_RaidConfirm": {
+    "Id": "TraceHunt_RaidWindow_RaidConfirm",
+    "Text": "UIText.TraceHunt_RaidWindow_RaidConfirm.1"
+  },
+  "TraceHunt_Difficulty1": {
+    "Id": "TraceHunt_Difficulty1",
+    "Text": "UIText.TraceHunt_Difficulty1.1"
+  },
+  "TraceHunt_Difficulty2": {
+    "Id": "TraceHunt_Difficulty2",
+    "Text": "UIText.TraceHunt_Difficulty2.1"
+  },
+  "TraceHunt_NPCQuestDesc": {
+    "Id": "TraceHunt_NPCQuestDesc",
+    "Text": "UIText.TraceHunt_NPCQuestDesc.1"
   },
   "Lv": {
     "Id": "Lv",
@@ -8386,6 +8594,10 @@
   "Btn_AdvanceUp": {
     "Id": "Btn_AdvanceUp",
     "Text": "UIText.Btn_AdvanceUp.1"
+  },
+  "Btn_FastAdvanceUp": {
+    "Id": "Btn_FastAdvanceUp",
+    "Text": "UIText.Btn_FastAdvanceUp.1"
   },
   "Advance_Preview_Title": {
     "Id": "Advance_Preview_Title",
@@ -14443,6 +14655,10 @@
     "Id": "WeeklyBoss_TipContent",
     "Text": "UIText.WeeklyBoss_TipContent.1"
   },
+  "WeeklyBoss_Tips_RaidNotEnough": {
+    "Id": "WeeklyBoss_Tips_RaidNotEnough",
+    "Text": "UIText.WeeklyBoss_Tips_RaidNotEnough.1"
+  },
   "WeeklyBoss_Diff": {
     "Id": "WeeklyBoss_Diff",
     "Text": "UIText.WeeklyBoss_Diff.1"
@@ -14466,6 +14682,14 @@
   "WeeklyBoss_TipDiff": {
     "Id": "WeeklyBoss_TipDiff",
     "Text": "UIText.WeeklyBoss_TipDiff.1"
+  },
+  "WeeklyBoss_Btn_Raid": {
+    "Id": "WeeklyBoss_Btn_Raid",
+    "Text": "UIText.WeeklyBoss_Btn_Raid.1"
+  },
+  "WeeklyBoss_Raid_CostDesc": {
+    "Id": "WeeklyBoss_Raid_CostDesc",
+    "Text": "UIText.WeeklyBoss_Raid_CostDesc.1"
   },
   "Startower_ReBattleHint": {
     "Id": "Startower_ReBattleHint",
@@ -18243,9 +18467,25 @@
     "Id": "Guide_Mission_PreChapter_UnComplete",
     "Text": "UIText.Guide_Mission_PreChapter_UnComplete.1"
   },
+  "ScoreBoss_EndChallenge_Btn": {
+    "Id": "ScoreBoss_EndChallenge_Btn",
+    "Text": "UIText.ScoreBoss_EndChallenge_Btn.1"
+  },
+  "ScoreBoss_EndChallenge_Tips": {
+    "Id": "ScoreBoss_EndChallenge_Tips",
+    "Text": "UIText.ScoreBoss_EndChallenge_Tips.1"
+  },
   "Guide_Mission_NotOpen": {
     "Id": "Guide_Mission_NotOpen",
     "Text": "UIText.Guide_Mission_NotOpen.1"
+  },
+  "Phone_Filter_NoAim": {
+    "Id": "Phone_Filter_NoAim",
+    "Text": "UIText.Phone_Filter_NoAim.1"
+  },
+  "Dating_Send_Gift_Crafting": {
+    "Id": "Dating_Send_Gift_Crafting",
+    "Text": "UIText.Dating_Send_Gift_Crafting.1"
   },
   "ActivityNew_Remain_Time_Day": {
     "Id": "ActivityNew_Remain_Time_Day",
@@ -18290,6 +18530,50 @@
   "BuildModifier_DislikeHint": {
     "Id": "BuildModifier_DislikeHint",
     "Text": "UIText.BuildModifier_DislikeHint.1"
+  },
+  "DiscFormation_InuseUngetMain": {
+    "Id": "DiscFormation_InuseUngetMain",
+    "Text": "UIText.DiscFormation_InuseUngetMain.1"
+  },
+  "DiscFormation_InuseUngetSub": {
+    "Id": "DiscFormation_InuseUngetSub",
+    "Text": "UIText.DiscFormation_InuseUngetSub.1"
+  },
+  "DiscFormation_Unget": {
+    "Id": "DiscFormation_Unget",
+    "Text": "UIText.DiscFormation_Unget.1"
+  },
+  "FastAdvance_WindowTitle": {
+    "Id": "FastAdvance_WindowTitle",
+    "Text": "UIText.FastAdvance_WindowTitle.1"
+  },
+  "FastAdvance_Phase": {
+    "Id": "FastAdvance_Phase",
+    "Text": "UIText.FastAdvance_Phase.1"
+  },
+  "FastAdvance_AddProperty": {
+    "Id": "FastAdvance_AddProperty",
+    "Text": "UIText.FastAdvance_AddProperty.1"
+  },
+  "FastAdvance_NeedMaterials": {
+    "Id": "FastAdvance_NeedMaterials",
+    "Text": "UIText.FastAdvance_NeedMaterials.1"
+  },
+  "FastAdvance_Btn_Confirm": {
+    "Id": "FastAdvance_Btn_Confirm",
+    "Text": "UIText.FastAdvance_Btn_Confirm.1"
+  },
+  "Activity_SeasonTower_Tip": {
+    "Id": "Activity_SeasonTower_Tip",
+    "Text": "UIText.Activity_SeasonTower_Tip.1"
+  },
+  "Activity_SeaonTower_Des": {
+    "Id": "Activity_SeaonTower_Des",
+    "Text": "UIText.Activity_SeaonTower_Des.1"
+  },
+  "Activity_InfinitySeasonTower_Des": {
+    "Id": "Activity_InfinitySeasonTower_Des",
+    "Text": "UIText.Activity_InfinitySeasonTower_Des.1"
   },
   "Dorm_Default_MusicName": {
     "Id": "Dorm_Default_MusicName",

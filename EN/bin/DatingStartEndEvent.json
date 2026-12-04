@@ -922,5 +922,27 @@
     "Desc2": "DatingStartEndEvent.161102.2",
     "Desc3": "DatingStartEndEvent.161102.3",
     "Response": "shy"
+  },
+  "121101": {
+    "Id": 121101,
+    "DatingEventType": 1,
+    "DatingEventParams": [
+      121
+    ],
+    "Desc1": "DatingStartEndEvent.121101.1",
+    "Desc2": "DatingStartEndEvent.121101.2",
+    "Desc3": "DatingStartEndEvent.121101.3",
+    "Response": "greet"
+  },
+  "121102": {
+    "Id": 121102,
+    "DatingEventType": 2,
+    "DatingEventParams": [
+      121
+    ],
+    "Desc1": "DatingStartEndEvent.121102.1",
+    "Desc2": "DatingStartEndEvent.121102.2",
+    "Desc3": "DatingStartEndEvent.121102.3",
+    "Response": "shy"
   }
 }

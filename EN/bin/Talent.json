@@ -31994,5 +31994,720 @@
     "Sort": 1,
     "Nodes": 10,
     "Desc": "Talent.9990580.2"
+  },
+  "1210101": {
+    "Id": 1210101,
+    "Index": 1,
+    "Title": "Talent.1210101.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 1,
+    "EffectId": [
+      12190010
+    ],
+    "Desc": "Talent.1210101.2",
+    "Param1": "EffectValue,NoLevel,12190010,EffectTypeParam1,Fixed"
+  },
+  "1210102": {
+    "Id": 1210102,
+    "Index": 2,
+    "Title": "Talent.1210102.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 2,
+    "EffectId": [
+      12190020
+    ],
+    "Desc": "Talent.1210102.2",
+    "Param1": "EffectValue,NoLevel,12190020,EffectTypeParam1,Fixed"
+  },
+  "1210103": {
+    "Id": 1210103,
+    "Index": 3,
+    "Title": "Talent.1210103.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 3,
+    "EffectId": [
+      12190030
+    ],
+    "Desc": "Talent.1210103.2",
+    "Param1": "EffectValue,NoLevel,12190030,EffectTypeParam1,Fixed"
+  },
+  "1210104": {
+    "Id": 1210104,
+    "Index": 4,
+    "Title": "Talent.1210104.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 4,
+    "EffectId": [
+      12190040
+    ],
+    "Desc": "Talent.1210104.2",
+    "Param1": "EffectValue,NoLevel,12190040,EffectTypeParam1,HdPct"
+  },
+  "1210105": {
+    "Id": 1210105,
+    "Index": 5,
+    "Title": "Talent.1210105.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 5,
+    "EffectId": [
+      12190050
+    ],
+    "Desc": "Talent.1210105.2",
+    "Param1": "EffectValue,NoLevel,12190050,EffectTypeParam1,HdPct"
+  },
+  "1210106": {
+    "Id": 1210106,
+    "Index": 6,
+    "Title": "Talent.1210106.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 6,
+    "EffectId": [
+      12190060
+    ],
+    "Desc": "Talent.1210106.2",
+    "Param1": "EffectValue,NoLevel,12190060,EffectTypeParam1,Fixed"
+  },
+  "1210107": {
+    "Id": 1210107,
+    "Index": 7,
+    "Title": "Talent.1210107.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 7,
+    "EffectId": [
+      12190070
+    ],
+    "Desc": "Talent.1210107.2",
+    "Param1": "EffectValue,NoLevel,12190070,EffectTypeParam1,Fixed"
+  },
+  "1210108": {
+    "Id": 1210108,
+    "Index": 8,
+    "Title": "Talent.1210108.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 8,
+    "EffectId": [
+      12190080
+    ],
+    "Desc": "Talent.1210108.2",
+    "Param1": "EffectValue,NoLevel,12190080,EffectTypeParam1,Fixed"
+  },
+  "1210109": {
+    "Id": 1210109,
+    "Index": 9,
+    "Title": "Talent.1210109.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 9,
+    "EffectId": [
+      12190090
+    ],
+    "Desc": "Talent.1210109.2",
+    "Param1": "EffectValue,NoLevel,12190090,EffectTypeParam1,HdPct"
+  },
+  "1210110": {
+    "Id": 1210110,
+    "Index": 10,
+    "Title": "Talent.1210110.1",
+    "GroupId": 12101,
+    "Type": 2,
+    "Sort": 10,
+    "EffectId": [
+      12190100
+    ],
+    "Desc": "Talent.1210110.2",
+    "Param1": "EffectValue,NoLevel,12190100,EffectTypeParam1,HdPct"
+  },
+  "1210116": {
+    "Id": 1210116,
+    "Index": 16,
+    "Title": "Talent.1210116.1",
+    "GroupId": 12101,
+    "Type": 1,
+    "SubType": 1,
+    "Sort": 1,
+    "Nodes": 10,
+    "Desc": "Talent.1210116.2",
+    "Param1": "EffectValue,NoLevel,12196111,EffectTypeParam1,HdPct",
+    "Param2": "BuffValue,NoLevel,12196111,Time,10K",
+    "Param3": "BuffValue,NoLevel,12196111,LaminatedNum,Fixed"
+  },
+  "1210217": {
+    "Id": 1210217,
+    "Index": 17,
+    "Title": "Talent.1210217.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 1,
+    "EffectId": [
+      12190110
+    ],
+    "Desc": "Talent.1210217.2",
+    "Param1": "EffectValue,NoLevel,12190110,EffectTypeParam1,Fixed"
+  },
+  "1210218": {
+    "Id": 1210218,
+    "Index": 18,
+    "Title": "Talent.1210218.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 2,
+    "EffectId": [
+      12190120
+    ],
+    "Desc": "Talent.1210218.2",
+    "Param1": "EffectValue,NoLevel,12190120,EffectTypeParam1,Fixed"
+  },
+  "1210219": {
+    "Id": 1210219,
+    "Index": 19,
+    "Title": "Talent.1210219.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 3,
+    "EffectId": [
+      12190130
+    ],
+    "Desc": "Talent.1210219.2",
+    "Param1": "EffectValue,NoLevel,12190130,EffectTypeParam1,Fixed"
+  },
+  "1210220": {
+    "Id": 1210220,
+    "Index": 20,
+    "Title": "Talent.1210220.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 4,
+    "EffectId": [
+      12190140
+    ],
+    "Desc": "Talent.1210220.2",
+    "Param1": "EffectValue,NoLevel,12190140,EffectTypeParam1,HdPct"
+  },
+  "1210221": {
+    "Id": 1210221,
+    "Index": 21,
+    "Title": "Talent.1210221.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 5,
+    "EffectId": [
+      12190150
+    ],
+    "Desc": "Talent.1210221.2",
+    "Param1": "EffectValue,NoLevel,12190150,EffectTypeParam1,HdPct"
+  },
+  "1210222": {
+    "Id": 1210222,
+    "Index": 22,
+    "Title": "Talent.1210222.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 6,
+    "EffectId": [
+      12190160
+    ],
+    "Desc": "Talent.1210222.2",
+    "Param1": "EffectValue,NoLevel,12190160,EffectTypeParam1,Fixed"
+  },
+  "1210223": {
+    "Id": 1210223,
+    "Index": 23,
+    "Title": "Talent.1210223.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 7,
+    "EffectId": [
+      12190170
+    ],
+    "Desc": "Talent.1210223.2",
+    "Param1": "EffectValue,NoLevel,12190170,EffectTypeParam1,Fixed"
+  },
+  "1210224": {
+    "Id": 1210224,
+    "Index": 24,
+    "Title": "Talent.1210224.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 8,
+    "EffectId": [
+      12190180
+    ],
+    "Desc": "Talent.1210224.2",
+    "Param1": "EffectValue,NoLevel,12190180,EffectTypeParam1,Fixed"
+  },
+  "1210225": {
+    "Id": 1210225,
+    "Index": 25,
+    "Title": "Talent.1210225.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 9,
+    "EffectId": [
+      12190190
+    ],
+    "Desc": "Talent.1210225.2",
+    "Param1": "EffectValue,NoLevel,12190190,EffectTypeParam1,HdPct"
+  },
+  "1210226": {
+    "Id": 1210226,
+    "Index": 26,
+    "Title": "Talent.1210226.1",
+    "GroupId": 12102,
+    "Type": 2,
+    "Sort": 10,
+    "EffectId": [
+      12190200
+    ],
+    "Desc": "Talent.1210226.2",
+    "Param1": "EffectValue,NoLevel,12190200,EffectTypeParam1,HdPct"
+  },
+  "1210232": {
+    "Id": 1210232,
+    "Index": 32,
+    "Title": "Talent.1210232.1",
+    "GroupId": 12102,
+    "Type": 1,
+    "SubType": 2,
+    "Sort": 1,
+    "Nodes": 10,
+    "Desc": "Talent.1210232.2",
+    "Param1": "OnceAdditionalAttributeValue,NoLevel,12196211,Value1,10KHdPct"
+  },
+  "1210333": {
+    "Id": 1210333,
+    "Index": 33,
+    "Title": "Talent.1210333.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 1,
+    "EffectId": [
+      12190210
+    ],
+    "Desc": "Talent.1210333.2",
+    "Param1": "EffectValue,NoLevel,12190210,EffectTypeParam1,Fixed"
+  },
+  "1210334": {
+    "Id": 1210334,
+    "Index": 34,
+    "Title": "Talent.1210334.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 2,
+    "EffectId": [
+      12190220
+    ],
+    "Desc": "Talent.1210334.2",
+    "Param1": "EffectValue,NoLevel,12190220,EffectTypeParam1,Fixed"
+  },
+  "1210335": {
+    "Id": 1210335,
+    "Index": 35,
+    "Title": "Talent.1210335.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 3,
+    "EffectId": [
+      12190230
+    ],
+    "Desc": "Talent.1210335.2",
+    "Param1": "EffectValue,NoLevel,12190230,EffectTypeParam1,Fixed"
+  },
+  "1210336": {
+    "Id": 1210336,
+    "Index": 36,
+    "Title": "Talent.1210336.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 4,
+    "EffectId": [
+      12190240
+    ],
+    "Desc": "Talent.1210336.2",
+    "Param1": "EffectValue,NoLevel,12190240,EffectTypeParam1,HdPct"
+  },
+  "1210337": {
+    "Id": 1210337,
+    "Index": 37,
+    "Title": "Talent.1210337.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 5,
+    "EffectId": [
+      12190250
+    ],
+    "Desc": "Talent.1210337.2",
+    "Param1": "EffectValue,NoLevel,12190250,EffectTypeParam1,HdPct"
+  },
+  "1210338": {
+    "Id": 1210338,
+    "Index": 38,
+    "Title": "Talent.1210338.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 6,
+    "EffectId": [
+      12190260
+    ],
+    "Desc": "Talent.1210338.2",
+    "Param1": "EffectValue,NoLevel,12190260,EffectTypeParam1,Fixed"
+  },
+  "1210339": {
+    "Id": 1210339,
+    "Index": 39,
+    "Title": "Talent.1210339.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 7,
+    "EffectId": [
+      12190270
+    ],
+    "Desc": "Talent.1210339.2",
+    "Param1": "EffectValue,NoLevel,12190270,EffectTypeParam1,Fixed"
+  },
+  "1210340": {
+    "Id": 1210340,
+    "Index": 40,
+    "Title": "Talent.1210340.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 8,
+    "EffectId": [
+      12190280
+    ],
+    "Desc": "Talent.1210340.2",
+    "Param1": "EffectValue,NoLevel,12190280,EffectTypeParam1,Fixed"
+  },
+  "1210341": {
+    "Id": 1210341,
+    "Index": 41,
+    "Title": "Talent.1210341.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 9,
+    "EffectId": [
+      12190290
+    ],
+    "Desc": "Talent.1210341.2",
+    "Param1": "EffectValue,NoLevel,12190290,EffectTypeParam1,HdPct"
+  },
+  "1210342": {
+    "Id": 1210342,
+    "Index": 42,
+    "Title": "Talent.1210342.1",
+    "GroupId": 12103,
+    "Type": 2,
+    "Sort": 10,
+    "EffectId": [
+      12190300
+    ],
+    "Desc": "Talent.1210342.2",
+    "Param1": "EffectValue,NoLevel,12190300,EffectTypeParam1,HdPct"
+  },
+  "1210348": {
+    "Id": 1210348,
+    "Index": 48,
+    "Title": "Talent.1210348.1",
+    "GroupId": 12103,
+    "Type": 1,
+    "SubType": 3,
+    "Sort": 1,
+    "Nodes": 10,
+    "Desc": "Talent.1210348.2",
+    "Param1": "EffectValue,NoLevel,12196311,EffectTypeParam1,HdPct",
+    "Param2": "BuffValue,NoLevel,12196311,Time,10K"
+  },
+  "1210449": {
+    "Id": 1210449,
+    "Index": 49,
+    "Title": "Talent.1210449.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 1,
+    "EffectId": [
+      12190310
+    ],
+    "Desc": "Talent.1210449.2",
+    "Param1": "EffectValue,NoLevel,12190310,EffectTypeParam1,Fixed"
+  },
+  "1210450": {
+    "Id": 1210450,
+    "Index": 50,
+    "Title": "Talent.1210450.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 2,
+    "EffectId": [
+      12190320
+    ],
+    "Desc": "Talent.1210450.2",
+    "Param1": "EffectValue,NoLevel,12190320,EffectTypeParam1,Fixed"
+  },
+  "1210451": {
+    "Id": 1210451,
+    "Index": 51,
+    "Title": "Talent.1210451.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 3,
+    "EffectId": [
+      12190330
+    ],
+    "Desc": "Talent.1210451.2",
+    "Param1": "EffectValue,NoLevel,12190330,EffectTypeParam1,Fixed"
+  },
+  "1210452": {
+    "Id": 1210452,
+    "Index": 52,
+    "Title": "Talent.1210452.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 4,
+    "EffectId": [
+      12190340
+    ],
+    "Desc": "Talent.1210452.2",
+    "Param1": "EffectValue,NoLevel,12190340,EffectTypeParam1,HdPct"
+  },
+  "1210453": {
+    "Id": 1210453,
+    "Index": 53,
+    "Title": "Talent.1210453.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 5,
+    "EffectId": [
+      12190350
+    ],
+    "Desc": "Talent.1210453.2",
+    "Param1": "EffectValue,NoLevel,12190350,EffectTypeParam1,HdPct"
+  },
+  "1210454": {
+    "Id": 1210454,
+    "Index": 54,
+    "Title": "Talent.1210454.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 6,
+    "EffectId": [
+      12190360
+    ],
+    "Desc": "Talent.1210454.2",
+    "Param1": "EffectValue,NoLevel,12190360,EffectTypeParam1,Fixed"
+  },
+  "1210455": {
+    "Id": 1210455,
+    "Index": 55,
+    "Title": "Talent.1210455.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 7,
+    "EffectId": [
+      12190370
+    ],
+    "Desc": "Talent.1210455.2",
+    "Param1": "EffectValue,NoLevel,12190370,EffectTypeParam1,Fixed"
+  },
+  "1210456": {
+    "Id": 1210456,
+    "Index": 56,
+    "Title": "Talent.1210456.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 8,
+    "EffectId": [
+      12190380
+    ],
+    "Desc": "Talent.1210456.2",
+    "Param1": "EffectValue,NoLevel,12190380,EffectTypeParam1,Fixed"
+  },
+  "1210457": {
+    "Id": 1210457,
+    "Index": 57,
+    "Title": "Talent.1210457.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 9,
+    "EffectId": [
+      12190390
+    ],
+    "Desc": "Talent.1210457.2",
+    "Param1": "EffectValue,NoLevel,12190390,EffectTypeParam1,HdPct"
+  },
+  "1210458": {
+    "Id": 1210458,
+    "Index": 58,
+    "Title": "Talent.1210458.1",
+    "GroupId": 12104,
+    "Type": 2,
+    "Sort": 10,
+    "EffectId": [
+      12190400
+    ],
+    "Desc": "Talent.1210458.2",
+    "Param1": "EffectValue,NoLevel,12190400,EffectTypeParam1,HdPct"
+  },
+  "1210464": {
+    "Id": 1210464,
+    "Index": 64,
+    "Title": "Talent.1210464.1",
+    "GroupId": 12104,
+    "Type": 1,
+    "SubType": 4,
+    "Sort": 1,
+    "Nodes": 10,
+    "Desc": "Talent.1210464.2",
+    "Param1": "OnceAdditionalAttributeValue,NoLevel,12196411,Value1,10KHdPct"
+  },
+  "1210565": {
+    "Id": 1210565,
+    "Index": 65,
+    "Title": "Talent.1210565.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 1,
+    "EffectId": [
+      12190410
+    ],
+    "Desc": "Talent.1210565.2",
+    "Param1": "EffectValue,NoLevel,12190410,EffectTypeParam1,Fixed"
+  },
+  "1210566": {
+    "Id": 1210566,
+    "Index": 66,
+    "Title": "Talent.1210566.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 2,
+    "EffectId": [
+      12190420
+    ],
+    "Desc": "Talent.1210566.2",
+    "Param1": "EffectValue,NoLevel,12190420,EffectTypeParam1,Fixed"
+  },
+  "1210567": {
+    "Id": 1210567,
+    "Index": 67,
+    "Title": "Talent.1210567.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 3,
+    "EffectId": [
+      12190430
+    ],
+    "Desc": "Talent.1210567.2",
+    "Param1": "EffectValue,NoLevel,12190430,EffectTypeParam1,Fixed"
+  },
+  "1210568": {
+    "Id": 1210568,
+    "Index": 68,
+    "Title": "Talent.1210568.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 4,
+    "EffectId": [
+      12190440
+    ],
+    "Desc": "Talent.1210568.2",
+    "Param1": "EffectValue,NoLevel,12190440,EffectTypeParam1,HdPct"
+  },
+  "1210569": {
+    "Id": 1210569,
+    "Index": 69,
+    "Title": "Talent.1210569.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 5,
+    "EffectId": [
+      12190450
+    ],
+    "Desc": "Talent.1210569.2",
+    "Param1": "EffectValue,NoLevel,12190450,EffectTypeParam1,HdPct"
+  },
+  "1210570": {
+    "Id": 1210570,
+    "Index": 70,
+    "Title": "Talent.1210570.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 6,
+    "EffectId": [
+      12190460
+    ],
+    "Desc": "Talent.1210570.2",
+    "Param1": "EffectValue,NoLevel,12190460,EffectTypeParam1,Fixed"
+  },
+  "1210571": {
+    "Id": 1210571,
+    "Index": 71,
+    "Title": "Talent.1210571.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 7,
+    "EffectId": [
+      12190470
+    ],
+    "Desc": "Talent.1210571.2",
+    "Param1": "EffectValue,NoLevel,12190470,EffectTypeParam1,Fixed"
+  },
+  "1210572": {
+    "Id": 1210572,
+    "Index": 72,
+    "Title": "Talent.1210572.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 8,
+    "EffectId": [
+      12190480
+    ],
+    "Desc": "Talent.1210572.2",
+    "Param1": "EffectValue,NoLevel,12190480,EffectTypeParam1,Fixed"
+  },
+  "1210573": {
+    "Id": 1210573,
+    "Index": 73,
+    "Title": "Talent.1210573.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 9,
+    "EffectId": [
+      12190490
+    ],
+    "Desc": "Talent.1210573.2",
+    "Param1": "EffectValue,NoLevel,12190490,EffectTypeParam1,HdPct"
+  },
+  "1210574": {
+    "Id": 1210574,
+    "Index": 74,
+    "Title": "Talent.1210574.1",
+    "GroupId": 12105,
+    "Type": 2,
+    "Sort": 10,
+    "EffectId": [
+      12190500
+    ],
+    "Desc": "Talent.1210574.2",
+    "Param1": "EffectValue,NoLevel,12190500,EffectTypeParam1,HdPct"
+  },
+  "1210580": {
+    "Id": 1210580,
+    "Index": 80,
+    "Title": "Talent.1210580.1",
+    "GroupId": 12105,
+    "Type": 1,
+    "SubType": 5,
+    "Sort": 1,
+    "Nodes": 10,
+    "Desc": "Talent.1210580.2",
+    "Param1": "EffectValue,NoLevel,12196511,EffectTypeParam1,HdPct",
+    "Param2": "BuffValue,NoLevel,12196511,Time,10K",
+    "Param3": "BuffValue,NoLevel,12196511,LaminatedNum,Fixed"
   }
 }

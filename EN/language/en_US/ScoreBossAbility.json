@@ -56,5 +56,5 @@
   "ScoreBossAbility.100027.1": "Sinbane Bulwark",
   "ScoreBossAbility.100027.2": "While the Main Trekker has a Shield, the boss target's Skill DMG Taken is intensified by <color=#ec6d21>&Param1&</color>. This effect lasts for <color=#ec6d21>&Param2&</color>s after the Shield is removed.",
   "ScoreBossAbility.100028.1": "Fused Wick Rupture",
-  "ScoreBossAbility.100028.2": "When the Main Trekker deals DMG to the boss target, the boss target's Skill DMG Taken is intensified by <color=#ec6d21>&Param1&</color> for <color=#ec6d21>&Param2&</color>s, stacking up to <color=#ec6d21>&Param3&</color> times.\nWhen Support Trekkers deal DMG to the boss target, the boss target's Auto Attack DMG Taken is intensified by <color=#ec6d21>&Param4&</color> for <color=#ec6d21>&Param5&</color>s, stacking up to <color=#ec6d21>&Param6&</color> times."
+  "ScoreBossAbility.100028.2": "When the Main Trekker deals DMG to the boss target, increases the boss target's Skill DMG taken by <color=#ec6d21>&Param1&</color> for <color=#ec6d21>&Param2&</color>s, stacking up to <color=#ec6d21>&Param3&</color> times.\nWhen a Support Trekker deals DMG to the boss target, increases the boss target's Auto ATK DMG taken by <color=#ec6d21>&Param4&</color> for <color=#ec6d21>&Param5&</color>s, stacking up to <color=#ec6d21>&Param6&</color> times."
 }
