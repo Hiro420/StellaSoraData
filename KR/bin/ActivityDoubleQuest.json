@@ -440,6 +440,42 @@
     "ItemId": 82007,
     "ItemQty": 60
   },
+  "108001": {
+    "Id": 108001,
+    "ActivityId": 103008,
+    "Desc": "ActivityDoubleQuest.108001.1",
+    "QuestType": 39,
+    "QuestParams": "[200]",
+    "ItemId": 1,
+    "ItemQty": 60000
+  },
+  "108002": {
+    "Id": 108002,
+    "ActivityId": 103008,
+    "Desc": "ActivityDoubleQuest.108002.1",
+    "QuestType": 39,
+    "QuestParams": "[300]",
+    "ItemId": 32000,
+    "ItemQty": 25
+  },
+  "108003": {
+    "Id": 108003,
+    "ActivityId": 103008,
+    "Desc": "ActivityDoubleQuest.108003.1",
+    "QuestType": 39,
+    "QuestParams": "[400]",
+    "ItemId": 1,
+    "ItemQty": 60000
+  },
+  "108004": {
+    "Id": 108004,
+    "ActivityId": 103008,
+    "Desc": "ActivityDoubleQuest.108004.1",
+    "QuestType": 39,
+    "QuestParams": "[600]",
+    "ItemId": 82007,
+    "ItemQty": 60
+  },
   "112001": {
     "Id": 112001,
     "ActivityId": 103012,

@@ -1278,6 +1278,73 @@
     "Color": "6A90EB",
     "Icon": "0"
   },
+  "4057": {
+    "Id": 4057,
+    "Title": "Word.4057.1",
+    "TitleIcon": "<sprite name=Icon_ElementTag_Fire1_small>",
+    "Type": 1,
+    "Desc": "Word.4057.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param1": "HitDamage,DamageNum,121000001",
+    "Param2": "EffectValue,NoLevel,10120001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param3": "EffectValue,NoLevel,10120001,EffectTypeParam1,HdPct",
+    "Param4": "BuffValue,NoLevel,10120001,Time,10K"
+  },
+  "4058": {
+    "Id": 4058,
+    "Title": "Word.4058.1",
+    "Type": 1,
+    "Desc": "Word.4058.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param1": "Effect,LevelUp,12100001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param2": "Effect,LevelUp,12100001,EffectTypeParam1,HdPct"
+  },
+  "4059": {
+    "Id": 4059,
+    "Title": "Word.4059.1",
+    "Type": 1,
+    "Desc": "Word.4059.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param1": "Effect,LevelUp,12101001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param2": "Effect,LevelUp,12101001,EffectTypeParam1,HdPct"
+  },
+  "4060": {
+    "Id": 4060,
+    "Title": "Word.4060.1",
+    "Type": 1,
+    "Desc": "Word.4060.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param1": "Effect,LevelUp,12120002,EffectTypeFirstSubtype,Enum,EAT",
+    "Param2": "Effect,LevelUp,12120002,EffectTypeParam1,HdPct",
+    "Param3": "Shield,LevelUp,12120001,ReferenceScale,10KHdPct"
+  },
+  "4061": {
+    "Id": 4061,
+    "Title": "Word.4061.1",
+    "Type": 1,
+    "Desc": "Word.4061.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param1": "EffectValue,NoLevel,12121001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param2": "EffectValue,NoLevel,12121001,EffectTypeParam1,HdPct",
+    "Param3": "BuffValue,NoLevel,12121001,Time,10K",
+    "Param4": "BuffValue,NoLevel,12121001,LaminatedNum,Fixed"
+  },
+  "4062": {
+    "Id": 4062,
+    "Title": "Word.4062.1",
+    "Type": 1,
+    "Desc": "Word.4062.2",
+    "Color": "6A90EB",
+    "Icon": "0",
+    "Param2": "EffectValue,NoLevel,10120001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param3": "EffectValue,NoLevel,10120001,EffectTypeParam1,HdPct",
+    "Param4": "BuffValue,NoLevel,10120001,Time,10K"
+  },
   "4500": {
     "Id": 4500,
     "Title": "Word.4500.1",

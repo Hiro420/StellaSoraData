@@ -2167,6 +2167,93 @@
     "DeActiveConditionType1": 4,
     "DeActiveParam1": "7"
   },
+  "110110110": {
+    "Id": 110110110,
+    "GroupId": 1,
+    "SkillId": 1101106,
+    "Priority": 10,
+    "Weight": 1,
+    "Rate": 10000,
+    "CD": 200000,
+    "InitialCDPool": [
+      100000,
+      120000,
+      140000
+    ],
+    "ReleaseDistance": 50000,
+    "ReleaseAngle": 600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
+  "110110120": {
+    "Id": 110110120,
+    "GroupId": 1,
+    "SkillId": 1101107,
+    "Priority": 5,
+    "Weight": 1,
+    "Rate": 10000,
+    "CD": 120000,
+    "InitialCDPool": [
+      0,
+      20000
+    ],
+    "ReleaseDistance": 100000,
+    "ReleaseAngle": 600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
+  "110110130": {
+    "Id": 110110130,
+    "GroupId": 1,
+    "SkillId": 1101108,
+    "Priority": 5,
+    "Weight": 1,
+    "Rate": 10000,
+    "CD": 120000,
+    "InitialCDPool": [
+      0,
+      20000,
+      30000
+    ],
+    "ReleaseDistance": 100000,
+    "ReleaseAngle": 600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
+  "110110140": {
+    "Id": 110110140,
+    "GroupId": 1,
+    "SkillId": 9999971,
+    "Priority": 3,
+    "Weight": 1,
+    "Rate": 10000,
+    "CD": 30000,
+    "InitialCDPool": [
+      0
+    ],
+    "ReleaseDistance": 160000,
+    "ReleaseAngle": 3600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
+  "110110150": {
+    "Id": 110110150,
+    "GroupId": 1,
+    "SkillId": 1101109,
+    "Priority": 20,
+    "Weight": 1,
+    "Rate": 5000,
+    "CD": 9000000,
+    "InitialCDPool": [
+      180000,
+      200000,
+      240000
+    ],
+    "ReleaseDistance": 500000,
+    "ReleaseAngle": 3600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
   "110030101": {
     "Id": 110030101,
     "GroupId": 1,
@@ -17272,6 +17359,22 @@
     "Weight": 1,
     "Rate": 10000,
     "CD": 150000,
+    "InitialCDPool": [
+      0
+    ],
+    "ReleaseDistance": 500000,
+    "ReleaseAngle": 3600000,
+    "TraceDuration": 10000,
+    "Activate": true
+  },
+  "730010101": {
+    "Id": 730010101,
+    "GroupId": 1,
+    "SkillId": 1701199,
+    "Priority": 3,
+    "Weight": 1,
+    "Rate": 10000,
+    "CD": 50000,
     "InitialCDPool": [
       0
     ],

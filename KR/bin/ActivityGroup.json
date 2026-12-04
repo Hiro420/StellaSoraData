@@ -891,5 +891,48 @@
     ],
     "DesText": "ActivityGroup.10113.1",
     "TabBgRes": "Icon/Banner/tab_activity_10113_lang"
+  },
+  "10114": {
+    "Id": 10114,
+    "ActivityGroupType": 1,
+    "ActivityThemeType": 24,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndTime": "2026-12-18T04:00:00+08:00",
+    "EnterEndTime": "2026-12-22T10:59:59+08:00",
+    "EnterRes": "Icon/Banner/banner_activity_10114_m_lang",
+    "PanelId": 592,
+    "PreLimit": 1,
+    "LimitParam": "3",
+    "StartCondType": 71,
+    "StartCondParams": [
+      5
+    ],
+    "Enter": "{\"MiniGame\":[400019,1,596],\"Task\":[1011403,2,594],\"AVG\":[1011402,3,593],\"Store\":[1011404,4,595],\"Level\":[1011401,5,591]}",
+    "UIAssetsPrefab": "10114",
+    "CtrlName": "ActivityMapleLeafCtrl",
+    "RewardsShow": [
+      2,
+      214071,
+      116019,
+      710017,
+      502,
+      503,
+      21023,
+      35010,
+      35000,
+      20073,
+      21083,
+      32023,
+      30004,
+      50004,
+      30,
+      33062,
+      33072,
+      33082,
+      1
+    ],
+    "DesText": "ActivityGroup.10114.1",
+    "TabBgRes": "Icon/Banner/tab_activity_10114_lang",
+    "TransitionId": 60
   }
 }

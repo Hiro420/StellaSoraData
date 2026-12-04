@@ -120,7 +120,8 @@
     "Model_Show": "Actor/Character/10304/Timeline/10304_Ready",
     "Model_End": "Actor/Character/10304/Timeline/10304_Victory",
     "GachaL2D": "Actor2D/Character/10304/10304_LF.prefab",
-    "EffectScaleValue": 10000
+    "EffectScaleValue": 10000,
+    "TrialGroup": 10304
   },
   "10701": {
     "Id": 10701,
@@ -1327,6 +1328,68 @@
     "GachaL2D": "Actor2D/Character/12001/12001_LF.prefab",
     "EffectScaleValue": 10000
   },
+  "12101": {
+    "Id": 12101,
+    "Name": "CharacterSkin.12101.1",
+    "Desc": "CharacterSkin.12101.2",
+    "IsShow": true,
+    "CharId": 121,
+    "Type": 1,
+    "SourceDesc": 1,
+    "SkinExtraTag": [
+      4
+    ],
+    "Transform": "{\"1\":100}",
+    "WalkAnimationSpd": 25000,
+    "RunAnimationSpd": 56250,
+    "SpRunAnimationSpd": 56250,
+    "ModelScale": 12500,
+    "ColliderScale": 10000,
+    "ModelShowScale": 10000,
+    "ModelEndScale": 10000,
+    "Icon": "Icon/Head/head_12101",
+    "Portrait": "Actor2D/Character/12101/12101_a.spriteatlas",
+    "Bg": "Image/CharBg/flatlands_floralsea_daylight",
+    "Offset": "Actor2D/Character/12101/12101.asset",
+    "L2D": "Actor2D/Character/12101/12101_L.prefab",
+    "CharacterCG": 12101,
+    "Model": "Actor/Character/12101/12101_Actor",
+    "Model_Show": "Actor/Character/12101/Timeline/12101_Ready",
+    "Model_End": "Actor/Character/12101/Timeline/12101_Victory",
+    "GachaL2D": "Actor2D/Character/12101/12101_LF.prefab",
+    "EffectScaleValue": 10000
+  },
+  "12102": {
+    "Id": 12102,
+    "Name": "CharacterSkin.12102.1",
+    "Desc": "CharacterSkin.12102.2",
+    "IsShow": true,
+    "CharId": 121,
+    "Type": 2,
+    "SourceDesc": 6,
+    "SkinExtraTag": [
+      4
+    ],
+    "Transform": "{\"1\":100}",
+    "WalkAnimationSpd": 25000,
+    "RunAnimationSpd": 56250,
+    "SpRunAnimationSpd": 56250,
+    "ModelScale": 12500,
+    "ColliderScale": 10000,
+    "ModelShowScale": 10000,
+    "ModelEndScale": 10000,
+    "Icon": "Icon/Head/head_12102",
+    "Portrait": "Actor2D/Character/12102/12102_a.spriteatlas",
+    "Bg": "Image/CharBg/forest_daylight_2_a",
+    "Offset": "Actor2D/Character/12102/12102.asset",
+    "L2D": "Actor2D/Character/12102/12102_L.prefab",
+    "CharacterCG": 12101,
+    "Model": "Actor/Character/12101/12101_Actor",
+    "Model_Show": "Actor/Character/12101/Timeline/12101_Ready",
+    "Model_End": "Actor/Character/12101/Timeline/12101_Victory",
+    "GachaL2D": "Actor2D/Character/12101/12101_LF.prefab",
+    "EffectScaleValue": 10000
+  },
   "12301": {
     "Id": 12301,
     "Name": "CharacterSkin.12301.1",
@@ -1882,7 +1945,8 @@
     "Model_Show": "Actor/Character/13204/Timeline/13204_Ready",
     "Model_End": "Actor/Character/13204/Timeline/13204_Victory",
     "GachaL2D": "Actor2D/Character/13204/13204_LF.prefab",
-    "EffectScaleValue": 10000
+    "EffectScaleValue": 10000,
+    "TrialGroup": 13204
   },
   "13301": {
     "Id": 13301,

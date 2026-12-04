@@ -1847,6 +1847,50 @@
     "Clue": "DatingCharacterEvent.161302.6",
     "Memory": "DatingCharacterEvent.161302.7"
   },
+  "121301": {
+    "Id": 121301,
+    "DatingEventType": 5,
+    "DatingEventParams": [
+      121,
+      5
+    ],
+    "BranchTag": 2,
+    "Affinity": 25,
+    "Reward": [
+      2,
+      10
+    ],
+    "Desc1": "DatingCharacterEvent.121301.1",
+    "Desc2": "DatingCharacterEvent.121301.2",
+    "Desc3": "DatingCharacterEvent.121301.3",
+    "Response": "happy",
+    "CG": "DatingSPCG_121301",
+    "Name": "DatingCharacterEvent.121301.5",
+    "Clue": "DatingCharacterEvent.121301.6",
+    "Memory": "DatingCharacterEvent.121301.7"
+  },
+  "121302": {
+    "Id": 121302,
+    "DatingEventType": 5,
+    "DatingEventParams": [
+      121,
+      7
+    ],
+    "BranchTag": 4,
+    "Affinity": 25,
+    "Reward": [
+      2,
+      10
+    ],
+    "Desc1": "DatingCharacterEvent.121302.1",
+    "Desc2": "DatingCharacterEvent.121302.2",
+    "Desc3": "DatingCharacterEvent.121302.3",
+    "Response": "shy",
+    "CG": "DatingSPCG_121302",
+    "Name": "DatingCharacterEvent.121302.5",
+    "Clue": "DatingCharacterEvent.121302.6",
+    "Memory": "DatingCharacterEvent.121302.7"
+  },
   "125303": {
     "Id": 125303,
     "DatingEventType": 5,
