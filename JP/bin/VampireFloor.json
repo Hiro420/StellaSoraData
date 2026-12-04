@@ -11,13 +11,13 @@
       81001,
       9989
     ],
-    "FHBossId": 8150200,
+    "FHBossId": 8150220,
     "SecondHalfPoolId": 1004,
     "SHAffixId": [
       81001,
       9989
     ],
-    "SHBossId": 8170110,
+    "SHBossId": 8170100,
     "SpecialEnemySetId": "[[100199,100]]",
     "TreasureSetId": "[[100299,100]]"
   },
@@ -33,13 +33,13 @@
       81001,
       9989
     ],
-    "FHBossId": 8150260,
+    "FHBossId": 8170100,
     "SecondHalfPoolId": 1062,
     "SHAffixId": [
       81001,
       9989
     ],
-    "SHBossId": 8170120,
+    "SHBossId": 8170110,
     "SpecialEnemySetId": "[[100399,100]]",
     "TreasureSetId": "[[100499,100]]"
   },
@@ -816,6 +816,32 @@
       9989
     ],
     "SHBossId": 8270110,
+    "SpecialEnemySetId": "[[102599,100]]",
+    "TreasureSetId": "[[102699,100]]"
+  },
+  "83019": {
+    "Id": 83019,
+    "MapId": 8100401,
+    "WaveCount": [
+      7,
+      5
+    ],
+    "FirstHalfPoolId": 1095,
+    "FHAffixId": [
+      81020,
+      81030,
+      81001,
+      9989
+    ],
+    "FHBossId": 8250220,
+    "SecondHalfPoolId": 1136,
+    "SHAffixId": [
+      81020,
+      81050,
+      81001,
+      9989
+    ],
+    "SHBossId": 8250630,
     "SpecialEnemySetId": "[[102599,100]]",
     "TreasureSetId": "[[102699,100]]"
   }

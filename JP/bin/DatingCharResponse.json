@@ -2042,5 +2042,54 @@
     "Type": "greet",
     "Action": "chat_a",
     "BubbleEmoji": "avg_emoji_love"
+  },
+  "12101": {
+    "Id": 12101,
+    "CharId": 121,
+    "Type": "happy",
+    "Action": "presents_a",
+    "BubbleEmoji": "avg_emoji_flower"
+  },
+  "12102": {
+    "Id": 12102,
+    "CharId": 121,
+    "Type": "happy2",
+    "Action": "presents_b",
+    "BubbleEmoji": "avg_emoji_love"
+  },
+  "12103": {
+    "Id": 12103,
+    "CharId": 121,
+    "Type": "normal",
+    "Action": "chat_a",
+    "BubbleEmoji": "avg_emoji_happy"
+  },
+  "12104": {
+    "Id": 12104,
+    "CharId": 121,
+    "Type": "normal2",
+    "Action": "chat_b",
+    "BubbleEmoji": "avg_emoji_attention"
+  },
+  "12105": {
+    "Id": 12105,
+    "CharId": 121,
+    "Type": "think",
+    "Action": "think_a",
+    "BubbleEmoji": "avg_emoji_speechless"
+  },
+  "12106": {
+    "Id": 12106,
+    "CharId": 121,
+    "Type": "shy",
+    "Action": "shy_a",
+    "BubbleEmoji": "avg_emoji_shy"
+  },
+  "12107": {
+    "Id": 12107,
+    "CharId": 121,
+    "Type": "greet",
+    "Action": "chat_a",
+    "BubbleEmoji": "avg_emoji_star"
   }
 }

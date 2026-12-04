@@ -241,7 +241,8 @@
     "CharId": [
       133,
       134,
-      156
+      156,
+      121
     ]
   },
   "213003": {
@@ -751,7 +752,10 @@
     "VoLoop2": 17.777,
     "VoName2": "DiscIP.214013.2",
     "StoryName": "DiscIP.214013.3",
-    "StoryDesc": "DiscIP.214013.4"
+    "StoryDesc": "DiscIP.214013.4",
+    "CharId": [
+      161
+    ]
   },
   "214014": {
     "Id": 214014,
@@ -766,7 +770,8 @@
     "CharId": [
       133,
       134,
-      156
+      156,
+      121
     ]
   },
   "214015": {
@@ -872,7 +877,10 @@
     "StoryName": "DiscIP.214021.3",
     "StoryDesc": "DiscIP.214021.4",
     "CharId": [
-      134
+      133,
+      134,
+      156,
+      121
     ]
   },
   "214022": {
@@ -1461,6 +1469,36 @@
     "StoryDesc": "DiscIP.214069.4",
     "CharId": [
       161
+    ]
+  },
+  "214070": {
+    "Id": 214070,
+    "VoFile": "outfit_4070",
+    "VoLoop1": 139.53,
+    "VoName1": "DiscIP.214070.1",
+    "VoLoop2": 20.307,
+    "VoName2": "DiscIP.214070.2",
+    "AvgId": "CG_disc4070",
+    "StoryName": "DiscIP.214070.3",
+    "StoryDesc": "DiscIP.214070.4",
+    "CharId": [
+      121
+    ]
+  },
+  "214071": {
+    "Id": 214071,
+    "VoFile": "outfit_4071",
+    "VoLoop1": 140.53,
+    "VoName1": "DiscIP.214071.1",
+    "VoLoop2": 21.307,
+    "VoName2": "DiscIP.214071.2",
+    "StoryName": "DiscIP.214071.3",
+    "StoryDesc": "DiscIP.214071.4",
+    "CharId": [
+      121,
+      133,
+      134,
+      156
     ]
   }
 }

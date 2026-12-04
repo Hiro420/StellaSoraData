@@ -2540,5 +2540,191 @@
     "IsLast": true,
     "FirstCompleteReward": "{\"2\":50}",
     "Icon": "Icon/ActivityStory/ep_event13_11"
+  },
+  "101140201": {
+    "Id": 101140201,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140201.4",
+    "Title": "ActivityStory.101140201.1",
+    "Desc": "ActivityStory.101140201.2",
+    "Type": 3,
+    "StoryId": "STev_14_01",
+    "ConditionId": 101140201,
+    "Aim": "ActivityStory.101140201.3",
+    "AvgLuaName": "STev_14_01",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_01"
+  },
+  "101140202": {
+    "Id": 101140202,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140202.4",
+    "Title": "ActivityStory.101140202.1",
+    "Desc": "ActivityStory.101140202.2",
+    "Type": 3,
+    "StoryId": "STev_14_02",
+    "ConditionId": 101140202,
+    "ParentStoryId": [
+      "STev_14_01"
+    ],
+    "Aim": "ActivityStory.101140202.3",
+    "AvgLuaName": "STev_14_02",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_02"
+  },
+  "101140203": {
+    "Id": 101140203,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140203.4",
+    "Title": "ActivityStory.101140203.1",
+    "Desc": "ActivityStory.101140203.2",
+    "Type": 3,
+    "StoryId": "STev_14_03",
+    "ConditionId": 101140203,
+    "ParentStoryId": [
+      "STev_14_02"
+    ],
+    "Aim": "ActivityStory.101140203.3",
+    "AvgLuaName": "STev_14_03",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_03"
+  },
+  "101140204": {
+    "Id": 101140204,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140204.4",
+    "Title": "ActivityStory.101140204.1",
+    "Desc": "ActivityStory.101140204.2",
+    "Type": 3,
+    "IsBattle": true,
+    "StoryId": "STev_14_BT01",
+    "FloorId": [
+      301925
+    ],
+    "TrialBuild": 200104,
+    "PreviewMonsterGroupId": 301925,
+    "Recommend": "40",
+    "ConditionId": 101140204,
+    "ParentStoryId": [
+      "STev_14_03"
+    ],
+    "Aim": "ActivityStory.101140204.3",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "101140205": {
+    "Id": 101140205,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140205.4",
+    "Title": "ActivityStory.101140205.1",
+    "Desc": "ActivityStory.101140205.2",
+    "Type": 3,
+    "StoryId": "STev_14_04",
+    "ConditionId": 101140205,
+    "ParentStoryId": [
+      "STev_14_BT01"
+    ],
+    "Aim": "ActivityStory.101140205.3",
+    "AvgLuaName": "STev_14_04",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_05"
+  },
+  "101140206": {
+    "Id": 101140206,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140206.4",
+    "Title": "ActivityStory.101140206.1",
+    "Desc": "ActivityStory.101140206.2",
+    "Type": 3,
+    "StoryId": "STev_14_05",
+    "ConditionId": 101140206,
+    "ParentStoryId": [
+      "STev_14_04"
+    ],
+    "Aim": "ActivityStory.101140206.3",
+    "AvgLuaName": "STev_14_05",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_06"
+  },
+  "101140207": {
+    "Id": 101140207,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140207.4",
+    "Title": "ActivityStory.101140207.1",
+    "Desc": "ActivityStory.101140207.2",
+    "Type": 3,
+    "StoryId": "STev_14_06",
+    "ConditionId": 101140207,
+    "ParentStoryId": [
+      "STev_14_05"
+    ],
+    "Aim": "ActivityStory.101140207.3",
+    "AvgLuaName": "STev_14_06",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_07"
+  },
+  "101140208": {
+    "Id": 101140208,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140208.4",
+    "Title": "ActivityStory.101140208.1",
+    "Desc": "ActivityStory.101140208.2",
+    "Type": 3,
+    "IsBattle": true,
+    "StoryId": "STev_14_BT02",
+    "FloorId": [
+      301926
+    ],
+    "TrialBuild": 200105,
+    "PreviewMonsterGroupId": 301912,
+    "Recommend": "40",
+    "ConditionId": 101140208,
+    "ParentStoryId": [
+      "STev_14_06"
+    ],
+    "Aim": "ActivityStory.101140208.3",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "101140209": {
+    "Id": 101140209,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140209.4",
+    "Title": "ActivityStory.101140209.1",
+    "Desc": "ActivityStory.101140209.2",
+    "Type": 3,
+    "StoryId": "STev_14_07",
+    "ConditionId": 101140209,
+    "ParentStoryId": [
+      "STev_14_BT02"
+    ],
+    "Aim": "ActivityStory.101140209.3",
+    "AvgLuaName": "STev_14_07",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":30}",
+    "Icon": "Icon/ActivityStory/ep_event14_fg_09"
+  },
+  "101140210": {
+    "Id": 101140210,
+    "ChapterId": 10114,
+    "Index": "ActivityStory.101140210.4",
+    "Title": "ActivityStory.101140210.1",
+    "Desc": "ActivityStory.101140210.2",
+    "Type": 3,
+    "StoryId": "STev_14_08",
+    "ConditionId": 101140210,
+    "ParentStoryId": [
+      "STev_14_07"
+    ],
+    "Aim": "ActivityStory.101140210.3",
+    "AvgLuaName": "STev_14_08",
+    "AvgMotion": "style_19",
+    "FirstCompleteReward": "{\"2\":50}"
   }
 }

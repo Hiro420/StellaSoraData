@@ -157,6 +157,10 @@
     "Id": "ChooseHomePageSkinPanel",
     "Title": "TopBar.ChooseHomePageSkinPanel.1"
   },
+  "MainViewDiscPanel": {
+    "Id": "MainViewDiscPanel",
+    "Title": "TopBar.MainViewDiscPanel.1"
+  },
   "CharacterPlot": {
     "Id": "CharacterPlot",
     "Title": "TopBar.CharacterPlot.1"
@@ -1498,6 +1502,27 @@
       73118
     ]
   },
+  "Shop_10114": {
+    "Id": "Shop_10114",
+    "Title": "TopBar.Shop_10114.1",
+    "Coin": true
+  },
+  "Task_10114": {
+    "Id": "Task_10114",
+    "Title": "TopBar.Task_10114.1",
+    "Coin": true,
+    "CoinIds": [
+      73119
+    ]
+  },
+  "MapleLeafPanel": {
+    "Id": "MapleLeafPanel",
+    "Title": "TopBar.MapleLeafPanel.1",
+    "Coin": true,
+    "CoinIds": [
+      73119
+    ]
+  },
   "StarTowerTokenBuyPanel": {
     "Id": "StarTowerTokenBuyPanel",
     "Title": "TopBar.StarTowerTokenBuyPanel.1",
@@ -1510,6 +1535,24 @@
     "HideCoinAdd": true,
     "DelayShow": true
   },
+  "ActivityLevelsSelectPanel_10114": {
+    "Id": "ActivityLevelsSelectPanel_10114",
+    "Title": "TopBar.ActivityLevelsSelectPanel_10114.1",
+    "Energy": true
+  },
+  "MiningGame_400019": {
+    "Id": "MiningGame_400019",
+    "Title": "TopBar.MiningGame_400019.1",
+    "EntryId": 400101
+  },
+  "MiningGameGuidePanel_400019": {
+    "Id": "MiningGameGuidePanel_400019",
+    "Title": "TopBar.MiningGameGuidePanel_400019.1"
+  },
+  "MapleLeafStory_10114": {
+    "Id": "MapleLeafStory_10114",
+    "Title": "TopBar.MapleLeafStory_10114.1"
+  },
   "IceCreamLevelsSelectPanel_400020": {
     "Id": "IceCreamLevelsSelectPanel_400020",
     "Title": "TopBar.IceCreamLevelsSelectPanel_400020.1",
@@ -1517,5 +1560,14 @@
     "CoinIds": [
       73118
     ]
+  },
+  "BuildGeneratorPanel": {
+    "Id": "BuildGeneratorPanel",
+    "Title": "TopBar.BuildGeneratorPanel.1",
+    "Coin": true
+  },
+  "InfinityTowerSeasonSelectTower": {
+    "Id": "InfinityTowerSeasonSelectTower",
+    "Title": "TopBar.InfinityTowerSeasonSelectTower.1"
   }
 }

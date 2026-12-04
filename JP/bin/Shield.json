@@ -446,5 +446,39 @@
     "BindEffect": "Actor/Character/16001/Buff/fx_16001_buff_Skill_Sup_Bubble",
     "TimeSuperposition": 2,
     "NotRemove": true
+  },
+  "12100001": {
+    "Id": 12100001,
+    "levelTypeData": 3,
+    "LevelData": 2,
+    "MainOrSupport": 1,
+    "BindEffect": "Actor/Character/12101/Buff/fx_12101_buff_Shield",
+    "TimeSuperposition": 2,
+    "NotRemove": true
+  },
+  "12113001": {
+    "Id": 12113001,
+    "levelTypeData": 1,
+    "LevelData": 512113,
+    "BindEffect": "Actor/Character/12101/Buff/fx_12101_buff_Shield",
+    "TimeSuperposition": 2,
+    "NotRemove": true
+  },
+  "12120001": {
+    "Id": 12120001,
+    "levelTypeData": 3,
+    "LevelData": 2,
+    "MainOrSupport": 2,
+    "BindEffect": "Actor/Character/12101/Buff/fx_12101_buff_Shield",
+    "TimeSuperposition": 2,
+    "NotRemove": true
+  },
+  "12132001": {
+    "Id": 12132001,
+    "levelTypeData": 1,
+    "LevelData": 512132,
+    "BindEffect": "Actor/Character/12101/Buff/fx_12101_buff_Shield",
+    "TimeSuperposition": 2,
+    "NotRemove": true
   }
 }

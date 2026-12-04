@@ -1,1 +1,22 @@
-{}
+{
+  "1": {
+    "Id": 1,
+    "PotentialMaxLevel": 1,
+    "MasterPotentialTotalLevel": 10,
+    "AssistPotentialTotalLevel": 10
+  },
+  "2": {
+    "Id": 2,
+    "GrowthNodeId": 40101,
+    "PotentialMaxLevel": 1,
+    "MasterPotentialTotalLevel": 10,
+    "AssistPotentialTotalLevel": 10
+  },
+  "3": {
+    "Id": 3,
+    "GrowthNodeId": 40201,
+    "PotentialMaxLevel": 1,
+    "MasterPotentialTotalLevel": 10,
+    "AssistPotentialTotalLevel": 10
+  }
+}

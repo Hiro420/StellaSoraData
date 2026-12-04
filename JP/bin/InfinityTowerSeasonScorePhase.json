@@ -1,0 +1,70 @@
+{
+  "100101": {
+    "Id": 100101,
+    "GroupId": 73011,
+    "PhaseOrder": 1,
+    "ScoreMultiplier": 4.0,
+    "TimeScoreMultiplier": 250.0
+  },
+  "100102": {
+    "Id": 100102,
+    "GroupId": 73011,
+    "PhaseOrder": 2,
+    "TimeStart": 60,
+    "ScoreMultiplier": 3.0,
+    "TimeScoreMultiplier": 188.0,
+    "AffixId": [
+      9999,
+      730101,
+      730104
+    ],
+    "LevelMessage": "PowerUpMessage"
+  },
+  "100103": {
+    "Id": 100103,
+    "GroupId": 73011,
+    "PhaseOrder": 3,
+    "TimeStart": 90,
+    "ScoreMultiplier": 2.0,
+    "TimeScoreMultiplier": 125.0,
+    "AffixId": [
+      730102
+    ],
+    "LevelMessage": "SceneFxMessage"
+  },
+  "100104": {
+    "Id": 100104,
+    "GroupId": 73011,
+    "PhaseOrder": 4,
+    "TimeStart": 120,
+    "ScoreMultiplier": 1.2,
+    "TimeScoreMultiplier": 75.0,
+    "AffixId": [
+      9999,
+      730103,
+      730104
+    ]
+  },
+  "100105": {
+    "Id": 100105,
+    "GroupId": 73011,
+    "PhaseOrder": 5,
+    "TimeStart": 150,
+    "ScoreMultiplier": 1.0,
+    "TimeScoreMultiplier": 63.0,
+    "AffixId": [
+      730105
+    ]
+  },
+  "100106": {
+    "Id": 100106,
+    "GroupId": 73011,
+    "PhaseOrder": 6,
+    "TimeStart": 180,
+    "ScoreMultiplier": 1.0,
+    "TimeScoreMultiplier": 63.0,
+    "AffixId": [
+      730105
+    ]
+  }
+}

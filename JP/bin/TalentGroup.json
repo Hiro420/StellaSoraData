@@ -1753,5 +1753,44 @@
     "NodeLimit": 10,
     "Background": 5,
     "Title": "TalentGroup.16205.1"
+  },
+  "12101": {
+    "Id": 12101,
+    "CharId": 121,
+    "NodeLimit": 10,
+    "Background": 1,
+    "Title": "TalentGroup.12101.1"
+  },
+  "12102": {
+    "Id": 12102,
+    "CharId": 121,
+    "PreGroup": 12101,
+    "NodeLimit": 10,
+    "Background": 2,
+    "Title": "TalentGroup.12102.1"
+  },
+  "12103": {
+    "Id": 12103,
+    "CharId": 121,
+    "PreGroup": 12102,
+    "NodeLimit": 10,
+    "Background": 3,
+    "Title": "TalentGroup.12103.1"
+  },
+  "12104": {
+    "Id": 12104,
+    "CharId": 121,
+    "PreGroup": 12103,
+    "NodeLimit": 10,
+    "Background": 4,
+    "Title": "TalentGroup.12104.1"
+  },
+  "12105": {
+    "Id": 12105,
+    "CharId": 121,
+    "PreGroup": 12104,
+    "NodeLimit": 10,
+    "Background": 5,
+    "Title": "TalentGroup.12105.1"
   }
 }

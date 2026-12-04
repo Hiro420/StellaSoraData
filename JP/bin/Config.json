@@ -3,6 +3,14 @@
     "Id": "AffinityMaxEffectLevel",
     "Value": "50"
   },
+  "InfinityTowerSeasonPrevLevelId": {
+    "Id": "InfinityTowerSeasonPrevLevelId",
+    "Value": "11090"
+  },
+  "InfinityTowerSeasonEndRemindTime": {
+    "Id": "InfinityTowerSeasonEndRemindTime",
+    "Value": "24"
+  },
   "DamageConvertToScoreRatio": {
     "Id": "DamageConvertToScoreRatio",
     "Value": "1"
@@ -195,6 +203,26 @@
     "Id": "BuildGeneratorConsumeItem",
     "Value": "30,2"
   },
+  "BuildGeneratorMasterPotentialTypeCount": {
+    "Id": "BuildGeneratorMasterPotentialTypeCount",
+    "Value": "8"
+  },
+  "BuildGeneratorAssistPotentialTypeCount": {
+    "Id": "BuildGeneratorAssistPotentialTypeCount",
+    "Value": "7"
+  },
+  "TowerExtraRewardItemId": {
+    "Id": "TowerExtraRewardItemId",
+    "Value": "33001"
+  },
+  "TowerExtraRewardQuantityWithWeight": {
+    "Id": "TowerExtraRewardQuantityWithWeight",
+    "Value": "{\"0\":80,\"1\":10,\"2\":10}"
+  },
+  "TowerExtraRewardWeeklyLimit": {
+    "Id": "TowerExtraRewardWeeklyLimit",
+    "Value": "10"
+  },
   "StarTowerGrowthItemIds": {
     "Id": "StarTowerGrowthItemIds",
     "Value": "51"
@@ -303,9 +331,13 @@
     "Id": "TraceHuntHardBossShowDef",
     "Value": "10"
   },
-  "TraceHuntHardOpenControlId": {
-    "Id": "TraceHuntHardOpenControlId",
-    "Value": "5"
+  "TraceHuntBlockControlId": {
+    "Id": "TraceHuntBlockControlId",
+    "Value": "8"
+  },
+  "TraceHuntSweepDifficultyStar": {
+    "Id": "TraceHuntSweepDifficultyStar",
+    "Value": "{\"1\":5,\"2\":5}"
   },
   "VampireTalentResetTimeInterval": {
     "Id": "VampireTalentResetTimeInterval",
