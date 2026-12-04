@@ -1421,6 +1421,115 @@
     "UltraEnergy": 1900000,
     "CheckSkillInterval": true
   },
+  "12110000": {
+    "Id": 12110000,
+    "Title": "Skill.12110000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_NormalAttack",
+    "Type": 1,
+    "BriefDesc": "Skill.12110000.13",
+    "Desc": "Skill.12110000.2",
+    "Icon": "Icon/Skill/12101_Normal",
+    "MaxLevel": 10,
+    "GetEnergyLimit": 103680,
+    "Param1": "HitDamage,DamageNum,121100001",
+    "Param2": "HitDamage,DamageNum,121100002",
+    "Param3": "HitDamage,DamageNum,121100003",
+    "Param4": "HitDamage,DamageNum,121100004"
+  },
+  "12120000": {
+    "Id": 12120000,
+    "Title": "Skill.12120000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Dodge",
+    "Type": 6,
+    "BriefDesc": "Skill.12120000.13",
+    "Desc": "Skill.12120000.2",
+    "Icon": "Icon/Skill/Common_Dodge",
+    "SkillCD": 10000,
+    "MaxLevel": 10
+  },
+  "12131000": {
+    "Id": 12131000,
+    "Title": "Skill.12131000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Skill_MainControl",
+    "Type": 3,
+    "BriefDesc": "Skill.12131000.13",
+    "Desc": "Skill.12131000.2",
+    "Icon": "Icon/Skill/12101_Skill_Main",
+    "SkillCD": 40000,
+    "MaxLevel": 10,
+    "GetEnergyLimit": 251868,
+    "Param1": "Shield,LevelUp,12100001,ReferenceScale,10KHdPct",
+    "Param2": "HitDamage,DamageNum,121310001",
+    "Param3": "HitDamage,DamageNum,121310002",
+    "Param4": "HitDamage,DamageNum,121310003",
+    "Param5": "HitDamage,DamageNum,121000001",
+    "Param6": "EffectValue,NoLevel,10120001,EffectTypeFirstSubtype,Enum,EAT",
+    "Param7": "EffectValue,NoLevel,10120001,EffectTypeParam1,HdPct",
+    "Param8": "BuffValue,NoLevel,10120001,Time,10K"
+  },
+  "12131001": {
+    "Id": 12131001,
+    "Title": "Skill.12131001.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Skill_Enhance_MainControl",
+    "Type": 3,
+    "BriefDesc": "Skill.12131001.13",
+    "Desc": "Skill.12131001.2",
+    "Icon": "Icon/Skill/12101_Skill_Main_Enhance",
+    "SkillCD": 40000,
+    "MaxLevel": 10,
+    "GetEnergyLimit": 251868
+  },
+  "12170000": {
+    "Id": 12170000,
+    "Title": "Skill.12170000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Rush",
+    "Type": 7,
+    "BriefDesc": "Skill.12170000.13",
+    "Desc": "Skill.12170000.2",
+    "Icon": "Icon/Skill/Common_Dodge",
+    "MaxLevel": 10
+  },
+  "12140000": {
+    "Id": 12140000,
+    "Title": "Skill.12140000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Ultra",
+    "Type": 5,
+    "BriefDesc": "Skill.12140000.13",
+    "Desc": "Skill.12140000.2",
+    "Icon": "Icon/Skill/12101_Ultra",
+    "SkillCD": 300000,
+    "MaxLevel": 10,
+    "UltraEnergy": 2850000,
+    "Param1": "HitDamage,DamageNum,121400001",
+    "Param2": "HitDamage,DamageNum,121400002",
+    "Param3": "HitDamage,DamageNum,121400004",
+    "Param4": "HitDamage,DamageNum,121400003"
+  },
+  "12132000": {
+    "Id": 12132000,
+    "Title": "Skill.12132000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_Skill_Support",
+    "Type": 4,
+    "BriefDesc": "Skill.12132000.13",
+    "Desc": "Skill.12132000.2",
+    "Icon": "Icon/Skill/12101_Skill_Support",
+    "SkillCD": 160000,
+    "MaxLevel": 10,
+    "Param1": "HitDamage,DamageNum,121320002",
+    "Param2": "BuffValue,NoLevel,12100101,Time,10K",
+    "Param3": "HitDamage,DamageNum,121320001"
+  },
+  "12133000": {
+    "Id": 12133000,
+    "Title": "Skill.12133000.1",
+    "FCPath": "AIScript.Character._12101.SkillScript_StrongStab_Support",
+    "Type": 4,
+    "BriefDesc": "Skill.12133000.13",
+    "Desc": "Skill.12133000.2",
+    "Icon": "Icon/Skill/12101_Skill_Support",
+    "SkillCD": 5000,
+    "MaxLevel": 10
+  },
   "11110001": {
     "Id": 11110001,
     "Title": "Skill.11110001.1",
@@ -7451,6 +7560,105 @@
     "BriefDesc": "Skill.1000642.13",
     "Desc": "Skill.1000642.2"
   },
+  "1000231": {
+    "Id": 1000231,
+    "Title": "Skill.1000231.1",
+    "FCPath": "AIScript.Monster._10002TuBoShuSheShou.Skill_Born_StoryActivity_19",
+    "Type": 1,
+    "BriefDesc": "Skill.1000231.13",
+    "Desc": "Skill.1000231.2",
+    "MaxLevel": 1
+  },
+  "1000350": {
+    "Id": 1000350,
+    "Title": "Skill.1000350.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_CommandThrow",
+    "Type": 2,
+    "BriefDesc": "Skill.1000350.13",
+    "Desc": "Skill.1000350.2",
+    "MaxLevel": 1
+  },
+  "1000351": {
+    "Id": 1000351,
+    "Title": "Skill.1000351.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_JumpSmash",
+    "Type": 2,
+    "BriefDesc": "Skill.1000351.13",
+    "Desc": "Skill.1000351.2",
+    "MaxLevel": 1
+  },
+  "1000352": {
+    "Id": 1000352,
+    "Title": "Skill.1000352.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_Charge",
+    "Type": 1,
+    "BriefDesc": "Skill.1000352.13",
+    "Desc": "Skill.1000352.2",
+    "MaxLevel": 1
+  },
+  "1000353": {
+    "Id": 1000353,
+    "Title": "Skill.1000353.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_Charge_1",
+    "Type": 1,
+    "BriefDesc": "Skill.1000353.13",
+    "Desc": "Skill.1000353.2",
+    "MaxLevel": 1
+  },
+  "1000354": {
+    "Id": 1000354,
+    "Title": "Skill.1000354.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_SummonSporeTrap_1",
+    "Type": 1,
+    "BriefDesc": "Skill.1000354.13",
+    "Desc": "Skill.1000354.2",
+    "MaxLevel": 1
+  },
+  "1000355": {
+    "Id": 1000355,
+    "Title": "Skill.1000355.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_SporeBarrage",
+    "Type": 2,
+    "BriefDesc": "Skill.1000355.13",
+    "Desc": "Skill.1000355.2",
+    "MaxLevel": 1
+  },
+  "1000356": {
+    "Id": 1000356,
+    "Title": "Skill.1000356.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_SummonSporeTrap",
+    "Type": 2,
+    "BriefDesc": "Skill.1000356.13",
+    "Desc": "Skill.1000356.2",
+    "MaxLevel": 1
+  },
+  "1000357": {
+    "Id": 1000357,
+    "Title": "Skill.1000357.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_MarmotSwarm",
+    "Type": 2,
+    "BriefDesc": "Skill.1000357.13",
+    "Desc": "Skill.1000357.2",
+    "MaxLevel": 1
+  },
+  "1000358": {
+    "Id": 1000358,
+    "Title": "Skill.1000358.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_CheerPerform",
+    "Type": 2,
+    "BriefDesc": "Skill.1000358.13",
+    "Desc": "Skill.1000358.2",
+    "MaxLevel": 1
+  },
+  "1000359": {
+    "Id": 1000359,
+    "Title": "Skill.1000359.1",
+    "FCPath": "AIScript.Monster._10003ShuZhuangShuStoryActivity.Skill_Spawn",
+    "Type": 2,
+    "BriefDesc": "Skill.1000359.13",
+    "Desc": "Skill.1000359.2",
+    "MaxLevel": 1
+  },
   "1100701": {
     "Id": 1100701,
     "Title": "Skill.1100701.1",
@@ -7683,6 +7891,42 @@
     "Type": 2,
     "BriefDesc": "Skill.1104122.13",
     "Desc": "Skill.1104122.2",
+    "MaxLevel": 1
+  },
+  "1101106": {
+    "Id": 1101106,
+    "Title": "Skill.1101106.1",
+    "FCPath": "AIScript.Monster._11011ZhongYeJingYing.Skill_FanSpray",
+    "Type": 2,
+    "BriefDesc": "Skill.1101106.13",
+    "Desc": "Skill.1101106.2",
+    "MaxLevel": 1
+  },
+  "1101107": {
+    "Id": 1101107,
+    "Title": "Skill.1101107.1",
+    "FCPath": "AIScript.Monster._11011ZhongYeJingYing.Skill_MineThrower",
+    "Type": 2,
+    "BriefDesc": "Skill.1101107.13",
+    "Desc": "Skill.1101107.2",
+    "MaxLevel": 1
+  },
+  "1101108": {
+    "Id": 1101108,
+    "Title": "Skill.1101108.1",
+    "FCPath": "AIScript.Monster._11011ZhongYeJingYing.Skill_TripleShoot",
+    "Type": 2,
+    "BriefDesc": "Skill.1101108.13",
+    "Desc": "Skill.1101108.2",
+    "MaxLevel": 1
+  },
+  "1101109": {
+    "Id": 1101109,
+    "Title": "Skill.1101109.1",
+    "FCPath": "AIScript.Monster._11011ZhongYeJingYing.Skill_Show",
+    "Type": 2,
+    "BriefDesc": "Skill.1101109.13",
+    "Desc": "Skill.1101109.2",
     "MaxLevel": 1
   },
   "1100301": {
@@ -12512,6 +12756,15 @@
     "Desc": "Skill.1001204.2",
     "MaxLevel": 1
   },
+  "1001206": {
+    "Id": 1001206,
+    "Title": "Skill.1001206.1",
+    "FCPath": "AIScript.Monster._10012FanRongZhiShiTi.Skill_Spawn_Infinity",
+    "Type": 2,
+    "BriefDesc": "Skill.1001206.13",
+    "Desc": "Skill.1001206.2",
+    "MaxLevel": 1
+  },
   "1001205": {
     "Id": 1001205,
     "Title": "Skill.1001205.1",
@@ -13979,6 +14232,24 @@
     "Type": 2,
     "BriefDesc": "Skill.1000162.13",
     "Desc": "Skill.1000162.2",
+    "MaxLevel": 1
+  },
+  "1000171": {
+    "Id": 1000171,
+    "Title": "Skill.1000171.1",
+    "FCPath": "AIScript.Monster._10001TuBoShu.Skill_Born_StoryActivity_19",
+    "Type": 2,
+    "BriefDesc": "Skill.1000171.13",
+    "Desc": "Skill.1000171.2",
+    "MaxLevel": 1
+  },
+  "1000172": {
+    "Id": 1000172,
+    "Title": "Skill.1000172.1",
+    "FCPath": "AIScript.Monster._10001TuBoShu.Skill_Death_StoryActivity_19",
+    "Type": 2,
+    "BriefDesc": "Skill.1000172.13",
+    "Desc": "Skill.1000172.2",
     "MaxLevel": 1
   },
   "1000402": {
@@ -20623,6 +20894,15 @@
     "Desc": "Skill.1701103.2",
     "MaxLevel": 1
   },
+  "1701199": {
+    "Id": 1701199,
+    "Title": "Skill.1701199.1",
+    "FCPath": "AIScript.Monster._17011QingNuWeiBing.CommonMove_Range",
+    "Type": 2,
+    "BriefDesc": "Skill.1701199.13",
+    "Desc": "Skill.1701199.2",
+    "MaxLevel": 1
+  },
   "1702101": {
     "Id": 1702101,
     "Title": "Skill.1702101.1",
@@ -22673,7 +22953,7 @@
     "Id": 9000201,
     "Title": "Skill.9000201.1",
     "FCPath": "AIScript.Monster._90002WuRenJi.Skill_Attack_LookAt",
-    "Type": 1,
+    "Type": 2,
     "BriefDesc": "Skill.9000201.13",
     "Desc": "Skill.9000201.2"
   },
@@ -22681,7 +22961,7 @@
     "Id": 9000202,
     "Title": "Skill.9000202.1",
     "FCPath": "AIScript.Monster._90002WuRenJi.Skill_RunAway_API",
-    "Type": 1,
+    "Type": 2,
     "BriefDesc": "Skill.9000202.13",
     "Desc": "Skill.9000202.2"
   },
@@ -22689,7 +22969,7 @@
     "Id": 9001301,
     "Title": "Skill.9001301.1",
     "FCPath": "AIScript.Monster._90013WuRenJi.Skill_Boom",
-    "Type": 1,
+    "Type": 2,
     "BriefDesc": "Skill.9001301.13",
     "Desc": "Skill.9001301.2"
   },

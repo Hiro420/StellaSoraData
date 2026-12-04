@@ -1975,6 +1975,82 @@
     "Theme": 101,
     "MonsterLv": 1
   },
+  "1231211": {
+    "Id": 1231211,
+    "TrialChar": 121,
+    "TrialSectType": 1,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_12101",
+    "TrialBuild": 12101,
+    "QuestFlow": [
+      1000101,
+      1000102,
+      1000103,
+      1000104
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
+  "1231212": {
+    "Id": 1231212,
+    "TrialChar": 121,
+    "TrialSectType": 2,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_12102",
+    "TrialBuild": 12102,
+    "QuestFlow": [
+      1000201,
+      1000202,
+      1000203,
+      1000204
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
+  "1231213": {
+    "Id": 1231213,
+    "TrialChar": 121,
+    "TrialSectType": 3,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_12103",
+    "TrialBuild": 12103,
+    "QuestFlow": [
+      1000301,
+      1000302,
+      1000303,
+      1000304
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
+  "1231214": {
+    "Id": 1231214,
+    "TrialChar": 121,
+    "TrialSectType": 4,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_12104",
+    "TrialBuild": 12104,
+    "QuestFlow": [
+      1000401,
+      1000402,
+      1000403,
+      1000404
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
   "2134031": {
     "Id": 2134031,
     "TrialChar": 134,
@@ -2462,6 +2538,44 @@
       1560602,
       1560603,
       1560604
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
+  "2132041": {
+    "Id": 2132041,
+    "TrialChar": 132,
+    "TrialSectType": 5,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_13205",
+    "TrialBuild": 132041,
+    "QuestFlow": [
+      1320501,
+      1320502,
+      1320503,
+      1320504
+    ],
+    "BGM": "travelerTrail_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop",
+    "DungeonDelay": 45000,
+    "Theme": 101,
+    "MonsterLv": 1
+  },
+  "2132042": {
+    "Id": 2132042,
+    "TrialChar": 132,
+    "TrialSectType": 6,
+    "SceneName": "Levels/TrainingLevels/TrainingLevels_01/TrainingLevels_01",
+    "ConfigPrefabName": "TutorialLevel_13206",
+    "TrialBuild": 132042,
+    "QuestFlow": [
+      1320601,
+      1320602,
+      1320603,
+      1320604
     ],
     "BGM": "travelerTrail_combatNormal_setState",
     "LeaveTriggerEvent": "amb_city_all_stop",

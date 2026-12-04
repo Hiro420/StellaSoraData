@@ -774,6 +774,17 @@
     ],
     "ThinkInterval": 2000
   },
+  "1000231": {
+    "Id": 1000231,
+    "ComboGroupPath": "Monster/10002TuBoShuSheShou/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000231,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      100022102,
+      100022199
+    ],
+    "ThinkInterval": 2000
+  },
   "1000602": {
     "Id": 1000602,
     "ComboGroupPath": "Monster/10006QingXiao/Combo/ComboGroup",
@@ -1029,6 +1040,36 @@
     ],
     "ThinkInterval": 5000
   },
+  "1101101": {
+    "Id": 1101101,
+    "ComboGroupPath": "Monster/11011ZhongYeJingYing/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      110110140,
+      110110110,
+      110110120,
+      110110130,
+      110110150
+    ],
+    "ThinkInterval": 5000
+  },
+  "1000301": {
+    "Id": 1000301,
+    "ComboGroupPath": "Monster/10003ShuZhuangShu/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000359,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._10003ShuZhuangShu.Action",
+    "ThinkInterval": 2000
+  },
+  "1000302": {
+    "Id": 1000302,
+    "ComboGroupPath": "Monster/10003ShuZhuangShu/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000359,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._10003ShuZhuangShu.Action_Lv2",
+    "ThinkInterval": 2000
+  },
   "1000303": {
     "Id": 1000303,
     "ComboGroupPath": "Monster/10003ShuZhuangShu/Combo/ComboGroup_FixedRogueLikeStageOne",
@@ -1061,6 +1102,14 @@
       100030320,
       100030330
     ],
+    "ThinkInterval": 2000
+  },
+  "1000311": {
+    "Id": 1000311,
+    "ComboGroupPath": "Monster/10003ShuZhuangShu/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000354,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._10003ShuZhuangShu.Action_Lv2",
     "ThinkInterval": 2000
   },
   "1001501": {
@@ -6568,6 +6617,16 @@
     "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
     "CheckAchievement": true
   },
+  "1001240": {
+    "Id": 1001240,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Water/ComboGroup_Water",
+    "SpawnShowSkillId": 1001201,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Water._10012FanRongZhiShiTi.FanRong_Water_Action_Lv2_TraceHunt",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
   "8101223": {
     "Id": 8101223,
     "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Dark/ComboGroup_Dark",
@@ -6634,6 +6693,16 @@
     "SpawnShowSkillId": 1001204,
     "DieSkillId": 9999990,
     "ActionAIPath": "AIScript.Monster._FanRong_Light._10012FanRongZhiShiTi.FanRong_Light_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "7301223": {
+    "Id": 7301223,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 1001206,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Dark._10012FanRongZhiShiTi.FanRong_Dark_Action_Lv2",
     "ThinkInterval": 2000,
     "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
     "CheckAchievement": true
@@ -7122,6 +7191,28 @@
     "Id": 1000151,
     "ComboGroupPath": "Monster/10001TuBoShu/Combo/ComboGroup_BanShenShu",
     "SpawnShowSkillId": 1000162,
+    "ActionBranchIds": [
+      100015110,
+      100019198
+    ],
+    "ThinkInterval": 2000
+  },
+  "1000152": {
+    "Id": 1000152,
+    "ComboGroupPath": "Monster/10001TuBoShu/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000171,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      100015110,
+      100019198
+    ],
+    "ThinkInterval": 2000
+  },
+  "1000153": {
+    "Id": 1000153,
+    "ComboGroupPath": "Monster/10001TuBoShu/Combo/StoryActivity_19/ComboGroup",
+    "SpawnShowSkillId": 1000171,
+    "DieSkillId": 1000172,
     "ActionBranchIds": [
       100015110,
       100019198
@@ -8455,6 +8546,18 @@
     "ActionBranchIds": [
       140110103,
       140110198
+    ],
+    "ThinkInterval": 5000
+  },
+  "1401173": {
+    "Id": 1401173,
+    "ComboGroupPath": "Monster/14011YuanChengLvRen/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      140110101,
+      140110199,
+      730010101
     ],
     "ThinkInterval": 5000
   },
@@ -9851,6 +9954,14 @@
     "SpawnShowSkillId": 5025129,
     "DieSkillId": 9999990,
     "ActionAIPath": "AIScript.Monster._Boss._Fire._50251ShanDianLieQuan.MiniBoss_Fire_Action_Lv2",
+    "ThinkInterval": 2000
+  },
+  "5025122": {
+    "Id": 5025122,
+    "ComboGroupPath": "Monster/50251ShanDianLieQuan/Combo/Boss/Fire/ComboGroup_Boss_Fire",
+    "SpawnShowSkillId": 5025129,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._Boss._Fire._50251ShanDianLieQuan.MiniBoss_Fire_Action_Lv2_TraceHunt",
     "ThinkInterval": 2000
   },
   "5025130": {
@@ -11424,6 +11535,19 @@
     ],
     "ThinkInterval": 2000
   },
+  "1701173": {
+    "Id": 1701173,
+    "ComboGroupPath": "Monster/17011QingNuWeiBing/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      170110101,
+      140110199,
+      140110198,
+      730010101
+    ],
+    "ThinkInterval": 2000
+  },
   "1701102": {
     "Id": 1701102,
     "ComboGroupPath": "Monster/17011QingNuWeiBing/Combo/ComboGroup",
@@ -11619,6 +11743,13 @@
     "DieSkillId": 9999990,
     "ActionAIPath": "AIScript.Monster._18011LiMingFaShi.Action_9_3",
     "ThinkInterval": 2000
+  },
+  "1801173": {
+    "Id": 1801173,
+    "ComboGroupPath": "Monster/18011LiMingFaShi/Combo/ComboGroup",
+    "SpawnShowSkillId": 1800108,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._18011LiMingFaShi.Action_Infinity"
   },
   "1802101": {
     "Id": 1802101,

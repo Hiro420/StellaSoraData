@@ -1079,6 +1079,33 @@
     "ItemId": 2,
     "ItemQty": 20
   },
+  "124": {
+    "Id": 124,
+    "CharId": 121,
+    "Sort": 1,
+    "Cond": 401,
+    "Params": "[121,10]",
+    "ItemId": 2,
+    "ItemQty": 5
+  },
+  "125": {
+    "Id": 125,
+    "CharId": 121,
+    "Sort": 2,
+    "Cond": 401,
+    "Params": "[121,20]",
+    "ItemId": 2,
+    "ItemQty": 10
+  },
+  "126": {
+    "Id": 126,
+    "CharId": 121,
+    "Sort": 3,
+    "Cond": 401,
+    "Params": "[121,29]",
+    "ItemId": 2,
+    "ItemQty": 20
+  },
   "127": {
     "Id": 127,
     "CharId": 162,

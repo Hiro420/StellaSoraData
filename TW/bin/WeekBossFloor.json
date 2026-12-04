@@ -178,5 +178,35 @@
     "LeaveTriggerEvent": "amb_roguelike_all_stop",
     "MonsterLv": 3,
     "DungeonDelay": 38000
+  },
+  "6207101": {
+    "Id": 6207101,
+    "SceneName": "Levels/StoryActivity/StoryActivity_9/StoryActivity_9_Boss_HaSaNa",
+    "ConfigPrefabName": "HaSaNa_WeekBoss",
+    "Theme": 118,
+    "BGM": "hasaNa_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_coast_all_stop",
+    "MonsterLv": 1,
+    "DungeonDelay": 40000
+  },
+  "6207102": {
+    "Id": 6207102,
+    "SceneName": "Levels/StoryActivity/StoryActivity_9/StoryActivity_9_Boss_HaSaNa",
+    "ConfigPrefabName": "HaSaNa_WeekBoss",
+    "Theme": 118,
+    "BGM": "hasaNa_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_coast_all_stop",
+    "MonsterLv": 2,
+    "DungeonDelay": 40000
+  },
+  "6207103": {
+    "Id": 6207103,
+    "SceneName": "Levels/StoryActivity/StoryActivity_9/StoryActivity_9_Boss_HaSaNa",
+    "ConfigPrefabName": "HaSaNa_WeekBoss",
+    "Theme": 118,
+    "BGM": "hasaNa_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_coast_all_stop",
+    "MonsterLv": 3,
+    "DungeonDelay": 40000
   }
 }

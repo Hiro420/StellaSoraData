@@ -828,6 +828,16 @@
     "LeaveTriggerEvent": "amb_900001_all_stop",
     "MonsterLv": 1
   },
+  "9920308": {
+    "Id": 9920308,
+    "SceneName": "Levels/StoryActivity/StoryActivity_18/StoryActivity_18_001_A_01",
+    "ConfigPrefabName": "StoryActivity_18_001_A_N1",
+    "Theme": 486,
+    "BGM": "maoYan_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_maoYan_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.DcValueActivity_LevelController"
+  },
   "9920309": {
     "Id": 9920309,
     "SceneName": "Levels/StoryActivity/StoryActivity_18/StoryActivity_18_Boss_A_01",
@@ -837,5 +847,34 @@
     "LeaveTriggerEvent": "amb_10113_all_stop",
     "MonsterLv": 1,
     "IntroCutscene": "fx_m31801_base_Born_TL"
+  },
+  "9920311": {
+    "Id": 9920311,
+    "SceneName": "Levels/StoryActivity/StoryActivity_18/StoryActivity_18_001_A_01",
+    "ConfigPrefabName": "StoryActivity_18_001_A_N1",
+    "Theme": 486,
+    "BGM": "forest_explore_setState",
+    "LeaveTriggerEvent": "amb_forest_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.DcValueActivity_LevelController"
+  },
+  "9920312": {
+    "Id": 9920312,
+    "SceneName": "Levels/StoryActivity/StoryActivity_18/StoryActivity_18_011_A_01",
+    "ConfigPrefabName": "StoryActivity_18_011_A_H4",
+    "Theme": 486,
+    "BGM": "forest_explore_setState",
+    "LeaveTriggerEvent": "amb_forest_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.DcValueActivity_LevelController"
+  },
+  "9920313": {
+    "Id": 9920313,
+    "SceneName": "Levels/Main/Forest/Forest02",
+    "ConfigPrefabName": "StoryActivity_19_Boss_C4",
+    "Theme": 492,
+    "BGM": "forest_combatElite_setState",
+    "LeaveTriggerEvent": "amb_forest_all_stop",
+    "MonsterLv": 1
   }
 }

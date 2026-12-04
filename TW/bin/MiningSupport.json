@@ -334,5 +334,69 @@
     "SkillDes": "MiningSupport.607.2",
     "SupportEffect": 8,
     "SupportParams": "[100,2]"
+  },
+  "701": {
+    "Id": 701,
+    "CharIcon": "Icon/Head/head_12101",
+    "SkillName": "MiningSupport.701.1",
+    "SkillDes": "MiningSupport.701.2",
+    "SupportEffect": 9,
+    "SupportParams": "[3,1]"
+  },
+  "702": {
+    "Id": 702,
+    "CharIcon": "Icon/Head/head_11201",
+    "SkillName": "MiningSupport.702.1",
+    "SkillDes": "MiningSupport.702.2",
+    "SupportEffect": 10,
+    "SupportParams": "[1,1]"
+  },
+  "703": {
+    "Id": 703,
+    "CharIcon": "Icon/Head/head_12301",
+    "SkillName": "MiningSupport.703.1",
+    "SkillDes": "MiningSupport.703.2",
+    "SupportEffect": 5,
+    "SupportParams": "[3,2,1]"
+  },
+  "704": {
+    "Id": 704,
+    "CharIcon": "Icon/Head/head_10301",
+    "SkillName": "MiningSupport.704.1",
+    "SkillDes": "MiningSupport.704.2",
+    "SupportEffect": 3,
+    "SupportParams": "[3,1]"
+  },
+  "705": {
+    "Id": 705,
+    "CharIcon": "Icon/Head/head_11101",
+    "SkillName": "MiningSupport.705.1",
+    "SkillDes": "MiningSupport.705.2",
+    "SupportEffect": 4,
+    "SupportParams": "[2,50]"
+  },
+  "706": {
+    "Id": 706,
+    "CharIcon": "Icon/Head/head_17701",
+    "SkillName": "MiningSupport.706.1",
+    "SkillDes": "MiningSupport.706.2",
+    "SupportEffect": 7,
+    "SupportParams": "[4,1,4,2]"
+  },
+  "707": {
+    "Id": 707,
+    "CharIcon": "Icon/Head/head_11001",
+    "SkillName": "MiningSupport.707.1",
+    "SkillDes": "MiningSupport.707.2",
+    "SupportEffect": 6,
+    "SupportParams": "[1,3,1]"
+  },
+  "708": {
+    "Id": 708,
+    "CharIcon": "Icon/Head/head_13801",
+    "SkillName": "MiningSupport.708.1",
+    "SkillDes": "MiningSupport.708.2",
+    "SupportEffect": 4,
+    "SupportParams": "[3,100]"
   }
 }

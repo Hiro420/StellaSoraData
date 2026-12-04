@@ -448,5 +448,14 @@
     "Theme": 105,
     "BGM": "endlessTower_combatBoss_setState",
     "LeaveTriggerEvent": "amb_endlessTower_all_stop"
+  },
+  "731001": {
+    "Id": 731001,
+    "SceneName": "Levels/InfinityTower/InfinityTower_Common_02",
+    "ConfigPrefabName": "InfinityTower_Common_02",
+    "ContinuePrefabName": "InfinityTower_Common_02",
+    "Theme": 7,
+    "BGM": "endlessTower_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_endlessTower_all_stop"
   }
 }

@@ -239,6 +239,21 @@
     "EndTime": "2026-12-04T03:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_103001_lang"
   },
+  "103008": {
+    "Id": 103008,
+    "SortId": 5,
+    "ActivityType": 21,
+    "Name": "紧急悬赏（短期4天）",
+    "PreLimit": 1,
+    "LimitParam": "3",
+    "PlayCond": 1,
+    "PlayCondParams": "3",
+    "StartType": 2,
+    "StartTime": "2026-12-18T04:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-22T03:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_103001_lang"
+  },
   "103012": {
     "Id": 103012,
     "SortId": 5,
@@ -996,6 +1011,19 @@
     "EndType": 2,
     "EndTime": "2026-11-03T04:00:00+08:00"
   },
+  "400019": {
+    "Id": 400019,
+    "MidGroupId": 10114,
+    "SortId": 4,
+    "ActivityType": 3,
+    "Name": "幸运寻宝铲7期 枫 2.2",
+    "ActivityThemeType": 24,
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-18T04:00:00+08:00",
+    "MiniGameRedDot": 1140304
+  },
   "400020": {
     "Id": 400020,
     "MidGroupId": 10113,
@@ -1360,6 +1388,23 @@
     "EndTime": "2026-12-05T03:59:59+08:00",
     "EnterRes": "Icon/Banner/banner_avtivity_m",
     "TabBgRes": "Icon/Banner/tab_activity_jointdrill"
+  },
+  "520001": {
+    "Id": 520001,
+    "SortId": 13,
+    "ActivityType": 13,
+    "Name": "巅峰巡回S1",
+    "SpecialParam": "SeasonTower;7301",
+    "PreLimit": 1,
+    "LimitParam": "4",
+    "PlayCond": 1,
+    "PlayCondParams": "4",
+    "StartType": 2,
+    "StartTime": "2026-12-18T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-25T10:59:59+08:00",
+    "EnterRes": "Icon/Banner/banner_infinitytower_season_lang",
+    "TabBgRes": "Icon/Banner/tab_infinitytower_season_lang"
   },
   "600001": {
     "Id": 600001,
@@ -1807,6 +1852,28 @@
     "EndType": 2,
     "EndTime": "2026-12-01T10:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_trial_143"
+  },
+  "700136": {
+    "Id": 700136,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-枫",
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-22T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_121_lang"
+  },
+  "700137": {
+    "Id": 700137,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-猫眼",
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-18T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_114_lang"
   },
   "1010001": {
     "Id": 1010001,
@@ -2396,7 +2463,7 @@
     "Id": 1110701,
     "SortId": 3,
     "ActivityType": 1,
-    "Name": "火垂卡池复刻纪念任务",
+    "Name": "#火垂复刻卡池纪念活动（1周年尘沙版本）",
     "SpecialParam": "1010702",
     "PreLimit": 1,
     "LimitParam": "5",
@@ -2547,6 +2614,22 @@
     "StartTime": "2026-06-16T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-07-07T10:59:59+08:00"
+  },
+  "1110901": {
+    "Id": 1110901,
+    "SortId": 3,
+    "ActivityType": 1,
+    "Name": "#猫眼 复刻卡池纪念任务",
+    "SpecialParam": "1010902",
+    "PreLimit": 1,
+    "LimitParam": "5",
+    "PlayCond": 1,
+    "PlayCondParams": "5",
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-18T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_1110901_lang"
   },
   "1010901": {
     "Id": 1010901,
@@ -2957,5 +3040,53 @@
     "StartTime": "2026-11-13T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-12-04T10:59:59+08:00"
+  },
+  "1011401": {
+    "Id": 1011401,
+    "MidGroupId": 10114,
+    "SortId": 8,
+    "ActivityType": 9,
+    "Name": "枫战斗关卡",
+    "ActivityThemeType": 24,
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-18T04:00:00+08:00"
+  },
+  "1011402": {
+    "Id": 1011402,
+    "MidGroupId": 10114,
+    "SortId": 10,
+    "ActivityType": 30,
+    "Name": "枫活动剧情",
+    "ActivityThemeType": 24,
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-18T04:00:00+08:00"
+  },
+  "1011403": {
+    "Id": 1011403,
+    "MidGroupId": 10114,
+    "SortId": 11,
+    "ActivityType": 11,
+    "Name": "枫活动任务",
+    "ActivityThemeType": 24,
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-22T10:59:59+08:00"
+  },
+  "1011404": {
+    "Id": 1011404,
+    "MidGroupId": 10114,
+    "SortId": 12,
+    "ActivityType": 12,
+    "Name": "枫活动商店",
+    "ActivityThemeType": 24,
+    "StartType": 2,
+    "StartTime": "2026-12-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2026-12-22T10:59:59+08:00"
   }
 }
