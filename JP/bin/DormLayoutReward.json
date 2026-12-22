@@ -51,5 +51,28 @@
     "RewardId1": 2,
     "Qty1": 50,
     "GetWay": "DormLayoutReward.731003.4"
+  },
+  "731004": {
+    "Id": 731004,
+    "RoomType": 1,
+    "FurnitureCount": 57,
+    "RoomLayoutName": "DormLayoutReward.731004.1",
+    "RoomLayoutDesc": "DormLayoutReward.731004.2",
+    "RoomLayoutTag": "DormLayoutReward.731004.3",
+    "RoomLayoutListIcon": "Icon/DormRoomLayout/DormRoomLayout_1004",
+    "RewardId1": 2,
+    "Qty1": 50,
+    "GetWay": "DormLayoutReward.731004.4"
+  },
+  "731005": {
+    "Id": 731005,
+    "FurnitureCount": 115,
+    "RoomLayoutName": "DormLayoutReward.731005.1",
+    "RoomLayoutDesc": "DormLayoutReward.731005.2",
+    "RoomLayoutTag": "DormLayoutReward.731005.3",
+    "RoomLayoutListIcon": "Icon/DormRoomLayout/DormRoomLayout_1005",
+    "RewardId1": 2,
+    "Qty1": 50,
+    "GetWay": "DormLayoutReward.731005.4"
   }
 }

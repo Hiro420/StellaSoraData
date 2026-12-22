@@ -384,5 +384,117 @@
     "Desc": "ActivityPenguinCardQuest.305004.1",
     "Item1": 503,
     "Qty1": 5
+  },
+  "107001": {
+    "Id": 107001,
+    "Group": 701,
+    "FinishType": 134,
+    "FinishParams": "[1071,1]",
+    "Desc": "ActivityPenguinCardQuest.107001.1",
+    "Item1": 35001,
+    "Qty1": 100
+  },
+  "107002": {
+    "Id": 107002,
+    "Group": 701,
+    "FinishType": 134,
+    "FinishParams": "[1072,1]",
+    "Desc": "ActivityPenguinCardQuest.107002.1",
+    "Item1": 35002,
+    "Qty1": 100
+  },
+  "107003": {
+    "Id": 107003,
+    "Group": 701,
+    "FinishType": 134,
+    "FinishParams": "[1073,1]",
+    "Desc": "ActivityPenguinCardQuest.107003.1",
+    "Item1": 35003,
+    "Qty1": 100
+  },
+  "107004": {
+    "Id": 107004,
+    "Group": 701,
+    "FinishType": 134,
+    "FinishParams": "[1074,1]",
+    "Desc": "ActivityPenguinCardQuest.107004.1",
+    "Item1": 35000,
+    "Qty1": 20
+  },
+  "207001": {
+    "Id": 207001,
+    "Group": 702,
+    "FinishType": 151,
+    "FinishParams": "[800007,300000]",
+    "Desc": "ActivityPenguinCardQuest.207001.1",
+    "AimNumShow": 300000,
+    "Item1": 1,
+    "Qty1": 1500000
+  },
+  "207002": {
+    "Id": 207002,
+    "Group": 702,
+    "FinishType": 151,
+    "FinishParams": "[800007,600000]",
+    "Desc": "ActivityPenguinCardQuest.207002.1",
+    "AimNumShow": 600000,
+    "Item1": 1,
+    "Qty1": 1500000
+  },
+  "207003": {
+    "Id": 207003,
+    "Group": 702,
+    "FinishType": 151,
+    "FinishParams": "[800007,1000000]",
+    "Desc": "ActivityPenguinCardQuest.207003.1",
+    "AimNumShow": 1000000,
+    "Item1": 1,
+    "Qty1": 1500000
+  },
+  "207004": {
+    "Id": 207004,
+    "Group": 702,
+    "FinishType": 151,
+    "FinishParams": "[800007,2000000]",
+    "Desc": "ActivityPenguinCardQuest.207004.1",
+    "AimNumShow": 2000000,
+    "Item1": 1,
+    "Qty1": 1500000
+  },
+  "307001": {
+    "Id": 307001,
+    "Group": 703,
+    "FinishType": 133,
+    "FinishParams": "[200000]",
+    "Desc": "ActivityPenguinCardQuest.307001.1",
+    "Item1": 35001,
+    "Qty1": 100
+  },
+  "307002": {
+    "Id": 307002,
+    "Group": 703,
+    "FinishType": 133,
+    "FinishParams": "[300000]",
+    "Desc": "ActivityPenguinCardQuest.307002.1",
+    "Item1": 35003,
+    "Qty1": 100
+  },
+  "307003": {
+    "Id": 307003,
+    "Group": 703,
+    "FinishType": 133,
+    "FinishParams": "[400000]",
+    "Desc": "ActivityPenguinCardQuest.307003.1",
+    "Item1": 35002,
+    "Qty1": 100
+  },
+  "307004": {
+    "Id": 307004,
+    "Group": 703,
+    "FinishType": 133,
+    "FinishParams": "[500000]",
+    "Desc": "ActivityPenguinCardQuest.307004.1",
+    "Item1": 503,
+    "Qty1": 5
   }
 }

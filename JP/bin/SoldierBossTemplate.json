@@ -50,5 +50,47 @@
     "Title": "SoldierBossTemplate.104.2",
     "Desc": "SoldierBossTemplate.104.3",
     "TechNodeId": 10005
+  },
+  "105": {
+    "Id": 105,
+    "Name": "SoldierBossTemplate.105.1",
+    "Personality_Intuition": 6,
+    "Personality_Analysis": 6,
+    "Personality_Chaos": 2,
+    "SoldierPlayerHead": "Icon/SoldierPlayerHead/playerhead_main_CC",
+    "SoldierRoleSkillType": 3,
+    "SoldierRoleSkillIcon": "Icon/SoldierSkill/soldierplayerskill_main_CC",
+    "Title": "SoldierBossTemplate.105.2",
+    "Desc": "SoldierBossTemplate.105.3",
+    "Path": "AIScript.Soldier.SoldierPlayerPassive.SoldierPlayerPassive_5",
+    "TechNodeId": 10028
+  },
+  "106": {
+    "Id": 106,
+    "Name": "SoldierBossTemplate.106.1",
+    "Personality_Intuition": 6,
+    "Personality_Analysis": 2,
+    "Personality_Chaos": 6,
+    "SoldierPlayerHead": "Icon/SoldierPlayerHead/playerhead_main_BB",
+    "SoldierRoleSkillType": 3,
+    "SoldierRoleSkillIcon": "Icon/SoldierSkill/soldierplayerskill_main_BB",
+    "Title": "SoldierBossTemplate.106.2",
+    "Desc": "SoldierBossTemplate.106.3",
+    "Path": "AIScript.Soldier.SoldierPlayerPassive.SoldierPlayerPassive_6",
+    "TechNodeId": 10029
+  },
+  "107": {
+    "Id": 107,
+    "Name": "SoldierBossTemplate.107.1",
+    "Personality_Intuition": 2,
+    "Personality_Analysis": 6,
+    "Personality_Chaos": 6,
+    "SoldierPlayerHead": "Icon/SoldierPlayerHead/playerhead_main_AA",
+    "SoldierRoleSkillType": 3,
+    "SoldierRoleSkillIcon": "Icon/SoldierSkill/soldierplayerskill_main_AA",
+    "Title": "SoldierBossTemplate.107.2",
+    "Desc": "SoldierBossTemplate.107.3",
+    "Path": "AIScript.Soldier.SoldierPlayerPassive.SoldierPlayerPassive_7",
+    "TechNodeId": 10030
   }
 }

@@ -3954,5 +3954,97 @@
     "CompleteCondParams": "[162,16]",
     "AffinityExp": 500,
     "Param1": "16"
+  },
+  "16601": {
+    "Id": 16601,
+    "Desc": "AffinityQuest.16601.1",
+    "SortId": 2,
+    "CharId": 166,
+    "CompleteCond": 78,
+    "CompleteCondParams": "[166,1]",
+    "AffinityExp": 100,
+    "Param1": "1"
+  },
+  "16602": {
+    "Id": 16602,
+    "Desc": "AffinityQuest.16602.1",
+    "SortId": 5,
+    "CharId": 166,
+    "CompleteCond": 73,
+    "CompleteCondParams": "[1,166]",
+    "AffinityExp": 150,
+    "Param1": "1"
+  },
+  "16603": {
+    "Id": 16603,
+    "Desc": "AffinityQuest.16603.1",
+    "SortId": 1,
+    "CharId": 166,
+    "CompleteCond": 13,
+    "CompleteCondParams": "[166,2]",
+    "AffinityExp": 50,
+    "Param1": "2"
+  },
+  "16604": {
+    "Id": 16604,
+    "Desc": "AffinityQuest.16604.1",
+    "SortId": 3,
+    "CharId": 166,
+    "CompleteCond": 9,
+    "CompleteCondParams": "[166,3]",
+    "AffinityExp": 100,
+    "Param1": "3"
+  },
+  "16605": {
+    "Id": 16605,
+    "Desc": "AffinityQuest.16605.1",
+    "SortId": 4,
+    "CharId": 166,
+    "CompleteCond": 526,
+    "CompleteCondParams": "[166,1,2300]",
+    "AffinityExp": 100,
+    "Param1": "1",
+    "Param2": "6"
+  },
+  "16606": {
+    "Id": 16606,
+    "Desc": "AffinityQuest.16606.1",
+    "SortId": 6,
+    "CharId": 166,
+    "CompleteCond": 13,
+    "CompleteCondParams": "[166,5]",
+    "AffinityExp": 150,
+    "Param1": "5"
+  },
+  "16607": {
+    "Id": 16607,
+    "Desc": "AffinityQuest.16607.1",
+    "SortId": 7,
+    "CharId": 166,
+    "CompleteCond": 79,
+    "CompleteCondParams": "[166,4]",
+    "AffinityExp": 150,
+    "Param1": "4"
+  },
+  "16608": {
+    "Id": 16608,
+    "Desc": "AffinityQuest.16608.1",
+    "SortId": 8,
+    "CharId": 166,
+    "CompleteCond": 526,
+    "CompleteCondParams": "[166,1,8040]",
+    "AffinityExp": 500,
+    "Param1": "1",
+    "Param2": "28"
+  },
+  "16609": {
+    "Id": 16609,
+    "Desc": "AffinityQuest.16609.1",
+    "SortId": 9,
+    "CharId": 166,
+    "CompleteCond": 525,
+    "CompleteCondParams": "[166,16]",
+    "AffinityExp": 500,
+    "Param1": "16"
   }
 }

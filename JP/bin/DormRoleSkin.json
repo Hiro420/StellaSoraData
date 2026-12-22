@@ -2,95 +2,185 @@
   "910001": {
     "Id": 910001,
     "Model_SD": "Actor_SD/NPC/910001/910001_Actor",
-    "Icon": "Icon/Head/head_9100"
+    "IsShow": true,
+    "UnlockChar": 9100,
+    "Icon": "Icon/Head/head_9100",
+    "GroupId": 1,
+    "Name": "DormRoleSkin.910001.1",
+    "Source": "DormRoleSkin.910001.2"
   },
   "910101": {
     "Id": 910101,
     "Model_SD": "Actor_SD/NPC/910101/910101_Actor",
-    "Icon": "Icon/Head/head_9101"
+    "IsShow": true,
+    "UnlockChar": 9101,
+    "Icon": "Icon/Head/head_9101",
+    "GroupId": 1,
+    "Name": "DormRoleSkin.910101.1",
+    "Source": "DormRoleSkin.910101.2"
+  },
+  "910002": {
+    "Id": 910002,
+    "Model_SD": "Actor_SD/NPC/910002/910002_Actor",
+    "IsShow": true,
+    "UnlockChar": 9100,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/Head/head_910002",
+    "GroupId": 2,
+    "Name": "DormRoleSkin.910002.1",
+    "Source": "DormRoleSkin.910002.2"
+  },
+  "910102": {
+    "Id": 910102,
+    "Model_SD": "Actor_SD/NPC/910102/910102_Actor",
+    "IsShow": true,
+    "UnlockChar": 9101,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/Head/head_910102",
+    "GroupId": 2,
+    "Name": "DormRoleSkin.910102.1",
+    "Source": "DormRoleSkin.910102.2"
   },
   "10301": {
     "Id": 10301,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/10301/10301_Actor",
+    "IsShow": true,
     "UnlockChar": 103,
-    "Icon": "Icon/Head/head_10301"
+    "Icon": "Icon/Head/head_10301",
+    "Name": "DormRoleSkin.10301.1",
+    "Source": "DormRoleSkin.10301.2"
   },
   "11001": {
     "Id": 11001,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/11001/11001_Actor",
+    "IsShow": true,
     "UnlockChar": 110,
-    "Icon": "Icon/Head/head_11001"
+    "Icon": "Icon/Head/head_11001",
+    "Name": "DormRoleSkin.11001.1",
+    "Source": "DormRoleSkin.11001.2"
   },
   "11101": {
     "Id": 11101,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/11101/11101_Actor",
+    "IsShow": true,
     "UnlockChar": 111,
-    "Icon": "Icon/Head/head_11101"
+    "Icon": "Icon/Head/head_11101",
+    "Name": "DormRoleSkin.11101.1",
+    "Source": "DormRoleSkin.11101.2"
   },
   "11201": {
     "Id": 11201,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/11201/11201_Actor",
+    "IsShow": true,
     "UnlockChar": 112,
-    "Icon": "Icon/Head/head_11201"
+    "Icon": "Icon/Head/head_11201",
+    "Name": "DormRoleSkin.11201.1",
+    "Source": "DormRoleSkin.11201.2"
   },
   "12101": {
     "Id": 12101,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/12101/12101_Actor",
+    "IsShow": true,
     "UnlockChar": 121,
-    "Icon": "Icon/Head/head_12101"
+    "Icon": "Icon/Head/head_12101",
+    "Name": "DormRoleSkin.12101.1",
+    "Source": "DormRoleSkin.12101.2"
   },
   "13301": {
     "Id": 13301,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/13301/13301_Actor",
+    "IsShow": true,
     "UnlockChar": 133,
-    "Icon": "Icon/Head/head_13301"
+    "Icon": "Icon/Head/head_13301",
+    "Name": "DormRoleSkin.13301.1",
+    "Source": "DormRoleSkin.13301.2"
   },
   "13401": {
     "Id": 13401,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/13401/13401_Actor",
+    "IsShow": true,
     "UnlockChar": 134,
-    "Icon": "Icon/Head/head_13401"
+    "Icon": "Icon/Head/head_13401",
+    "Name": "DormRoleSkin.13401.1",
+    "Source": "DormRoleSkin.13401.2"
   },
   "13501": {
     "Id": 13501,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/13501/13501_Actor",
+    "IsShow": true,
     "UnlockChar": 135,
-    "Icon": "Icon/Head/head_13501"
+    "Icon": "Icon/Head/head_13501",
+    "Name": "DormRoleSkin.13501.1",
+    "Source": "DormRoleSkin.13501.2"
   },
   "14401": {
     "Id": 14401,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/14401/14401_Actor",
+    "IsShow": true,
     "UnlockChar": 144,
-    "Icon": "Icon/Head/head_14401"
+    "Icon": "Icon/Head/head_14401",
+    "Name": "DormRoleSkin.14401.1",
+    "Source": "DormRoleSkin.14401.2"
   },
   "15601": {
     "Id": 15601,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/15601/15601_Actor",
+    "IsShow": true,
     "UnlockChar": 156,
-    "Icon": "Icon/Head/head_15601"
+    "Icon": "Icon/Head/head_15601",
+    "Name": "DormRoleSkin.15601.1",
+    "Source": "DormRoleSkin.15601.2"
+  },
+  "15801": {
+    "Id": 15801,
+    "RoleType": 1,
+    "Model_SD": "Actor_SD/Character/15801/15801_Actor",
+    "IsShow": true,
+    "UnlockChar": 158,
+    "Icon": "Icon/Head/head_15801",
+    "Name": "DormRoleSkin.15801.1",
+    "Source": "DormRoleSkin.15801.2"
   },
   "16101": {
     "Id": 16101,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/16101/16101_Actor",
+    "IsShow": true,
     "UnlockChar": 161,
-    "Icon": "Icon/Head/head_16101"
+    "Icon": "Icon/Head/head_16101",
+    "Name": "DormRoleSkin.16101.1",
+    "Source": "DormRoleSkin.16101.2"
   },
   "16201": {
     "Id": 16201,
     "RoleType": 1,
     "Model_SD": "Actor_SD/Character/16201/16201_Actor",
+    "IsShow": true,
     "UnlockChar": 162,
-    "Icon": "Icon/Head/head_16201"
+    "Icon": "Icon/Head/head_16201",
+    "Name": "DormRoleSkin.16201.1",
+    "Source": "DormRoleSkin.16201.2"
+  },
+  "16601": {
+    "Id": 16601,
+    "RoleType": 1,
+    "Model_SD": "Actor_SD/Character/16601/16601_Actor",
+    "IsShow": true,
+    "UnlockChar": 166,
+    "Icon": "Icon/Head/head_16601",
+    "Name": "DormRoleSkin.16601.1",
+    "Source": "DormRoleSkin.16601.2"
   }
 }

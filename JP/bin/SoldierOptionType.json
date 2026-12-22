@@ -35,6 +35,18 @@
     "OptionDesc": "SoldierOptionType.110105.1",
     "CostDesc": "SoldierOptionType.110105.2"
   },
+  "110106": {
+    "Id": 110106,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.110106.1",
+    "CostDesc": "SoldierOptionType.110106.2"
+  },
+  "110107": {
+    "Id": 110107,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.110107.1",
+    "CostDesc": "SoldierOptionType.110107.2"
+  },
   "110201": {
     "Id": 110201,
     "StoryType": 5,
@@ -65,6 +77,12 @@
     "OptionDesc": "SoldierOptionType.110205.1",
     "CostDesc": "SoldierOptionType.110205.2"
   },
+  "110206": {
+    "Id": 110206,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.110206.1",
+    "CostDesc": "SoldierOptionType.110206.2"
+  },
   "110301": {
     "Id": 110301,
     "StoryType": 5,
@@ -94,6 +112,12 @@
     "StoryType": 5,
     "OptionDesc": "SoldierOptionType.110305.1",
     "CostDesc": "SoldierOptionType.110305.2"
+  },
+  "110306": {
+    "Id": 110306,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.110306.1",
+    "CostDesc": "SoldierOptionType.110306.2"
   },
   "120001": {
     "Id": 120001,
@@ -131,6 +155,18 @@
     "OptionDesc": "SoldierOptionType.120105.1",
     "CostDesc": "SoldierOptionType.120105.2"
   },
+  "120106": {
+    "Id": 120106,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.120106.1",
+    "CostDesc": "SoldierOptionType.120106.2"
+  },
+  "120107": {
+    "Id": 120107,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.120107.1",
+    "CostDesc": "SoldierOptionType.120107.2"
+  },
   "120201": {
     "Id": 120201,
     "StoryType": 5,
@@ -161,6 +197,12 @@
     "OptionDesc": "SoldierOptionType.120205.1",
     "CostDesc": "SoldierOptionType.120205.2"
   },
+  "120206": {
+    "Id": 120206,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.120206.1",
+    "CostDesc": "SoldierOptionType.120206.2"
+  },
   "120301": {
     "Id": 120301,
     "StoryType": 5,
@@ -190,6 +232,12 @@
     "StoryType": 5,
     "OptionDesc": "SoldierOptionType.120305.1",
     "CostDesc": "SoldierOptionType.120305.2"
+  },
+  "120306": {
+    "Id": 120306,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.120306.1",
+    "CostDesc": "SoldierOptionType.120306.2"
   },
   "130001": {
     "Id": 130001,
@@ -227,6 +275,18 @@
     "OptionDesc": "SoldierOptionType.130105.1",
     "CostDesc": "SoldierOptionType.130105.2"
   },
+  "130106": {
+    "Id": 130106,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.130106.1",
+    "CostDesc": "SoldierOptionType.130106.2"
+  },
+  "130107": {
+    "Id": 130107,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.130107.1",
+    "CostDesc": "SoldierOptionType.130107.2"
+  },
   "130201": {
     "Id": 130201,
     "StoryType": 5,
@@ -257,6 +317,12 @@
     "OptionDesc": "SoldierOptionType.130205.1",
     "CostDesc": "SoldierOptionType.130205.2"
   },
+  "130206": {
+    "Id": 130206,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.130206.1",
+    "CostDesc": "SoldierOptionType.130206.2"
+  },
   "130301": {
     "Id": 130301,
     "StoryType": 5,
@@ -286,6 +352,72 @@
     "StoryType": 5,
     "OptionDesc": "SoldierOptionType.130305.1",
     "CostDesc": "SoldierOptionType.130305.2"
+  },
+  "130306": {
+    "Id": 130306,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.130306.1",
+    "CostDesc": "SoldierOptionType.130306.2"
+  },
+  "140001": {
+    "Id": 140001,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140001.1",
+    "CostDesc": "SoldierOptionType.140001.2"
+  },
+  "140101": {
+    "Id": 140101,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140101.1",
+    "CostDesc": "SoldierOptionType.140101.2"
+  },
+  "140102": {
+    "Id": 140102,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140102.1",
+    "CostDesc": "SoldierOptionType.140102.2"
+  },
+  "140103": {
+    "Id": 140103,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140103.1",
+    "CostDesc": "SoldierOptionType.140103.2"
+  },
+  "140201": {
+    "Id": 140201,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140201.1",
+    "CostDesc": "SoldierOptionType.140201.2"
+  },
+  "140202": {
+    "Id": 140202,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140202.1",
+    "CostDesc": "SoldierOptionType.140202.2"
+  },
+  "140203": {
+    "Id": 140203,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140203.1",
+    "CostDesc": "SoldierOptionType.140203.2"
+  },
+  "140301": {
+    "Id": 140301,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140301.1",
+    "CostDesc": "SoldierOptionType.140301.2"
+  },
+  "140302": {
+    "Id": 140302,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140302.1",
+    "CostDesc": "SoldierOptionType.140302.2"
+  },
+  "140303": {
+    "Id": 140303,
+    "StoryType": 5,
+    "OptionDesc": "SoldierOptionType.140303.1",
+    "CostDesc": "SoldierOptionType.140303.2"
   },
   "210001": {
     "Id": 210001,
@@ -323,6 +455,12 @@
     "OptionDesc": "SoldierOptionType.210105.1",
     "CostDesc": "SoldierOptionType.210105.2"
   },
+  "210106": {
+    "Id": 210106,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210106.1",
+    "CostDesc": "SoldierOptionType.210106.2"
+  },
   "210201": {
     "Id": 210201,
     "StoryType": 6,
@@ -352,6 +490,12 @@
     "StoryType": 6,
     "OptionDesc": "SoldierOptionType.210205.1",
     "CostDesc": "SoldierOptionType.210205.2"
+  },
+  "210206": {
+    "Id": 210206,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210206.1",
+    "CostDesc": "SoldierOptionType.210206.2"
   },
   "210301": {
     "Id": 210301,
@@ -395,6 +539,18 @@
     "OptionDesc": "SoldierOptionType.210111.1",
     "CostDesc": "SoldierOptionType.210111.2"
   },
+  "210112": {
+    "Id": 210112,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210112.1",
+    "CostDesc": "SoldierOptionType.210112.2"
+  },
+  "210113": {
+    "Id": 210113,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210113.1",
+    "CostDesc": "SoldierOptionType.210113.2"
+  },
   "210121": {
     "Id": 210121,
     "StoryType": 6,
@@ -407,10 +563,220 @@
     "OptionDesc": "SoldierOptionType.210211.1",
     "CostDesc": "SoldierOptionType.210211.2"
   },
+  "210212": {
+    "Id": 210212,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210212.1",
+    "CostDesc": "SoldierOptionType.210212.2"
+  },
+  "210213": {
+    "Id": 210213,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.210213.1",
+    "CostDesc": "SoldierOptionType.210213.2"
+  },
   "210221": {
     "Id": 210221,
     "StoryType": 6,
     "OptionDesc": "SoldierOptionType.210221.1",
     "CostDesc": "SoldierOptionType.210221.2"
+  },
+  "220001": {
+    "Id": 220001,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220001.1",
+    "CostDesc": "SoldierOptionType.220001.2"
+  },
+  "220101": {
+    "Id": 220101,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220101.1",
+    "CostDesc": "SoldierOptionType.220101.2"
+  },
+  "220102": {
+    "Id": 220102,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220102.1",
+    "CostDesc": "SoldierOptionType.220102.2"
+  },
+  "220103": {
+    "Id": 220103,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220103.1",
+    "CostDesc": "SoldierOptionType.220103.2"
+  },
+  "220104": {
+    "Id": 220104,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220104.1",
+    "CostDesc": "SoldierOptionType.220104.2"
+  },
+  "220105": {
+    "Id": 220105,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220105.1",
+    "CostDesc": "SoldierOptionType.220105.2"
+  },
+  "220106": {
+    "Id": 220106,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220106.1",
+    "CostDesc": "SoldierOptionType.220106.2"
+  },
+  "220201": {
+    "Id": 220201,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220201.1",
+    "CostDesc": "SoldierOptionType.220201.2"
+  },
+  "220202": {
+    "Id": 220202,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220202.1",
+    "CostDesc": "SoldierOptionType.220202.2"
+  },
+  "220203": {
+    "Id": 220203,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220203.1",
+    "CostDesc": "SoldierOptionType.220203.2"
+  },
+  "220204": {
+    "Id": 220204,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220204.1",
+    "CostDesc": "SoldierOptionType.220204.2"
+  },
+  "220205": {
+    "Id": 220205,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220205.1",
+    "CostDesc": "SoldierOptionType.220205.2"
+  },
+  "220206": {
+    "Id": 220206,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220206.1",
+    "CostDesc": "SoldierOptionType.220206.2"
+  },
+  "220301": {
+    "Id": 220301,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220301.1",
+    "CostDesc": "SoldierOptionType.220301.2"
+  },
+  "220302": {
+    "Id": 220302,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220302.1",
+    "CostDesc": "SoldierOptionType.220302.2"
+  },
+  "220303": {
+    "Id": 220303,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220303.1",
+    "CostDesc": "SoldierOptionType.220303.2"
+  },
+  "220304": {
+    "Id": 220304,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220304.1",
+    "CostDesc": "SoldierOptionType.220304.2"
+  },
+  "220305": {
+    "Id": 220305,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220305.1",
+    "CostDesc": "SoldierOptionType.220305.2"
+  },
+  "220011": {
+    "Id": 220011,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220011.1",
+    "CostDesc": "SoldierOptionType.220011.2"
+  },
+  "220110": {
+    "Id": 220110,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220110.1",
+    "CostDesc": "SoldierOptionType.220110.2"
+  },
+  "220120": {
+    "Id": 220120,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220120.1",
+    "CostDesc": "SoldierOptionType.220120.2"
+  },
+  "220210": {
+    "Id": 220210,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220210.1",
+    "CostDesc": "SoldierOptionType.220210.2"
+  },
+  "220220": {
+    "Id": 220220,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220220.1",
+    "CostDesc": "SoldierOptionType.220220.2"
+  },
+  "220111": {
+    "Id": 220111,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220111.1",
+    "CostDesc": "SoldierOptionType.220111.2"
+  },
+  "220114": {
+    "Id": 220114,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220114.1",
+    "CostDesc": "SoldierOptionType.220114.2"
+  },
+  "220112": {
+    "Id": 220112,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220112.1",
+    "CostDesc": "SoldierOptionType.220112.2"
+  },
+  "220113": {
+    "Id": 220113,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220113.1",
+    "CostDesc": "SoldierOptionType.220113.2"
+  },
+  "220121": {
+    "Id": 220121,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220121.1",
+    "CostDesc": "SoldierOptionType.220121.2"
+  },
+  "220211": {
+    "Id": 220211,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220211.1",
+    "CostDesc": "SoldierOptionType.220211.2"
+  },
+  "220214": {
+    "Id": 220214,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220214.1",
+    "CostDesc": "SoldierOptionType.220214.2"
+  },
+  "220212": {
+    "Id": 220212,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220212.1",
+    "CostDesc": "SoldierOptionType.220212.2"
+  },
+  "220213": {
+    "Id": 220213,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220213.1",
+    "CostDesc": "SoldierOptionType.220213.2"
+  },
+  "220221": {
+    "Id": 220221,
+    "StoryType": 6,
+    "OptionDesc": "SoldierOptionType.220221.1",
+    "CostDesc": "SoldierOptionType.220221.2"
   }
 }

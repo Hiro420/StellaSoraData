@@ -354,5 +354,74 @@
     ],
     "FloorId": 605,
     "ScoreLevel": true
+  },
+  "1071": {
+    "Id": 1071,
+    "ActivityId": 800007,
+    "Type": 1,
+    "Name": "ActivityPenguinCardLevel.1071.1",
+    "StarScore": [
+      2000,
+      9990,
+      9999
+    ],
+    "FloorId": 701,
+    "Skip": true
+  },
+  "1072": {
+    "Id": 1072,
+    "ActivityId": 800007,
+    "Type": 1,
+    "Name": "ActivityPenguinCardLevel.1072.1",
+    "Prev": 1071,
+    "StarScore": [
+      30000,
+      99990,
+      99999
+    ],
+    "FloorId": 702,
+    "Skip": true
+  },
+  "1073": {
+    "Id": 1073,
+    "ActivityId": 800007,
+    "Type": 1,
+    "Name": "ActivityPenguinCardLevel.1073.1",
+    "Prev": 1072,
+    "StarScore": [
+      50000,
+      99990,
+      99999
+    ],
+    "FloorId": 703,
+    "Skip": true
+  },
+  "1074": {
+    "Id": 1074,
+    "ActivityId": 800007,
+    "Type": 1,
+    "Name": "ActivityPenguinCardLevel.1074.1",
+    "Prev": 1073,
+    "StarScore": [
+      200000,
+      999990,
+      999999
+    ],
+    "FloorId": 704,
+    "ScoreLevel": true
+  },
+  "1075": {
+    "Id": 1075,
+    "ActivityId": 800007,
+    "Type": 2,
+    "Name": "ActivityPenguinCardLevel.1075.1",
+    "Prev": 1074,
+    "StarScore": [
+      200000,
+      999990,
+      999999
+    ],
+    "FloorId": 705,
+    "ScoreLevel": true
   }
 }

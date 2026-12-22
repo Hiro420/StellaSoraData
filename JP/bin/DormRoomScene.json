@@ -4,25 +4,33 @@
     "Desc": "DormRoomScene.705001.2",
     "IconRes": "Icon/Room/DormRoom_001_Out_01",
     "ListIconRes": "Icon/Room/DormRoom_001_Out_01",
-    "SceneRes": "DormLevel/001/DormLevel_001_Out_01"
+    "SceneRes": "DormLevel/001/DormLevel_001_Out_01",
+    "GetWayDesc": "DormRoomScene.705001.3"
   },
   "705002": {
     "Id": 705002,
     "Desc": "DormRoomScene.705002.2",
+    "ApplyRoomType": 1,
     "IconRes": "Icon/Room/DormRoom_001_In_01",
     "ListIconRes": "Icon/Room/DormRoom_001_In_01",
-    "SceneRes": "DormLevel/001/DormLevel_001_In_01"
+    "SceneRes": "DormLevel/001/DormLevel_001_In_01",
+    "GetWayDesc": "DormRoomScene.705002.3"
   },
   "705003": {
     "Id": 705003,
     "Desc": "DormRoomScene.705003.2",
-    "SceneRes": "DormLevel/Apartment/Room_2"
+    "IconRes": "Icon/Room/DormRoom_002_Out_01",
+    "ListIconRes": "Icon/Room/DormRoom_002_Out_01",
+    "SceneRes": "DormLevel/002/DormLevel_002_Out_01",
+    "GetWayDesc": "DormRoomScene.705003.3"
   },
-  "709001": {
-    "Id": 709001,
-    "Desc": "DormRoomScene.709001.2",
-    "IconRes": "Icon/Room/DormRoom_001_Out_01_big",
-    "ListIconRes": "Icon/Room/DormRoom_001_Out_01_big",
-    "SceneRes": "DormLevel/001/DormLevel_001_Born.unity"
+  "705004": {
+    "Id": 705004,
+    "Desc": "DormRoomScene.705004.2",
+    "ApplyRoomType": 1,
+    "IconRes": "Icon/Room/DormRoom_002_In_01",
+    "ListIconRes": "Icon/Room/DormRoom_002_In_01",
+    "SceneRes": "DormLevel/002/DormLevel_002_In_01",
+    "GetWayDesc": "DormRoomScene.705004.3"
   }
 }

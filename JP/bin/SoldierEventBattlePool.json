@@ -20,7 +20,9 @@
     "weight": 30,
     "FloorGroup": 102,
     "coin": 2,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10103": {
     "Id": 10103,
@@ -33,7 +35,9 @@
     "FloorGroup": 102,
     "coin": 3,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10104": {
     "Id": 10104,
@@ -46,7 +50,9 @@
     "FloorGroup": 102,
     "coin": 5,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10105": {
     "Id": 10105,
@@ -69,7 +75,9 @@
     "weight": 40,
     "FloorGroup": 102,
     "coin": 2,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10107": {
     "Id": 10107,
@@ -82,7 +90,9 @@
     "FloorGroup": 201,
     "coin": 3,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10108": {
     "Id": 10108,
@@ -95,7 +105,9 @@
     "FloorGroup": 201,
     "coin": 5,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10201": {
     "Id": 10201,
@@ -118,7 +130,9 @@
     "weight": 30,
     "FloorGroup": 201,
     "coin": 3,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10203": {
     "Id": 10203,
@@ -131,7 +145,9 @@
     "FloorGroup": 202,
     "coin": 5,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10204": {
     "Id": 10204,
@@ -144,7 +160,9 @@
     "FloorGroup": 202,
     "coin": 7,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10205": {
     "Id": 10205,
@@ -167,7 +185,9 @@
     "weight": 40,
     "FloorGroup": 202,
     "coin": 3,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10207": {
     "Id": 10207,
@@ -180,7 +200,9 @@
     "FloorGroup": 301,
     "coin": 5,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10208": {
     "Id": 10208,
@@ -193,7 +215,9 @@
     "FloorGroup": 301,
     "coin": 7,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10209": {
     "Id": 10209,
@@ -216,7 +240,9 @@
     "weight": 40,
     "FloorGroup": 301,
     "coin": 5,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10211": {
     "Id": 10211,
@@ -229,7 +255,9 @@
     "FloorGroup": 302,
     "coin": 7,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "10212": {
     "Id": 10212,
@@ -242,7 +270,171 @@
     "FloorGroup": 302,
     "coin": 10,
     "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10301": {
+    "Id": 10301,
+    "PoolId": 10340101,
+    "LevelName": 1,
+    "Title": "SoldierEventBattlePool.10301.1",
+    "Name": "SoldierEventBattlePool.10301.2",
+    "weight": 30,
+    "FloorGroup": 102,
+    "coin": 1,
+    "CharacterCount": 1
+  },
+  "10302": {
+    "Id": 10302,
+    "PoolId": 10340101,
+    "LevelName": 2,
+    "Title": "SoldierEventBattlePool.10302.1",
+    "Name": "SoldierEventBattlePool.10302.2",
+    "AddDifficult": 1,
+    "weight": 40,
+    "FloorGroup": 102,
+    "coin": 2,
+    "CharacterCount": 1,
     "StrategyCardCount": 1
+  },
+  "10303": {
+    "Id": 10303,
+    "PoolId": 10340101,
+    "LevelName": 3,
+    "Title": "SoldierEventBattlePool.10303.1",
+    "Name": "SoldierEventBattlePool.10303.2",
+    "AddDifficult": 2,
+    "weight": 20,
+    "FloorGroup": 201,
+    "coin": 3,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10304": {
+    "Id": 10304,
+    "PoolId": 10340101,
+    "LevelName": 4,
+    "Title": "SoldierEventBattlePool.10304.1",
+    "Name": "SoldierEventBattlePool.10304.2",
+    "AddDifficult": 3,
+    "weight": 10,
+    "FloorGroup": 201,
+    "coin": 5,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10305": {
+    "Id": 10305,
+    "PoolId": 10340102,
+    "LevelName": 1,
+    "Title": "SoldierEventBattlePool.10305.1",
+    "Name": "SoldierEventBattlePool.10305.2",
+    "weight": 45,
+    "FloorGroup": 201,
+    "coin": 2,
+    "CharacterCount": 1
+  },
+  "10306": {
+    "Id": 10306,
+    "PoolId": 10340102,
+    "LevelName": 2,
+    "Title": "SoldierEventBattlePool.10306.1",
+    "Name": "SoldierEventBattlePool.10306.2",
+    "AddDifficult": 1,
+    "weight": 30,
+    "FloorGroup": 201,
+    "coin": 3,
+    "CharacterCount": 1,
+    "StrategyCardCount": 1
+  },
+  "10307": {
+    "Id": 10307,
+    "PoolId": 10340102,
+    "LevelName": 3,
+    "Title": "SoldierEventBattlePool.10307.1",
+    "Name": "SoldierEventBattlePool.10307.2",
+    "AddDifficult": 3,
+    "weight": 20,
+    "FloorGroup": 202,
+    "coin": 5,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10308": {
+    "Id": 10308,
+    "PoolId": 10340102,
+    "LevelName": 4,
+    "Title": "SoldierEventBattlePool.10308.1",
+    "Name": "SoldierEventBattlePool.10308.2",
+    "AddDifficult": 4,
+    "weight": 5,
+    "FloorGroup": 202,
+    "coin": 7,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10309": {
+    "Id": 10309,
+    "PoolId": 10340103,
+    "LevelName": 1,
+    "Title": "SoldierEventBattlePool.10309.1",
+    "Name": "SoldierEventBattlePool.10309.2",
+    "weight": 30,
+    "FloorGroup": 202,
+    "coin": 2,
+    "CharacterCount": 1
+  },
+  "10310": {
+    "Id": 10310,
+    "PoolId": 10340103,
+    "LevelName": 2,
+    "Title": "SoldierEventBattlePool.10310.1",
+    "Name": "SoldierEventBattlePool.10310.2",
+    "AddDifficult": 1,
+    "weight": 40,
+    "FloorGroup": 202,
+    "coin": 3,
+    "CharacterCount": 1,
+    "StrategyCardCount": 1
+  },
+  "10311": {
+    "Id": 10311,
+    "PoolId": 10340103,
+    "LevelName": 3,
+    "Title": "SoldierEventBattlePool.10311.1",
+    "Name": "SoldierEventBattlePool.10311.2",
+    "AddDifficult": 3,
+    "weight": 20,
+    "FloorGroup": 301,
+    "coin": 5,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
+  },
+  "10312": {
+    "Id": 10312,
+    "PoolId": 10340103,
+    "LevelName": 4,
+    "Title": "SoldierEventBattlePool.10312.1",
+    "Name": "SoldierEventBattlePool.10312.2",
+    "AddDifficult": 5,
+    "weight": 10,
+    "FloorGroup": 301,
+    "coin": 7,
+    "CharacterCount": 2,
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "1020901": {
     "Id": 1020901,
@@ -265,7 +457,9 @@
     "weight": 40,
     "FloorGroup": 202,
     "coin": 5,
-    "CharacterCount": 1
+    "CharacterCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "1021101": {
     "Id": 1021101,
@@ -278,7 +472,9 @@
     "FloorGroup": 301,
     "coin": 7,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   },
   "1021201": {
     "Id": 1021201,
@@ -291,6 +487,8 @@
     "FloorGroup": 301,
     "coin": 10,
     "CharacterCount": 2,
-    "StrategyCardCount": 1
+    "StrategyCardCount": 1,
+    "SpecialItem1": 2606102,
+    "SpecialItemCount1": 1
   }
 }

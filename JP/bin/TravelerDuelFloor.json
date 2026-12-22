@@ -138,5 +138,15 @@
     "LeaveTriggerEvent": "amb_travelerDuel_wuyu_all_stop",
     "MonsterLv": 1,
     "IntroCutscene": "fx_70061WuYu_base_Bron"
+  },
+  "6008101": {
+    "Id": 6008101,
+    "SceneName": "Levels/TravelerDuel/TravelerDuel_04/TravelerDuel_04_Huochui",
+    "ConfigPrefabName": "TravelerDuel_04_Huochui_02",
+    "Theme": 203,
+    "BGM": "travelerDuel_huoChui_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_travelerDuel_huoChui_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_70031Huochui_base_Born"
   }
 }

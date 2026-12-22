@@ -2,7 +2,7 @@
   "SoldierPartnerGroup.1.1": "空白旅団",
   "SoldierPartnerGroup.1.2": "空白旅団のユニットがスキルを発動すると、空白旅団のユニット全員が「ヒナギク」を獲得する。\n「ヒナギク」：攻撃力が5%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>上昇し、会心ダメージが10%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritPower\" tint></color>増加する。\nフィールド上の「ヒナギク」の合計が30に達すると、「トリプルノヴァ」が発動する。\n「トリプルノヴァ」：すべてのユニットのSP回復効率が20%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_RecoveryEnergy\" tint></color>、会心率が100%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>上昇する。5秒間持続し、終了時にフィールド上の「ヒナギク」をすべて消去する。",
   "SoldierPartnerGroup.10.1": "アグリ・ユニオン",
-  "SoldierPartnerGroup.10.2": "さまざまな方法でコイン<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>を追加で獲得できる。このシナジーでコインを1枚<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>獲得するたびに、「業績」を1獲得する。\n「業績」：1につき、「アグリ・ユニオン」のユニットの最大HPが2%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>、攻撃力が5%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>上昇する。\n現在の「業績」：<color=#f98037>==HARVEST==</color>",
+  "SoldierPartnerGroup.10.2": "さまざまな方法でコイン<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>を追加で獲得できる。このシナジーでコインを1枚<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>獲得するたびに、「業績」を1獲得する。\n「業績」：1につき、「アグリ・ユニオン」のユニットの最大HPが2%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>、攻撃力が3%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>上昇する。\n現在の「業績」：<color=#f98037>==HARVEST==</color>",
   "SoldierPartnerGroup.11.1": "森の仲間たち",
   "SoldierPartnerGroup.11.2": "一定時間ごとに「自然成長」が発動する。\n「自然成長」：主力枠配置のユニットのHPを最大HPの3%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>回復する。「森の仲間たち」のユニットには効果が2倍になる。",
   "SoldierPartnerGroup.12.1": "シャロ",
@@ -16,7 +16,7 @@
   "SoldierPartnerGroup.16.1": "戦士の頂",
   "SoldierPartnerGroup.16.2": "「戦士の頂」のユニットがスキルを発動すると、自身が「戦士の風格」を1獲得する（最大5回まで重複）。\n「戦士の風格」：1回につき、スキルダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>が増加する。",
   "SoldierPartnerGroup.17.1": "魅力全開",
-  "SoldierPartnerGroup.17.2": "「魅力全開」のユニットがスキルを発動すると、すべての敵に「魅了」を付与する。\n「魅了」：8秒間、被ダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>が10%増加する。",
+  "SoldierPartnerGroup.17.2": "「魅力全開」のユニットがスキルを発動した時、敵全体に「魅了」を付与する。\n「魅了」：8秒間、被ダメージが12%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>増加する。",
   "SoldierPartnerGroup.18.1": "数は力なり",
   "SoldierPartnerGroup.18.2": "他のシナジーが1種類有効化されるごとに、攻撃力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>と会心率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>が上昇。",
   "SoldierPartnerGroup.19.1": "サボりの釣果",
@@ -30,7 +30,7 @@
   "SoldierPartnerGroup.22.1": "デザートゲイル",
   "SoldierPartnerGroup.22.2": "「荒砂の戦傀」を召喚する。\n「荒砂の戦傀」はシナジーレベルに応じてスキルを解放し、最大HP<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>と攻撃力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>はデザートゲイルのユニット☆の数に応じて上昇する。",
   "SoldierPartnerGroup.23.1": "黎明団",
-  "SoldierPartnerGroup.23.2": "敵ユニットが倒されると、「黎明団」のユニットは直ちに「追猟」を獲得する。\n「追猟」：スキルダメージが60%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>増加する。スキルを発動すると「追猟」を1消費する。",
+  "SoldierPartnerGroup.23.2": "敵ユニットが倒れた時、「黎明団」のユニットは即座に「追猟」を獲得する。\n「追猟」：最終ダメージが60%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>増加する。スキル発動後、「追猟」を1消費する。",
   "SoldierPartnerGroup.24.1": "航海の達人",
   "SoldierPartnerGroup.24.2": "戦闘開始時、ランダムな「天候」効果を1つ獲得する。「航海の達人」のユニットは追加の強化を受け、悪天候の影響を受けない。",
   "SoldierPartnerGroup.25.1": "エースエージェント",
@@ -50,7 +50,7 @@
   "SoldierPartnerGroup.31.1": "騎士道精神",
   "SoldierPartnerGroup.31.2": "「騎士道精神」のユニットがスキルを発動すると、自身を除く出撃中のユニットのうち、現在のシールド値が最も低いユニットにシールドを付与する。",
   "SoldierPartnerGroup.32.1": "ウェポンマスター",
-  "SoldierPartnerGroup.32.2": "「ウェポンマスター」のユニットが通常攻撃ダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>を与えると「チャージ」を1獲得する。スキル発動時に「チャージ」をすべて消費し、同じ数の「好機」を獲得する。\n「チャージ」：1回につき、スキルダメージが20%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>増加する。\n「好機」：通常攻撃のたびに1消費し、その攻撃の通常攻撃ダメージが60%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>増加する。",
+  "SoldierPartnerGroup.32.2": "「ウェポンマスター」のユニットが通常攻撃ダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>を与えた時、「チャージ」を1獲得する。スキル発動時、すべての「チャージ」を消費し、同じ数の「ブースト」を獲得する。\n「チャージ」：1回につき、スキルダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>が20%増加する。\n「ブースト」：通常攻撃1回につき1消費し、その通常攻撃ダメージ<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>が60%増加する。",
   "SoldierPartnerGroup.33.1": "閃銀騎士",
   "SoldierPartnerGroup.33.2": "セイナ（原点）が登場すると効果が発動する。",
   "SoldierPartnerGroup.34.1": "特大スクープ",
@@ -72,5 +72,5 @@
   "SoldierPartnerGroup.8.1": "フリー巡遊者",
   "SoldierPartnerGroup.8.2": "ユニットが登場すると、チーム全体の特定のステータスが上昇する。「フリー巡遊者」のユニットは上昇量がさらに100%増加する。",
   "SoldierPartnerGroup.9.1": "ウィンドアッシュ",
-  "SoldierPartnerGroup.9.2": "「ウィンドアッシュ」のユニットが敵にダメージを与えると、5秒間持続する「包囲」の印を付与する。\n「ウィンドアッシュ」のユニットが「包囲」の印が付いた敵にダメージを与えると、与ダメージが20%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>増加する。"
+  "SoldierPartnerGroup.9.2": "「ウィンドアッシュ」のユニットが敵にダメージを与えると、「包囲」の印を付与する。\n「ウィンドアッシュ」のユニットが「包囲」の印が付いた敵にダメージを与えると、「包囲」の印が1ごとに与えるダメージが20%<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>増加する。"
 }

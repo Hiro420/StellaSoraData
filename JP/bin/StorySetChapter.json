@@ -238,11 +238,24 @@
     "Name": "StorySetChapter.1019.2",
     "LockText": "StorySetChapter.1019.3",
     "IsShow": true,
-    "IsHighLight": true,
     "Icon": "ep_sidestory19_icon",
     "Image": "ep_sidestory19_image",
     "Bg": "ep_sidestory19_bg",
     "Banner": "UI/big_sprites/banner_StorySet_19",
+    "TabId": 3
+  },
+  "1020": {
+    "Id": 1020,
+    "OpenTime": "2027-01-05T12:00:00+08:00",
+    "Title": "StorySetChapter.1020.1",
+    "Name": "StorySetChapter.1020.2",
+    "LockText": "StorySetChapter.1020.3",
+    "IsShow": true,
+    "IsHighLight": true,
+    "Icon": "ep_sidestory20_icon",
+    "Image": "ep_sidestory20_image",
+    "Bg": "ep_sidestory20_bg",
+    "Banner": "UI/big_sprites/banner_StorySet_20",
     "TabId": 3
   }
 }

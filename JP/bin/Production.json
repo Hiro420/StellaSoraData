@@ -461,6 +461,20 @@
     "SortId": 51,
     "IsActived": true
   },
+  "20103001": {
+    "Id": 20103001,
+    "Name": "Production.20103001.1",
+    "ProductionId": 20103,
+    "ProductionPerBatch": 2,
+    "Group": 20103001,
+    "Tag": 104,
+    "RawMaterialId1": 21103,
+    "RawMaterialCount1": 3,
+    "UnlockWorldLevel": 15,
+    "UnlockTip": "Production.20103001.2",
+    "SortId": 61,
+    "IsActived": true
+  },
   "21003001": {
     "Id": 21003001,
     "Name": "Production.21003001.1",
@@ -543,6 +557,20 @@
     "UnlockWorldLevel": 15,
     "UnlockTip": "Production.21063001.2",
     "SortId": 52,
+    "IsActived": true
+  },
+  "21103001": {
+    "Id": 21103001,
+    "Name": "Production.21103001.1",
+    "ProductionId": 21103,
+    "ProductionPerBatch": 2,
+    "Group": 21103001,
+    "Tag": 104,
+    "RawMaterialId1": 20103,
+    "RawMaterialCount1": 3,
+    "UnlockWorldLevel": 15,
+    "UnlockTip": "Production.21103001.2",
+    "SortId": 62,
     "IsActived": true
   }
 }

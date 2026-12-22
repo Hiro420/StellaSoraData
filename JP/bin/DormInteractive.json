@@ -6,12 +6,26 @@
     "DormInterType": 2,
     "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710001_910001_shouhuo/Timelines/SDact_710001_910001_Inter.asset"
   },
+  "91000102": {
+    "Id": 91000102,
+    "CharId": 910002,
+    "FurniturnId": 710001,
+    "DormInterType": 2,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710001_910001_shouhuo/Timelines/SDact_710001_910002_Inter.asset"
+  },
   "91010101": {
     "Id": 91010101,
     "CharId": 910101,
     "FurniturnId": 710001,
     "DormInterType": 2,
     "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710001_910001_shouhuo/Timelines/SDact_710001_910101_Inter.asset"
+  },
+  "91010102": {
+    "Id": 91010102,
+    "CharId": 910102,
+    "FurniturnId": 710001,
+    "DormInterType": 2,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710001_910001_shouhuo/Timelines/SDact_710002_910101_Inter.asset"
   },
   "1030101": {
     "Id": 1030101,
@@ -83,6 +97,13 @@
     "DormInterType": 2,
     "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710011_156_wawaji/Timelines/SDact_710011_15601_Inter.asset"
   },
+  "1580101": {
+    "Id": 1580101,
+    "CharId": 15801,
+    "FurniturnId": 710019,
+    "DormInterType": 2,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710019_158_shengdanshu/Timelines/SDact_710019_15801_Inter.asset"
+  },
   "1610101": {
     "Id": 1610101,
     "CharId": 16101,
@@ -96,6 +117,13 @@
     "FurniturnId": 710014,
     "DormInterType": 2,
     "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710014_162_qishi/Timelines/SDact_710014_16201_Inter.asset"
+  },
+  "1660101": {
+    "Id": 1660101,
+    "CharId": 16601,
+    "FurniturnId": 710018,
+    "DormInterType": 2,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Exclusive/710018_166_kaoxiang/Timelines/SDact_710018_16601_Inter.asset"
   },
   "720006": {
     "Id": 720006,
@@ -178,6 +206,36 @@
   "720103": {
     "Id": 720103,
     "FurniturnId": 720103,
+    "DormInterType": 1,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
+  },
+  "720121": {
+    "Id": 720121,
+    "FurniturnId": 720121,
+    "DormInterType": 1,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
+  },
+  "720122": {
+    "Id": 720122,
+    "FurniturnId": 720122,
+    "DormInterType": 1,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
+  },
+  "720123": {
+    "Id": 720123,
+    "FurniturnId": 720123,
+    "DormInterType": 1,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
+  },
+  "720171": {
+    "Id": 720171,
+    "FurniturnId": 720171,
+    "DormInterType": 1,
+    "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
+  },
+  "720172": {
+    "Id": 720172,
+    "FurniturnId": 720172,
     "DormInterType": 1,
     "AnimationConfig": "Assets/AssetBundles/DormFurniture/Common/Timelines/SDact_Sit_Common_Inter.asset"
   }

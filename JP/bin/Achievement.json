@@ -10660,5 +10660,187 @@
     "Qty1": 1,
     "Tid2": 2,
     "Qty2": 10
+  },
+  "664": {
+    "Id": 664,
+    "AchieveId": 39957,
+    "Title": "Achievement.664.1",
+    "Desc": "Achievement.664.2",
+    "Rarity": 1,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 200,
+    "CompleteCondClient": 14202,
+    "AimNumShow": 1,
+    "LevelType": [
+      6
+    ],
+    "Tid1": 2,
+    "Qty1": 20
+  },
+  "665": {
+    "Id": 665,
+    "AchieveId": 39958,
+    "Title": "Achievement.665.1",
+    "Desc": "Achievement.665.2",
+    "Rarity": 1,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 200,
+    "CompleteCondClient": 14203,
+    "AimNumShow": 1,
+    "LevelType": [
+      6
+    ],
+    "Tid1": 2,
+    "Qty1": 20
+  },
+  "666": {
+    "Id": 666,
+    "AchieveId": 39959,
+    "Title": "Achievement.666.1",
+    "Desc": "Achievement.666.2",
+    "Rarity": 1,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 200,
+    "CompleteCondClient": 14204,
+    "AimNumShow": 20,
+    "LevelType": [
+      6
+    ],
+    "Tid1": 2,
+    "Qty1": 20
+  },
+  "667": {
+    "Id": 667,
+    "AchieveId": 39960,
+    "Title": "Achievement.667.1",
+    "Desc": "Achievement.667.2",
+    "Rarity": 1,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 200,
+    "CompleteCondClient": 14205,
+    "AimNumShow": 1,
+    "LevelType": [
+      6
+    ],
+    "Tid1": 2,
+    "Qty1": 20
+  },
+  "668": {
+    "Id": 668,
+    "AchieveId": 33701,
+    "Title": "Achievement.668.1",
+    "Desc": "Achievement.668.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "669": {
+    "Id": 669,
+    "AchieveId": 33702,
+    "Title": "Achievement.669.1",
+    "Desc": "Achievement.669.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "670": {
+    "Id": 670,
+    "AchieveId": 33703,
+    "Title": "Achievement.670.1",
+    "Desc": "Achievement.670.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "671": {
+    "Id": 671,
+    "AchieveId": 33704,
+    "Title": "Achievement.671.1",
+    "Desc": "Achievement.671.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "672": {
+    "Id": 672,
+    "AchieveId": 33705,
+    "Title": "Achievement.672.1",
+    "Desc": "Achievement.672.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "673": {
+    "Id": 673,
+    "AchieveId": 33706,
+    "Title": "Achievement.673.1",
+    "Desc": "Achievement.673.2",
+    "Rarity": 3,
+    "Type": 3,
+    "CompleteCond": 186,
+    "AimNumShow": 3,
+    "Tid1": 2,
+    "Qty1": 5
+  },
+  "674": {
+    "Id": 674,
+    "AchieveId": 33707,
+    "Title": "Achievement.674.1",
+    "Desc": "Achievement.674.2",
+    "Rarity": 2,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 185,
+    "AimNumShow": 10,
+    "Tid1": 2,
+    "Qty1": 10
+  },
+  "675": {
+    "Id": 675,
+    "AchieveId": 33708,
+    "Title": "Achievement.675.1",
+    "Desc": "Achievement.675.2",
+    "Rarity": 2,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 185,
+    "AimNumShow": 30,
+    "Prerequisites": [
+      674
+    ],
+    "Tid1": 2,
+    "Qty1": 10
+  },
+  "676": {
+    "Id": 676,
+    "AchieveId": 33709,
+    "Title": "Achievement.676.1",
+    "Desc": "Achievement.676.2",
+    "Rarity": 2,
+    "Type": 3,
+    "Hide": true,
+    "CompleteCond": 187,
+    "AimNumShow": 1,
+    "Tid1": 2,
+    "Qty1": 10
   }
 }

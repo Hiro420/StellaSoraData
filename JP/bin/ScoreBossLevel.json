@@ -378,26 +378,14 @@
   },
   "998": {
     "Id": 998,
-    "FloorId": 1001034,
-    "MonsterId": 6310290,
-    "NonDamageScoreGet": 1021,
+    "FloorId": 1001036,
+    "MonsterId": 6310310,
+    "NonDamageScoreGet": 1012,
     "ScoreBossAbility": 100000,
-    "ScoreGetSwitchGroup": 1017,
-    "Episode": "Icon/MapChallenge/cover_Bossrush_fengcao",
-    "Image": "Icon/MapChallenge/boss_Tachie_05",
-    "BG": "Image/UIBG/uniseed_basement",
-    "SummonLevelUp": true
-  },
-  "999": {
-    "Id": 999,
-    "FloorId": 1001035,
-    "MonsterId": 6310300,
-    "NonDamageScoreGet": 1015,
-    "ScoreBossAbility": 100000,
-    "ScoreGetSwitchGroup": 1017,
-    "Episode": "Icon/MapChallenge/cover_Bossrush_fengniao",
-    "Image": "Icon/MapChallenge/boss_Tachie_04",
-    "BG": "ImageAvg/AvgBg/tower_wind_light",
+    "ScoreGetSwitchGroup": 1018,
+    "Episode": "Icon/MapChallenge/cover_Bossrush_chushi",
+    "Image": "Icon/MapChallenge/boss_Tachie_07",
+    "BG": "Image/UIBG/tower_fire_earth",
     "SummonLevelUp": true
   },
   "9991": {

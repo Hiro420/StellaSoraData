@@ -934,5 +934,49 @@
     "DesText": "ActivityGroup.10114.1",
     "TabBgRes": "Icon/Banner/tab_activity_10114_lang",
     "TransitionId": 60
+  },
+  "20105": {
+    "Id": 20105,
+    "ActivityGroupType": 2,
+    "ActivityThemeType": 25,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndTime": "2027-01-05T04:00:00+08:00",
+    "EnterEndTime": "2027-01-12T10:59:59+08:00",
+    "EnterRes": "Icon/Banner/banner_activity_20105_m_lang",
+    "PanelId": 617,
+    "PreLimit": 1,
+    "LimitParam": "3",
+    "StartCondType": 71,
+    "StartCondParams": [
+      5
+    ],
+    "Enter": "{\"MiniGame\":[400021,1,599],\"Task\":[2010503,2,619],\"AVG\":[2010502,3,618],\"Store\":[2010504,4,620],\"Level\":[2010501,5,616],\"OtherEnter1\":[600005,7,68]}",
+    "UIAssetsPrefab": "20105",
+    "CtrlName": "ActivityXmasSuspectCtrl",
+    "RewardsShow": [
+      2,
+      214073,
+      116020,
+      705003,
+      705004,
+      710018,
+      502,
+      503,
+      20103,
+      35010,
+      35000,
+      20093,
+      21093,
+      32003,
+      30004,
+      50004,
+      30,
+      33022,
+      33052,
+      33072,
+      1
+    ],
+    "DesText": "ActivityGroup.20105.1",
+    "TabBgRes": "Icon/Banner/tab_activity_20105_lang"
   }
 }
