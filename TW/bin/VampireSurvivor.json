@@ -719,6 +719,171 @@
     "SpeciaFateCard": "[[],[98628,98629,98630],[98631,98632,98633],[98634,98635,98636],[98607,98608,98609]]",
     "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
   },
+  "208": {
+    "Id": 208,
+    "Name": "VampireSurvivor.208.1",
+    "Name1": "VampireSurvivor.208.2",
+    "Name2": "VampireSurvivor.208.3",
+    "EET": [
+      5,
+      3
+    ],
+    "NotEET": [
+      1,
+      6
+    ],
+    "SuggestedPower": 90,
+    "RecommendBuildRank": 32,
+    "Mode": 2,
+    "Type": 2,
+    "PreLevelId": 201,
+    "NeedWorldClass": 20,
+    "FirstQuestGroupId": 208,
+    "LevelGroupId": 1,
+    "FloorId": 82008,
+    "NormalScore1": 10,
+    "EliteScore1": 40,
+    "BossScore1": 7000,
+    "TimeScore1": 7000,
+    "TimeLimit1": 800,
+    "NormalScore2": 15,
+    "EliteScore2": 60,
+    "BossScore2": 7000,
+    "TimeScore2": 7000,
+    "TimeLimit2": 800,
+    "EETScore1": [
+      5,
+      3
+    ],
+    "EETScore2": [
+      5,
+      3
+    ],
+    "FHPreviewMonsterGroupId": 82008,
+    "SHPreviewMonsterGroupId": 82018,
+    "CoverEpisode": "Icon/MapChallenge/zs_survivor_entrancepic_202",
+    "Episode": "Icon/MapChallenge/zs_survivor_entrancepic_202_L1",
+    "Episode2": "Icon/MapChallenge/zs_survivor_entrancepic_202_L2",
+    "FateCardBundle": [
+      101,
+      202,
+      207,
+      306,
+      304
+    ],
+    "SpeciaFateCard": "[[],[98640,98641,98642],[98628,98629,98630],[98643,98644,98645],[98631,98632,98633]]",
+    "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
+  },
+  "209": {
+    "Id": 209,
+    "Name": "VampireSurvivor.209.1",
+    "Name1": "VampireSurvivor.209.2",
+    "Name2": "VampireSurvivor.209.3",
+    "EET": [
+      1,
+      4
+    ],
+    "NotEET": [
+      3,
+      2
+    ],
+    "SuggestedPower": 90,
+    "RecommendBuildRank": 32,
+    "Mode": 2,
+    "Type": 2,
+    "PreLevelId": 201,
+    "NeedWorldClass": 20,
+    "FirstQuestGroupId": 209,
+    "LevelGroupId": 1,
+    "FloorId": 82009,
+    "NormalScore1": 10,
+    "EliteScore1": 40,
+    "BossScore1": 7000,
+    "TimeScore1": 7000,
+    "TimeLimit1": 800,
+    "NormalScore2": 15,
+    "EliteScore2": 60,
+    "BossScore2": 7000,
+    "TimeScore2": 7000,
+    "TimeLimit2": 800,
+    "EETScore1": [
+      1,
+      4
+    ],
+    "EETScore2": [
+      1,
+      4
+    ],
+    "FHPreviewMonsterGroupId": 82009,
+    "SHPreviewMonsterGroupId": 82019,
+    "CoverEpisode": "Icon/MapChallenge/zs_survivor_entrancepic_203",
+    "Episode": "Icon/MapChallenge/zs_survivor_entrancepic_203_L1",
+    "Episode2": "Icon/MapChallenge/zs_survivor_entrancepic_203_L2",
+    "FateCardBundle": [
+      101,
+      206,
+      205,
+      302,
+      303
+    ],
+    "SpeciaFateCard": "[[],[98625,98626,98627],[98607,98608,98609],[98619,98620,98621],[98604,98605,98606]]",
+    "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
+  },
+  "210": {
+    "Id": 210,
+    "Name": "VampireSurvivor.210.1",
+    "Name1": "VampireSurvivor.210.2",
+    "Name2": "VampireSurvivor.210.3",
+    "EET": [
+      2,
+      6
+    ],
+    "NotEET": [
+      4,
+      5
+    ],
+    "SuggestedPower": 90,
+    "RecommendBuildRank": 32,
+    "Mode": 2,
+    "Type": 2,
+    "PreLevelId": 201,
+    "NeedWorldClass": 20,
+    "FirstQuestGroupId": 210,
+    "LevelGroupId": 1,
+    "FloorId": 82010,
+    "NormalScore1": 10,
+    "EliteScore1": 40,
+    "BossScore1": 7000,
+    "TimeScore1": 7000,
+    "TimeLimit1": 800,
+    "NormalScore2": 15,
+    "EliteScore2": 60,
+    "BossScore2": 7000,
+    "TimeScore2": 7000,
+    "TimeLimit2": 800,
+    "EETScore1": [
+      2,
+      6
+    ],
+    "EETScore2": [
+      2,
+      6
+    ],
+    "FHPreviewMonsterGroupId": 82010,
+    "SHPreviewMonsterGroupId": 82020,
+    "CoverEpisode": "Icon/MapChallenge/zs_survivor_entrancepic_204",
+    "Episode": "Icon/MapChallenge/zs_survivor_entrancepic_204_L1",
+    "Episode2": "Icon/MapChallenge/zs_survivor_entrancepic_204_L2",
+    "FateCardBundle": [
+      101,
+      201,
+      204,
+      301,
+      305
+    ],
+    "SpeciaFateCard": "[[],[98613,98614,98615],[98649,98650,98651],[98610,98611,98612],[98655,98656,98657]]",
+    "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
+  },
   "301": {
     "Id": 301,
     "Name": "VampireSurvivor.301.1",
@@ -1797,6 +1962,63 @@
       207
     ],
     "SpeciaFateCard": "[[],[98613,98614,98615],[98610,98611,98612],[98637,98638,98639],[98628,98629,98630]]",
+    "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
+  },
+  "320": {
+    "Id": 320,
+    "Name": "VampireSurvivor.320.1",
+    "Name1": "VampireSurvivor.320.2",
+    "Name2": "VampireSurvivor.320.3",
+    "EET": [
+      2,
+      4,
+      3
+    ],
+    "NotEET": [
+      1,
+      5,
+      6
+    ],
+    "SuggestedPower": 70,
+    "RecommendBuildRank": 26,
+    "Mode": 2,
+    "Type": 3,
+    "PreLevelId": 201,
+    "NeedWorldClass": 12,
+    "FirstQuestGroupId": 320,
+    "LevelGroupId": 1,
+    "FloorId": 83020,
+    "NormalScore1": 15,
+    "EliteScore1": 60,
+    "BossScore1": 7000,
+    "TimeScore1": 7000,
+    "TimeLimit1": 800,
+    "NormalScore2": 15,
+    "EliteScore2": 60,
+    "BossScore2": 7000,
+    "TimeScore2": 7000,
+    "TimeLimit2": 800,
+    "EETScore1": [
+      2,
+      4
+    ],
+    "EETScore2": [
+      4,
+      3
+    ],
+    "FHPreviewMonsterGroupId": 830291,
+    "SHPreviewMonsterGroupId": 830222,
+    "CoverEpisode": "Icon/MapChallenge/zs_survivor_entrancepic_301",
+    "Episode": "Icon/MapChallenge/zs_survivor_entrancepic_301_L1",
+    "Episode2": "Icon/MapChallenge/zs_survivor_entrancepic_301_L2",
+    "FateCardBundle": [
+      101,
+      303,
+      202,
+      205,
+      206
+    ],
+    "SpeciaFateCard": "[[],[98601,98602,98603],[98607,98608,98609],[98616,98617,98618],[98646,98647,98648]]",
     "SpeciaFateCardParam": "[[],[3,6,6],[3,6,6],[3,6,6],[3,6,6]]"
   }
 }

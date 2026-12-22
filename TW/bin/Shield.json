@@ -191,6 +191,17 @@
     "TimeSuperposition": 2,
     "NotShieldScale": true
   },
+  "280250402": {
+    "Id": 280250402,
+    "BindEffect": "FX/Buff/fx_buff_common_Shield",
+    "TimeSuperposition": 2,
+    "NotShieldScale": true
+  },
+  "260620201": {
+    "Id": 260620201,
+    "BindEffect": "FX/Buff/fx_buff_common_Shield",
+    "TimeSuperposition": 2
+  },
   "4009020": {
     "Id": 4009020,
     "TimeSuperposition": 2
@@ -480,5 +491,29 @@
     "BindEffect": "Actor/Character/12101/Buff/fx_12101_buff_Shield",
     "TimeSuperposition": 2,
     "NotRemove": true
+  },
+  "4064031": {
+    "Id": 4064031,
+    "TimeSuperposition": 2
+  },
+  "4063031": {
+    "Id": 4063031,
+    "TimeSuperposition": 2
+  },
+  "4025031": {
+    "Id": 4025031,
+    "TimeSuperposition": 2
+  },
+  "4035031": {
+    "Id": 4035031,
+    "TimeSuperposition": 2
+  },
+  "4034031": {
+    "Id": 4034031,
+    "TimeSuperposition": 2
+  },
+  "4065031": {
+    "Id": 4065031,
+    "TimeSuperposition": 2
   }
 }

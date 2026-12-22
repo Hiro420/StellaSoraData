@@ -2,7 +2,7 @@
   "SoldierPartnerGroup.1.1": "空白旅團",
   "SoldierPartnerGroup.1.2": "【空白旅團】成員施放技能時，全體【空白旅團】成員獲得「雛菊」。\n「雛菊」：提升5%攻擊<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>，提升10%暴擊傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritPower\" tint></color>。\n全場「雛菊」總層數達到30層時開啟「三連新星」。\n「三連新星」：所有成員提升20%回能效率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_RecoveryEnergy\" tint></color>，提升100%暴擊率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>，持續5秒，結束後清除場上所有「雛菊」。",
   "SoldierPartnerGroup.10.1": "聯合種業",
-  "SoldierPartnerGroup.10.2": "可透過多種方式獲得額外金幣獎勵<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，每透過該羈絆獲取1枚金幣<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，疊加1層「績效」。\n「績效」：每層使【聯合種業】成員提升2%最大生命值<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和5%攻擊力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>。\n目前「績效」層數：<color=#f98037>==HARVEST==</color>",
+  "SoldierPartnerGroup.10.2": "可透過多種方式獲得額外金幣獎勵<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，每透過該羈絆獲取1枚金幣<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，疊加1層「績效」。\n「績效」：每層使【聯合種業】成員提升2%最大生命值<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和3%攻擊力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>。\n目前「績效」層數：<color=#f98037>==HARVEST==</color>",
   "SoldierPartnerGroup.11.1": "森林朋友",
   "SoldierPartnerGroup.11.2": "每隔一定時間觸發1次「自然生長」。\n「自然生長」：恢復主戰配置成員3%最大生命值<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>，【森林朋友】成員效果加倍。",
   "SoldierPartnerGroup.12.1": "夏洛克",
@@ -16,7 +16,7 @@
   "SoldierPartnerGroup.16.1": "巔峰戰士",
   "SoldierPartnerGroup.16.2": "【巔峰戰士】成員施放技能時，自身獲得1層「武者氣勢」（上限5層）。\n每層「武者氣勢」帶來技能傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>提升。",
   "SoldierPartnerGroup.17.1": "魅力滿溢",
-  "SoldierPartnerGroup.17.2": "【魅力滿溢】成員施放技能時，對全體敵人施加「魅惑」。\n「魅惑」：提升10%受到的傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>，持續8秒。",
+  "SoldierPartnerGroup.17.2": "【魅力滿溢】成員施放技能時，對全體敵人施加「魅惑」。\n「魅惑」：提升12%受到的傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>，持續8秒。",
   "SoldierPartnerGroup.18.1": "人多勢眾",
   "SoldierPartnerGroup.18.2": "每觸發1種其他羈絆，提升攻擊力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>和暴擊率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>。",
   "SoldierPartnerGroup.19.1": "摸魚高手",
@@ -30,7 +30,7 @@
   "SoldierPartnerGroup.22.1": "沙蝎傭兵團",
   "SoldierPartnerGroup.22.2": "召喚「荒沙戰傀」協助戰鬥。\n「荒沙戰傀」随羈絆等級提升解鎖更多技能，其最大生命值<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和攻擊<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>随【沙蠍傭兵團】成員總星級提升。",
   "SoldierPartnerGroup.23.1": "黎明近衛",
-  "SoldierPartnerGroup.23.2": "敵方單位死亡時，【黎明近衛】成員立即獲得「追獵」效果。\n「追獵」：提升60%技能傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>，施放技能後消耗1層「追獵」。",
+  "SoldierPartnerGroup.23.2": "敵方單位死亡時，【黎明近衛】成員立即獲得「追獵」效果。\n「追獵」：提升60%最終傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>，施放技能後消耗1層「追獵」。",
   "SoldierPartnerGroup.24.1": "航海專家",
   "SoldierPartnerGroup.24.2": "戰鬥開始時隨機獲得一種「天氣」效果。【航海專家】成員會獲得額外加成，並免疫惡劣「天氣」。",
   "SoldierPartnerGroup.25.1": "王牌特務",
@@ -72,5 +72,5 @@
   "SoldierPartnerGroup.8.1": "自由旅人",
   "SoldierPartnerGroup.8.2": "出場後會提升全隊的特定屬性，【自由旅人】成員可額外獲得100%提升。",
   "SoldierPartnerGroup.9.1": "灰風俱樂部",
-  "SoldierPartnerGroup.9.2": "【灰風俱樂部】成員對敵方造成傷害時，附加「圍攻」標記，標記持續5秒。\n【灰風俱樂部】成員對附帶「圍攻」標記的成員造成傷害時，提升20%造成傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>。"
+  "SoldierPartnerGroup.9.2": "【灰風俱樂部】成員對敵方造成傷害時，附加「圍攻」標記。\n【灰風俱樂部】成員對附帶「圍攻」標記的成員造成傷害時，每層「圍攻」提升20%最終傷害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>。"
 }

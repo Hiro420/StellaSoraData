@@ -323,6 +323,24 @@
     "ShieldLaminatedNum": 8,
     "TimeSuperposition": 2
   },
+  "280250402": {
+    "Id": 280250402,
+    "ReferenceTarget": 1,
+    "ReferenceAttrib": 1,
+    "ReferenceScale": 8000,
+    "Time": 9990000,
+    "ShieldLaminatedNum": 3,
+    "TimeSuperposition": 2
+  },
+  "260620201": {
+    "Id": 260620201,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 1,
+    "ReferenceScale": 1200,
+    "Time": 9990000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
   "4009020": {
     "Id": 4009020,
     "ReferenceTarget": 2,
@@ -2680,5 +2698,59 @@
     "ShieldLaminatedNum": 1,
     "TimeSuperposition": 2,
     "NotRemove": true
+  },
+  "4064031": {
+    "Id": 4064031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
+  "4063031": {
+    "Id": 4063031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
+  "4025031": {
+    "Id": 4025031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
+  "4035031": {
+    "Id": 4035031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
+  "4034031": {
+    "Id": 4034031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
+  },
+  "4065031": {
+    "Id": 4065031,
+    "ReferenceTarget": 2,
+    "ReferenceAttrib": 4,
+    "ReferenceScale": 800,
+    "Time": 100000,
+    "ShieldLaminatedNum": 1,
+    "TimeSuperposition": 2
   }
 }

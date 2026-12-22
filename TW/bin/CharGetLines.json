@@ -741,6 +741,13 @@
     "SkinId": 13303,
     "Lines": "CharGetLines.13305.1"
   },
+  "13306": {
+    "Id": 13306,
+    "Character": 133,
+    "Type": 5,
+    "SkinId": 13304,
+    "Lines": "CharGetLines.13306.1"
+  },
   "13401": {
     "Id": 13401,
     "Character": 134,
@@ -775,6 +782,13 @@
     "Type": 5,
     "SkinId": 13403,
     "Lines": "CharGetLines.13405.1"
+  },
+  "13406": {
+    "Id": 13406,
+    "Character": 134,
+    "Type": 5,
+    "SkinId": 13404,
+    "Lines": "CharGetLines.13406.1"
   },
   "13501": {
     "Id": 13501,
@@ -1440,5 +1454,33 @@
     "Type": 4,
     "voResource": "vo_161_ui_unlockCG_001",
     "Lines": "CharGetLines.16104.1"
+  },
+  "16601": {
+    "Id": 16601,
+    "Character": 166,
+    "Type": 1,
+    "voResource": "vo_166_ui_gachaNew_001",
+    "Lines": "CharGetLines.16601.1"
+  },
+  "16602": {
+    "Id": 16602,
+    "Character": 166,
+    "Type": 2,
+    "voResource": "vo_166_ui_gacha_001",
+    "Lines": "CharGetLines.16602.1"
+  },
+  "16603": {
+    "Id": 16603,
+    "Character": 166,
+    "Type": 3,
+    "voResource": "vo_166_ui_unlockLook_001",
+    "Lines": "CharGetLines.16603.1"
+  },
+  "16604": {
+    "Id": 16604,
+    "Character": 166,
+    "Type": 4,
+    "voResource": "vo_166_ui_unlockCG_001",
+    "Lines": "CharGetLines.16604.1"
   }
 }

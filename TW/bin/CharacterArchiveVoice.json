@@ -31044,5 +31044,727 @@
     "Source": "catchphrase_5",
     "ArchVoiceType": 1,
     "Sort": 89
+  },
+  "166001": {
+    "Id": 166001,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166001.1",
+    "Source": "ultskill_1",
+    "ArchVoiceType": 2,
+    "Sort": 1
+  },
+  "166002": {
+    "Id": 166002,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166002.1",
+    "Source": "ultskill_2",
+    "ArchVoiceType": 2,
+    "Sort": 2
+  },
+  "166003": {
+    "Id": 166003,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166003.1",
+    "Source": "dead_1",
+    "ArchVoiceType": 2,
+    "Sort": 3
+  },
+  "166004": {
+    "Id": 166004,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166004.1",
+    "Source": "dead_2",
+    "ArchVoiceType": 2,
+    "Sort": 4
+  },
+  "166005": {
+    "Id": 166005,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166005.1",
+    "Source": "perk_1",
+    "ArchVoiceType": 2,
+    "Sort": 5
+  },
+  "166006": {
+    "Id": 166006,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166006.1",
+    "Source": "perk_2",
+    "ArchVoiceType": 2,
+    "Sort": 6
+  },
+  "166007": {
+    "Id": 166007,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166007.1",
+    "Source": "perk_3",
+    "ArchVoiceType": 2,
+    "Sort": 7
+  },
+  "166008": {
+    "Id": 166008,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166008.1",
+    "Source": "subPerk_1",
+    "ArchVoiceType": 2,
+    "Sort": 8
+  },
+  "166009": {
+    "Id": 166009,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166009.1",
+    "Source": "subPerk_2",
+    "ArchVoiceType": 2,
+    "Sort": 9
+  },
+  "166010": {
+    "Id": 166010,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166010.1",
+    "Source": "chat_1",
+    "ArchVoiceType": 2,
+    "Sort": 10
+  },
+  "166011": {
+    "Id": 166011,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166011.1",
+    "Source": "chat_2",
+    "ArchVoiceType": 2,
+    "Sort": 11
+  },
+  "166012": {
+    "Id": 166012,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166012.1",
+    "Source": "chat_3",
+    "ArchVoiceType": 2,
+    "Sort": 12
+  },
+  "166013": {
+    "Id": 166013,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166013.1",
+    "Source": "chat_4",
+    "ArchVoiceType": 2,
+    "Sort": 13
+  },
+  "166014": {
+    "Id": 166014,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166014.1",
+    "Source": "chat_5",
+    "ArchVoiceType": 2,
+    "Sort": 14
+  },
+  "166015": {
+    "Id": 166015,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166015.1",
+    "Source": "chatLvUp_1",
+    "ArchVoiceType": 2,
+    "Sort": 15
+  },
+  "166016": {
+    "Id": 166016,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166016.1",
+    "Source": "chatNext_1",
+    "ArchVoiceType": 2,
+    "Sort": 16
+  },
+  "166017": {
+    "Id": 166017,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166017.1",
+    "Source": "shopRoom_1",
+    "ArchVoiceType": 2,
+    "Sort": 17
+  },
+  "166018": {
+    "Id": 166018,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166018.1",
+    "Source": "restRoom_1",
+    "ArchVoiceType": 2,
+    "Sort": 18
+  },
+  "166019": {
+    "Id": 166019,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166019.1",
+    "Source": "eventRoom_1",
+    "ArchVoiceType": 2,
+    "Sort": 19
+  },
+  "166020": {
+    "Id": 166020,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166020.1",
+    "Source": "battleClear_1",
+    "ArchVoiceType": 2,
+    "Sort": 20
+  },
+  "166021": {
+    "Id": 166021,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166021.1",
+    "Source": "battleClear_2",
+    "ArchVoiceType": 2,
+    "Sort": 21
+  },
+  "166022": {
+    "Id": 166022,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166022.1",
+    "Source": "battleClear_3",
+    "ArchVoiceType": 2,
+    "Sort": 22
+  },
+  "166023": {
+    "Id": 166023,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166023.1",
+    "Source": "greet_1",
+    "ArchVoiceType": 1,
+    "Sort": 23
+  },
+  "166024": {
+    "Id": 166024,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166024.1",
+    "Source": "greet_2",
+    "ArchVoiceType": 1,
+    "Sort": 24
+  },
+  "166025": {
+    "Id": 166025,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166025.1",
+    "Source": "greetmorn_1",
+    "ArchVoiceType": 1,
+    "Sort": 25
+  },
+  "166026": {
+    "Id": 166026,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166026.1",
+    "Source": "greetnoon_1",
+    "ArchVoiceType": 1,
+    "Sort": 26
+  },
+  "166027": {
+    "Id": 166027,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166027.1",
+    "Source": "greetnight_1",
+    "ArchVoiceType": 1,
+    "Sort": 27
+  },
+  "166028": {
+    "Id": 166028,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166028.1",
+    "Source": "standee_1",
+    "ArchVoiceType": 1,
+    "Sort": 28
+  },
+  "166029": {
+    "Id": 166029,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166029.1",
+    "Source": "standee_2",
+    "ArchVoiceType": 1,
+    "Sort": 29
+  },
+  "166030": {
+    "Id": 166030,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166030.1",
+    "Source": "fullscreen_1",
+    "ArchVoiceType": 1,
+    "Sort": 30
+  },
+  "166031": {
+    "Id": 166031,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166031.1",
+    "Source": "fullscreen_2",
+    "ArchVoiceType": 1,
+    "Sort": 31
+  },
+  "166032": {
+    "Id": 166032,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166032.1",
+    "Source": "posterchat_1",
+    "ArchVoiceType": 1,
+    "Sort": 32
+  },
+  "166033": {
+    "Id": 166033,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166033.1",
+    "Source": "posterchat_2",
+    "ArchVoiceType": 1,
+    "Sort": 33
+  },
+  "166034": {
+    "Id": 166034,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166034.1",
+    "Source": "posterchat_3",
+    "ArchVoiceType": 1,
+    "Sort": 34
+  },
+  "166035": {
+    "Id": 166035,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166035.1",
+    "Source": "posterchat_4",
+    "ArchVoiceType": 1,
+    "Sort": 35
+  },
+  "166036": {
+    "Id": 166036,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166036.1",
+    "Source": "posterchat_5",
+    "ArchVoiceType": 1,
+    "Sort": 36
+  },
+  "166037": {
+    "Id": 166037,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166037.1",
+    "Source": "posterchat_6",
+    "ArchVoiceType": 1,
+    "Sort": 37
+  },
+  "166038": {
+    "Id": 166038,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 10,
+    "Title": "CharacterArchiveVoice.166038.1",
+    "Source": "affchat1_1",
+    "ArchVoiceType": 1,
+    "Sort": 38
+  },
+  "166039": {
+    "Id": 166039,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 15,
+    "Title": "CharacterArchiveVoice.166039.1",
+    "Source": "affchat2_1",
+    "ArchVoiceType": 1,
+    "Sort": 39
+  },
+  "166040": {
+    "Id": 166040,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 20,
+    "Title": "CharacterArchiveVoice.166040.1",
+    "Source": "affchat3_1",
+    "ArchVoiceType": 1,
+    "Sort": 40
+  },
+  "166041": {
+    "Id": 166041,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 25,
+    "Title": "CharacterArchiveVoice.166041.1",
+    "Source": "affchat4_1",
+    "ArchVoiceType": 1,
+    "Sort": 41
+  },
+  "166042": {
+    "Id": 166042,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 30,
+    "Title": "CharacterArchiveVoice.166042.1",
+    "Source": "affchat5_1",
+    "ArchVoiceType": 1,
+    "Sort": 42
+  },
+  "166043": {
+    "Id": 166043,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166043.1",
+    "Source": "posterchat_7",
+    "ArchVoiceType": 1,
+    "Sort": 43
+  },
+  "166044": {
+    "Id": 166044,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166044.1",
+    "Source": "posterchat_8",
+    "ArchVoiceType": 1,
+    "Sort": 44
+  },
+  "166045": {
+    "Id": 166045,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166045.1",
+    "Source": "posterchat_9",
+    "ArchVoiceType": 1,
+    "Sort": 45
+  },
+  "166046": {
+    "Id": 166046,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166046.1",
+    "Source": "posterchat_10",
+    "ArchVoiceType": 1,
+    "Sort": 46
+  },
+  "166047": {
+    "Id": 166047,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166047.1",
+    "Source": "posterchat_11",
+    "ArchVoiceType": 1,
+    "Sort": 47
+  },
+  "166048": {
+    "Id": 166048,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166048.1",
+    "Source": "hfc_1",
+    "ArchVoiceType": 1,
+    "Sort": 48
+  },
+  "166049": {
+    "Id": 166049,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166049.1",
+    "Source": "hfc_2",
+    "ArchVoiceType": 1,
+    "Sort": 49
+  },
+  "166050": {
+    "Id": 166050,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166050.1",
+    "Source": "hang_1",
+    "ArchVoiceType": 1,
+    "Sort": 50
+  },
+  "166051": {
+    "Id": 166051,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166051.1",
+    "Source": "hang_2",
+    "ArchVoiceType": 1,
+    "Sort": 51
+  },
+  "166052": {
+    "Id": 166052,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166052.1",
+    "Source": "exhang_1",
+    "ArchVoiceType": 1,
+    "Sort": 52
+  },
+  "166053": {
+    "Id": 166053,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166053.1",
+    "Source": "gachaNew_1",
+    "ArchVoiceType": 1,
+    "Sort": 53
+  },
+  "166054": {
+    "Id": 166054,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166054.1",
+    "Source": "gacha_1",
+    "ArchVoiceType": 1,
+    "Sort": 54
+  },
+  "166055": {
+    "Id": 166055,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166055.1",
+    "Source": "win_1",
+    "ArchVoiceType": 2,
+    "Sort": 55
+  },
+  "166056": {
+    "Id": 166056,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166056.1",
+    "Source": "win_2",
+    "ArchVoiceType": 2,
+    "Sort": 56
+  },
+  "166057": {
+    "Id": 166057,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166057.1",
+    "Source": "lose_1",
+    "ArchVoiceType": 2,
+    "Sort": 57
+  },
+  "166058": {
+    "Id": 166058,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166058.1",
+    "Source": "lose_2",
+    "ArchVoiceType": 2,
+    "Sort": 58
+  },
+  "166059": {
+    "Id": 166059,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166059.1",
+    "Source": "charUp_1",
+    "ArchVoiceType": 1,
+    "Sort": 59
+  },
+  "166060": {
+    "Id": 166060,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166060.1",
+    "Source": "exCharUp_1",
+    "ArchVoiceType": 1,
+    "Sort": 60
+  },
+  "166062": {
+    "Id": 166062,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166062.1",
+    "Source": "uniMusic_1",
+    "ArchVoiceType": 1,
+    "Sort": 62
+  },
+  "166061": {
+    "Id": 166061,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166061.1",
+    "Source": "music_1",
+    "ArchVoiceType": 1,
+    "Sort": 61
+  },
+  "166063": {
+    "Id": 166063,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166063.1",
+    "Source": "unlockLook_1",
+    "ArchVoiceType": 1,
+    "Sort": 63
+  },
+  "166064": {
+    "Id": 166064,
+    "CharacterId": 166,
+    "UnlockPlot": 16603,
+    "Title": "CharacterArchiveVoice.166064.1",
+    "Source": "unlockCG_1",
+    "ArchVoiceType": 1,
+    "Sort": 64
+  },
+  "166065": {
+    "Id": 166065,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166065.1",
+    "Source": "swap_1",
+    "ArchVoiceType": 2,
+    "Sort": 65
+  },
+  "166066": {
+    "Id": 166066,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166066.1",
+    "Source": "swap_2",
+    "ArchVoiceType": 2,
+    "Sort": 66
+  },
+  "166067": {
+    "Id": 166067,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166067.1",
+    "Source": "swap_3",
+    "ArchVoiceType": 2,
+    "Sort": 67
+  },
+  "166068": {
+    "Id": 166068,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166068.1",
+    "Source": "swap_4",
+    "ArchVoiceType": 2,
+    "Sort": 68
+  },
+  "166069": {
+    "Id": 166069,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 10,
+    "Title": "CharacterArchiveVoice.166069.1",
+    "Source": "afflv1_1",
+    "ArchVoiceType": 1,
+    "Sort": 69
+  },
+  "166070": {
+    "Id": 166070,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 15,
+    "Title": "CharacterArchiveVoice.166070.1",
+    "Source": "afflv2_1",
+    "ArchVoiceType": 1,
+    "Sort": 70
+  },
+  "166071": {
+    "Id": 166071,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 25,
+    "Title": "CharacterArchiveVoice.166071.1",
+    "Source": "afflv3_1",
+    "ArchVoiceType": 1,
+    "Sort": 71
+  },
+  "166072": {
+    "Id": 166072,
+    "CharacterId": 166,
+    "UnlockAffinityLevel": 30,
+    "Title": "CharacterArchiveVoice.166072.1",
+    "Source": "afflv4_1",
+    "ArchVoiceType": 1,
+    "Sort": 72
+  },
+  "166073": {
+    "Id": 166073,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166073.1",
+    "Source": "thankSmall_1",
+    "ArchVoiceType": 1,
+    "Sort": 73
+  },
+  "166074": {
+    "Id": 166074,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166074.1",
+    "Source": "thank_1",
+    "ArchVoiceType": 1,
+    "Sort": 74
+  },
+  "166075": {
+    "Id": 166075,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166075.1",
+    "Source": "thankEx_1",
+    "ArchVoiceType": 1,
+    "Sort": 75
+  },
+  "166076": {
+    "Id": 166076,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166076.1",
+    "Source": "confirm_1",
+    "ArchVoiceType": 1,
+    "Sort": 76
+  },
+  "166077": {
+    "Id": 166077,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166077.1",
+    "Source": "deny_1",
+    "ArchVoiceType": 1,
+    "Sort": 77
+  },
+  "166078": {
+    "Id": 166078,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166078.1",
+    "Source": "question_1",
+    "ArchVoiceType": 1,
+    "Sort": 78
+  },
+  "166079": {
+    "Id": 166079,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166079.1",
+    "Source": "confuse_1",
+    "ArchVoiceType": 1,
+    "Sort": 79
+  },
+  "166080": {
+    "Id": 166080,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166080.1",
+    "Source": "sad_1",
+    "ArchVoiceType": 1,
+    "Sort": 80
+  },
+  "166081": {
+    "Id": 166081,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166081.1",
+    "Source": "excit_1",
+    "ArchVoiceType": 1,
+    "Sort": 81
+  },
+  "166082": {
+    "Id": 166082,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166082.1",
+    "Source": "angry_1",
+    "ArchVoiceType": 1,
+    "Sort": 82
+  },
+  "166083": {
+    "Id": 166083,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166083.1",
+    "Source": "happy_1",
+    "ArchVoiceType": 1,
+    "Sort": 83
+  },
+  "166084": {
+    "Id": 166084,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166084.1",
+    "Source": "sigh_1",
+    "ArchVoiceType": 1,
+    "Sort": 84
+  },
+  "166085": {
+    "Id": 166085,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166085.1",
+    "Source": "catchphrase_1",
+    "ArchVoiceType": 1,
+    "Sort": 85
+  },
+  "166086": {
+    "Id": 166086,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166086.1",
+    "Source": "catchphrase_2",
+    "ArchVoiceType": 1,
+    "Sort": 86
+  },
+  "166087": {
+    "Id": 166087,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166087.1",
+    "Source": "catchphrase_3",
+    "ArchVoiceType": 1,
+    "Sort": 87
+  },
+  "166088": {
+    "Id": 166088,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166088.1",
+    "Source": "catchphrase_4",
+    "ArchVoiceType": 1,
+    "Sort": 88
+  },
+  "166089": {
+    "Id": 166089,
+    "CharacterId": 166,
+    "Title": "CharacterArchiveVoice.166089.1",
+    "Source": "catchphrase_5",
+    "ArchVoiceType": 1,
+    "Sort": 89
   }
 }

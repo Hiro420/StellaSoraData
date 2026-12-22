@@ -11489,6 +11489,16 @@
     "ThinkInterval": 2000,
     "ParallelAIPath": "AIScript.Monster._30931HaSaNa.ParallelScript"
   },
+  "3093111": {
+    "Id": 3093111,
+    "ComboGroupPath": "Monster/30931HaSaNa/Combo/Boss/ComboGroup",
+    "SpawnShowSkillId": 3093129,
+    "DieSkillId": 3093120,
+    "ActionAIPath": "AIScript.Monster._30931HaSaNa_WeekBoss.ActionScript_WeekBoss",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._30931HaSaNa.ParallelScript",
+    "CheckAchievement": true
+  },
   "1700101": {
     "Id": 1700101,
     "ComboGroupPath": "Monster/17001ChangFuWeiBing/Combo/ComboGroup",
@@ -12511,6 +12521,2583 @@
     "ComboGroupPath": "Monster/StoryActivity_18/Combo/ComboGroup",
     "SpawnShowSkillId": 3180008,
     "ActionAIPath": "AIScript.Monster.Activity.Activity_18.Action",
+    "ThinkInterval": 2000
+  },
+  "3200199": {
+    "Id": 3200199,
+    "ComboGroupPath": "Monster/StoryActivity_20/Combo/ComboGroup",
+    "SpawnShowSkillId": 3200199,
+    "DieSkillId": 3200198,
+    "ActionBranchIds": [
+      170010199
+    ],
+    "ThinkInterval": 2000
+  },
+  "3200110": {
+    "Id": 3200110,
+    "ComboGroupPath": "Monster/30271ShengDanQieChe/Combo/ComboGroup",
+    "SpawnShowSkillId": 3200197,
+    "ActionBranchIds": [
+      170010199
+    ],
+    "ThinkInterval": 2000
+  },
+  "3200101": {
+    "Id": 3200101,
+    "ComboGroupPath": "Monster/32001DuoBiTaiDeng/Combo/ComboGroup_Lv3",
+    "SpawnShowSkillId": 5058108,
+    "DieSkillId": 5058109,
+    "ActionAIPath": "AIScript.Monster._50581DuoBiTaiDeng.Action_3",
+    "ActionBranchIds": [
+      505810201,
+      505810301,
+      505810701
+    ],
+    "ThinkInterval": 2000
+  },
+  "3200131": {
+    "Id": 3200131,
+    "ComboGroupPath": "Monster/32002FeiXingDengPao/Combo/ComboGroup",
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      505823101
+    ],
+    "ThinkInterval": 2000
+  },
+  "3200132": {
+    "Id": 3200132,
+    "ComboGroupPath": "Monster/32002FeiXingDengPao/Combo/ComboGroup",
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      505823102
+    ],
+    "ThinkInterval": 2000
+  },
+  "3200133": {
+    "Id": 3200133,
+    "ComboGroupPath": "Monster/32002FeiXingDengPao/Combo/ComboGroup",
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      505823103
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130300": {
+    "Id": 8130300,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130310": {
+    "Id": 8130310,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_dark",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130320": {
+    "Id": 8130320,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_fire",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130330": {
+    "Id": 8130330,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_earth",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130340": {
+    "Id": 8130340,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_winds",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130350": {
+    "Id": 8130350,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_light",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130360": {
+    "Id": 8130360,
+    "ComboGroupPath": "Monster/50061XiaoShiLaiMu/Combo/ComboGroup_nothing",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500610199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131900": {
+    "Id": 8131900,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131910": {
+    "Id": 8131910,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131920": {
+    "Id": 8131920,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131930": {
+    "Id": 8131930,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131940": {
+    "Id": 8131940,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131950": {
+    "Id": 8131950,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8131960": {
+    "Id": 8131960,
+    "ComboGroupPath": "Monster/50091GuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999988,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500910102,
+      500910199
+    ],
+    "ThinkInterval": 5000
+  },
+  "8130150": {
+    "Id": 8130150,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130100": {
+    "Id": 8130100,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130110": {
+    "Id": 8130110,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130120": {
+    "Id": 8130120,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130130": {
+    "Id": 8130130,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130140": {
+    "Id": 8130140,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130160": {
+    "Id": 8130160,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130810": {
+    "Id": 8130810,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500213001,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130800": {
+    "Id": 8130800,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500213101,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130820": {
+    "Id": 8130820,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500213201,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130830": {
+    "Id": 8130830,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500213301,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130840": {
+    "Id": 8130840,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500213401,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130850": {
+    "Id": 8130850,
+    "ComboGroupPath": "Monster/50021JianDun/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500213501,
+      500210101,
+      500219998,
+      500219999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132500": {
+    "Id": 8132500,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      501910101,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132510": {
+    "Id": 8132510,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      501910201,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132520": {
+    "Id": 8132520,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Fire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      501910301,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132530": {
+    "Id": 8132530,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Light/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      501910401,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132540": {
+    "Id": 8132540,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Water/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      501910601,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132550": {
+    "Id": 8132550,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      501910701,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132560": {
+    "Id": 8132560,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      501910501,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133600": {
+    "Id": 8133600,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      100180101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133610": {
+    "Id": 8133610,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      100182101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133620": {
+    "Id": 8133620,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      100181101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133630": {
+    "Id": 8133630,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      100183101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133640": {
+    "Id": 8133640,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      100184101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133650": {
+    "Id": 8133650,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      100185101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133660": {
+    "Id": 8133660,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      100186101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8162101": {
+    "Id": 8162101,
+    "ComboGroupPath": "Monster/50221DengPao/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502210101,
+      502210201,
+      502210199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130200": {
+    "Id": 8130200,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500011101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130210": {
+    "Id": 8130210,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500015101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130220": {
+    "Id": 8130220,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500012101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130230": {
+    "Id": 8130230,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500013101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130240": {
+    "Id": 8130240,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500014101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130250": {
+    "Id": 8130250,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500010101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130260": {
+    "Id": 8130260,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500016101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8130910": {
+    "Id": 8130910,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500010101,
+      500019996,
+      500019998
+    ],
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8131600": {
+    "Id": 8131600,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Dark/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131610": {
+    "Id": 8131610,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Water/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131620": {
+    "Id": 8131620,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Earth/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131630": {
+    "Id": 8131630,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Rogue/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131640": {
+    "Id": 8131640,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Wind/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131650": {
+    "Id": 8131650,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Fire/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131660": {
+    "Id": 8131660,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/None/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133000": {
+    "Id": 8133000,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Rogue/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132600": {
+    "Id": 8132600,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      130611501,
+      130619901
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132400": {
+    "Id": 8132400,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132410": {
+    "Id": 8132410,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132420": {
+    "Id": 8132420,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132430": {
+    "Id": 8132430,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132440": {
+    "Id": 8132440,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132450": {
+    "Id": 8132450,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132460": {
+    "Id": 8132460,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130600": {
+    "Id": 8130600,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130610": {
+    "Id": 8130610,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130620": {
+    "Id": 8130620,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130630": {
+    "Id": 8130630,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Earth",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130640": {
+    "Id": 8130640,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130650": {
+    "Id": 8130650,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130660": {
+    "Id": 8130660,
+    "ComboGroupPath": "Monster/50041XiaoFa/Combo/Vampire/ComboGroup_None",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500418101,
+      500410891,
+      500410899
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130700": {
+    "Id": 8130700,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512581
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130710": {
+    "Id": 8130710,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512281
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130720": {
+    "Id": 8130720,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512181
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130730": {
+    "Id": 8130730,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512381
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130740": {
+    "Id": 8130740,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512481
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130750": {
+    "Id": 8130750,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512081
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8130760": {
+    "Id": 8130760,
+    "ComboGroupPath": "Monster/50051DanZhuTouShou/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500510199,
+      500510103,
+      500512681
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 5000
+  },
+  "8142000": {
+    "Id": 8142000,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_Dark/Vampire_Combo/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500200184,
+      500200191
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 3000
+  },
+  "8131500": {
+    "Id": 8131500,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_Water/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500200401,
+      500200402,
+      500200403
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142060": {
+    "Id": 8142060,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_nothing/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500200360,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142010": {
+    "Id": 8142010,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500200330,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142020": {
+    "Id": 8142020,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500200340,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142030": {
+    "Id": 8142030,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500200350,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142040": {
+    "Id": 8142040,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500200370,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132800": {
+    "Id": 8132800,
+    "ComboGroupPath": "Monster/50561CanDao/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._50561CanDao.Action",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50561CanDao.Parallel"
+  },
+  "8132700": {
+    "Id": 8132700,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132710": {
+    "Id": 8132710,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132720": {
+    "Id": 8132720,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132730": {
+    "Id": 8132730,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132740": {
+    "Id": 8132740,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132750": {
+    "Id": 8132750,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132760": {
+    "Id": 8132760,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/none/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      505510101,
+      505510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130155": {
+    "Id": 8130155,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130151": {
+    "Id": 8130151,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130152": {
+    "Id": 8130152,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Earth",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130153": {
+    "Id": 8130153,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130154": {
+    "Id": 8130154,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130156": {
+    "Id": 8130156,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130157": {
+    "Id": 8130157,
+    "ComboGroupPath": "Monster/10015FengYu/Combo/Vampire/ComboGroup_None",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500418201,
+      100150299,
+      500411291
+    ],
+    "ThinkInterval": 2000
+  },
+  "8132200": {
+    "Id": 8132200,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Earth/ComboGroup_Earth",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132210": {
+    "Id": 8132210,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Fire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132220": {
+    "Id": 8132220,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Water/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132230": {
+    "Id": 8132230,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132240": {
+    "Id": 8132240,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Light/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132250": {
+    "Id": 8132250,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8132260": {
+    "Id": 8132260,
+    "ComboGroupPath": "Monster/50151PoShuiGuai/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      501510101,
+      501510198,
+      501510199
+    ],
+    "ThinkInterval": 5000,
+    "WanderRange": 60000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8133410": {
+    "Id": 8133410,
+    "ComboGroupPath": "Monster/50281LeiSheZhu/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502812101,
+      502812103,
+      502812102
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133400": {
+    "Id": 8133400,
+    "ComboGroupPath": "Monster/50261FengLing/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      502610199,
+      502610198,
+      502610101
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133910": {
+    "Id": 8133910,
+    "ComboGroupPath": "Monster/50271FengMeiGuai/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      502710100,
+      502710101,
+      502710110
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131100": {
+    "Id": 8131100,
+    "ComboGroupPath": "Monster/50111BuffJingLing/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      501110101,
+      501119701,
+      501119801,
+      501119901
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130400": {
+    "Id": 8130400,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 5007106,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130450": {
+    "Id": 8130450,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130410": {
+    "Id": 8130410,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_earth",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130420": {
+    "Id": 8130420,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130430": {
+    "Id": 8130430,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130440": {
+    "Id": 8130440,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_winds",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130460": {
+    "Id": 8130460,
+    "ComboGroupPath": "Monster/50071ZhongShiLaiMu/Combo/ComboGroup_nothing",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 5007106,
+    "ActionBranchIds": [
+      500710101,
+      500710198,
+      500710199,
+      500710197
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131000": {
+    "Id": 8131000,
+    "ComboGroupPath": "Monster/50131ShiLaiMuDui/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      501310101,
+      501310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8190110": {
+    "Id": 8190110,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Fire/ComboGroup_Fire",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Fire._10012FanRongZhiShiTi.FanRong_Fire_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190100": {
+    "Id": 8190100,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Dark._10012FanRongZhiShiTi.FanRong_Dark_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190120": {
+    "Id": 8190120,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_None._10012FanRongZhiShiTi.FanRong_None_Action_Lv1",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190130": {
+    "Id": 8190130,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Earth/ComboGroup_Earth",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Earth._10012FanRongZhiShiTi.FanRong_Earth_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190140": {
+    "Id": 8190140,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 1001202,
+    "ActionAIPath": "AIScript.Monster._FanRong_Wind._10012FanRongZhiShiTi.FanRong_Wind_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190141": {
+    "Id": 8190141,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 1001259,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Wind._10012FanRongZhiShiTi.FanRong_Wind_Monster_Lv1",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190150": {
+    "Id": 8190150,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Water/ComboGroup_Water",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Water._10012FanRongZhiShiTi.FanRong_Water_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8190160": {
+    "Id": 8190160,
+    "ComboGroupPath": "Monster/10012FanRongZhiShiTi/Combo/Light/ComboGroup_Light",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._FanRong_Light._10012FanRongZhiShiTi.FanRong_Light_Action_Lv2",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._10012FanRongZhiShiTi.Parallel_Achievement",
+    "CheckAchievement": true
+  },
+  "8180200": {
+    "Id": 8180200,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Dark/ComboGroup_dark",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 5001126,
+    "ActionBranchIds": [
+      500110310,
+      500110311,
+      500110320,
+      500110330,
+      500110340,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180210": {
+    "Id": 8180210,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Earth/ComboGroup_earth",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110410,
+      500110411,
+      500110420,
+      500110430,
+      500110440,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Earth.ParallelScript",
+    "CheckAchievement": true
+  },
+  "8180220": {
+    "Id": 8180220,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Water/ComboGroup_water",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110110,
+      500110111,
+      500110120,
+      500110130,
+      500110140,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180230": {
+    "Id": 8180230,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Fire/ComboGroup_fire",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110610,
+      500110611,
+      500110620,
+      500110630,
+      500110640,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180240": {
+    "Id": 8180240,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Wind/ComboGroup_wind",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110510,
+      500110511,
+      500110520,
+      500110530,
+      500110540,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180250": {
+    "Id": 8180250,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Light/ComboGroup_light",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110711,
+      500110721,
+      500110731,
+      500110741,
+      500110751,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180260": {
+    "Id": 8180260,
+    "ComboGroupPath": "Monster/50011XingXing/Combo/Nothing/ComboGroup_nothing",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500110210,
+      500110211,
+      500110220,
+      500110230,
+      500110240,
+      500110010
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50011XingXing.Parallel",
+    "CheckAchievement": true
+  },
+  "8180600": {
+    "Id": 8180600,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800193,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180610": {
+    "Id": 8180610,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800192,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_Earth",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180620": {
+    "Id": 8180620,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800194,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_Water",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180630": {
+    "Id": 8180630,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800190,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_Wind",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180640": {
+    "Id": 8180640,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800191,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_Light",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180650": {
+    "Id": 8180650,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 8800195,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_Dark",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8180660": {
+    "Id": 8180660,
+    "ComboGroupPath": "Monster/13061_XiaoGaoDa/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 1001204,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._13061XiaoGaoDa.Action_Lv2_None",
+    "ActionBranchIds": [
+      130610101,
+      130610201,
+      130610202,
+      130610203,
+      130610301,
+      130610501,
+      130610502,
+      130610503,
+      130610504,
+      130610401,
+      130610601,
+      130610302,
+      130610801,
+      130619901,
+      130610899,
+      130610901,
+      130611001
+    ],
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._13061XiaoGaoDa.Parallel",
+    "CheckAchievement": true
+  },
+  "8142001": {
+    "Id": 8142001,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500200184,
+      500200118,
+      500200190
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 3000
+  },
+  "8142061": {
+    "Id": 8142061,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_nothing/ComboGroup_Vampire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500200186,
+      500200190
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 50000,
+    "WanderInterval": 30000,
+    "WanderRate": 3000
+  },
+  "8142011": {
+    "Id": 8142011,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_WaterBoss/ComboGroup_WaterBoss",
+    "SpawnShowSkillId": 5002034,
+    "DieSkillId": 5002033,
+    "ActionBranchIds": [
+      500200510,
+      500200520,
+      500200530,
+      500200500
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142021": {
+    "Id": 8142021,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500200340,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142031": {
+    "Id": 8142031,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500200330,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142041": {
+    "Id": 8142041,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500200370,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8142051": {
+    "Id": 8142051,
+    "ComboGroupPath": "Monster/50020ShaYuFaShi/Combo_light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500200350,
+      500200300,
+      500200301
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131601": {
+    "Id": 8131601,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Dark/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131661": {
+    "Id": 8131661,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/None/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131611": {
+    "Id": 8131611,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Water/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8131621": {
+    "Id": 8131621,
+    "ComboGroupPath": "Monster/50031ShuangJian/Combo/Fire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500230101,
+      500230102,
+      500320103
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 30000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8131631": {
+    "Id": 8131631,
+    "ComboGroupPath": "Monster/50031ShuangJian/Combo/Earth/ComboGroup_Earth",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500320106,
+      500320107,
+      500320103
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 30000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8131641": {
+    "Id": 8131641,
+    "ComboGroupPath": "Monster/50031ShuangJian/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500320104,
+      500320105,
+      500320103
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 30000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8131651": {
+    "Id": 8131651,
+    "ComboGroupPath": "Monster/50031ShuangJian/Combo/Light/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500320110,
+      500320111,
+      500320103
+    ],
+    "ThinkInterval": 2000,
+    "WanderRange": 30000,
+    "WanderInterval": 5000,
+    "WanderRate": 5000
+  },
+  "8165000": {
+    "Id": 8165000,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Water/ComboGroup_Water",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      501910601,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165010": {
+    "Id": 8165010,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Fire/ComboGroup_Fire",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      501910301,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165020": {
+    "Id": 8165020,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      501910101,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165030": {
+    "Id": 8165030,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Wind/ComboGroup_Wind",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      501910701,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165040": {
+    "Id": 8165040,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Light/ComboGroup_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      501910401,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165050": {
+    "Id": 8165050,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/Dark/ComboGroup_Dark",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      501910201,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165060": {
+    "Id": 8165060,
+    "ComboGroupPath": "Monster/50191ZhongGuanZi/Combo/None/ComboGroup_None",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      501910501,
+      501910199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8180700": {
+    "Id": 8180700,
+    "ComboGroupPath": "Monster/50551CanCha/Combo/ComboGroup",
+    "SpawnShowSkillId": 5055114,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      505511181,
+      505511182,
+      505511183,
+      505511199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8180900": {
+    "Id": 8180900,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      500017001,
+      500010201,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180910": {
+    "Id": 8180910,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      500017001,
+      500010201,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180920": {
+    "Id": 8180920,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      500017101,
+      500012101,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180930": {
+    "Id": 8180930,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      500017201,
+      500011101,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180940": {
+    "Id": 8180940,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      500017301,
+      500013101,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180950": {
+    "Id": 8180950,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      500017401,
+      500014101,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8180960": {
+    "Id": 8180960,
+    "ComboGroupPath": "Monster/50001DaShou/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      500017501,
+      500015101,
+      500019996,
+      500019998
+    ],
+    "CheckAchievement": true,
+    "WanderRange": 20000,
+    "WanderRate": 5000
+  },
+  "8181000": {
+    "Id": 8181000,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      100180101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181100": {
+    "Id": 8181100,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      100182101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181200": {
+    "Id": 8181200,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      100181101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181300": {
+    "Id": 8181300,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      100183101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181400": {
+    "Id": 8181400,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      100184101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181500": {
+    "Id": 8181500,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      100185101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8181600": {
+    "Id": 8181600,
+    "ComboGroupPath": "Monster/10018GaoYaGuo/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      100186101,
+      100189991,
+      100189999
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182900": {
+    "Id": 8182900,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Fire/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800193,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182910": {
+    "Id": 8182910,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Earth/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800192,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182920": {
+    "Id": 8182920,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Water/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800194,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182930": {
+    "Id": 8182930,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800190,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182940": {
+    "Id": 8182940,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Light/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182950": {
+    "Id": 8182950,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/Dark/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800195,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8182960": {
+    "Id": 8182960,
+    "ComboGroupPath": "Monster/50201WeiBing/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      502018101,
+      502010199,
+      500019996
+    ],
+    "ThinkInterval": 2000
+  },
+  "8165100": {
+    "Id": 8165100,
+    "ComboGroupPath": "Monster/50251ShanDianLieQuan/Combo/Elite/Light/ComboGroup_Elite_Light",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502510101,
+      502510102,
+      502510198,
+      502510199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8143000": {
+    "Id": 8143000,
+    "ComboGroupPath": "Monster/50231JiXieBi/Combo/Rogue/ComboGroup_1",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 8800191,
+    "ActionBranchIds": [
+      502310101,
+      502310201,
+      502310199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133500": {
+    "Id": 8133500,
+    "ComboGroupPath": "Monster/50211TanZhaoDeng/Combo/None/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      502110101,
+      502110199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133900": {
+    "Id": 8133900,
+    "ComboGroupPath": "Monster/50271FengMeiGuai/Combo/Wind/ComboGroup",
+    "SpawnShowSkillId": 5027109,
+    "DieSkillId": 8800190,
+    "ActionAIPath": "AIScript.Monster._50271FengMeiGuai.Action_LD",
+    "ThinkInterval": 2000,
+    "ParallelAIPath": "AIScript.Monster._50271FengMeiGuai.Parallel"
+  },
+  "8133100": {
+    "Id": 8133100,
+    "ComboGroupPath": "Monster/14001JinZhanLvRen/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      140010101,
+      140010198,
+      140010199
+    ],
+    "ThinkInterval": 2000
+  },
+  "8133200": {
+    "Id": 8133200,
+    "ComboGroupPath": "Monster/14011YuanChengLvRen/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      140110103,
+      140110198
+    ],
+    "ThinkInterval": 5000
+  },
+  "8133300": {
+    "Id": 8133300,
+    "ComboGroupPath": "Monster/14021ZhongZhuangLvRen/Combo/ComboGroup",
+    "SpawnShowSkillId": 9999989,
+    "DieSkillId": 9999990,
+    "ActionBranchIds": [
+      140210101,
+      140210102,
+      140210103,
+      140210104
+    ],
+    "ThinkInterval": 2000
+  },
+  "8130401": {
+    "Id": 8130401,
+    "ComboGroupPath": "Monster/50801QiEBaoXiang/Combo/ComboGroup",
+    "SpawnShowSkillId": 5080107,
+    "DieSkillId": 9999990,
+    "ActionAIPath": "AIScript.Monster._50801QiEBaoXiang.Action_Vampire",
     "ThinkInterval": 2000
   },
   "11601111": {

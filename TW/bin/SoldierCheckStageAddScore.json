@@ -79,5 +79,32 @@
     "DPSAddScore": 30,
     "Duration": 60,
     "TankingAddScore": 30
+  },
+  "10401": {
+    "Id": 10401,
+    "Group": 104,
+    "Index": 1,
+    "DPS": 100000,
+    "DPSAddScore": 10,
+    "Duration": 30,
+    "TankingAddScore": 10
+  },
+  "10402": {
+    "Id": 10402,
+    "Group": 104,
+    "Index": 2,
+    "DPS": 300000,
+    "DPSAddScore": 20,
+    "Duration": 45,
+    "TankingAddScore": 20
+  },
+  "10403": {
+    "Id": 10403,
+    "Group": 104,
+    "Index": 3,
+    "DPS": 1000000,
+    "DPSAddScore": 30,
+    "Duration": 60,
+    "TankingAddScore": 30
   }
 }

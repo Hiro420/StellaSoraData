@@ -197,7 +197,7 @@
   },
   "BuildGeneratorDifficultyToNoteCount": {
     "Id": "BuildGeneratorDifficultyToNoteCount",
-    "Value": "{\"1\":10,\"2\":20,\"3\":30,\"4\":60,\"5\":90,\"6\":120,\"7\":150,\"8\":180}"
+    "Value": "{\"0\":80,\"1\":80,\"2\":80,\"3\":80,\"4\":80,\"5\":80,\"6\":90,\"7\":100,\"8\":100,\"9\":100}"
   },
   "BuildGeneratorConsumeItem": {
     "Id": "BuildGeneratorConsumeItem",
@@ -333,7 +333,7 @@
   },
   "TraceHuntBlockControlId": {
     "Id": "TraceHuntBlockControlId",
-    "Value": "8"
+    "Value": "6"
   },
   "TraceHuntSweepDifficultyStar": {
     "Id": "TraceHuntSweepDifficultyStar",
@@ -422,6 +422,10 @@
   "Cookie_ErrorTime": {
     "Id": "Cookie_ErrorTime",
     "Value": "0.8"
+  },
+  "GingerbreadMultiplying": {
+    "Id": "GingerbreadMultiplying",
+    "Value": "1,1.2,1.5,2,2.5,3,3.5,4,5"
   },
   "IceCreamMaxTotalScore": {
     "Id": "IceCreamMaxTotalScore",
@@ -777,7 +781,7 @@
   },
   "SoldierVersion": {
     "Id": "SoldierVersion",
-    "Value": "v1.0.0"
+    "Value": "v1.1"
   },
   "SoldierBattleReportRecentLimit": {
     "Id": "SoldierBattleReportRecentLimit",
@@ -801,7 +805,7 @@
   },
   "SoldierRecommendScoreCondition": {
     "Id": "SoldierRecommendScoreCondition",
-    "Value": "150"
+    "Value": "180"
   },
   "DormMaxPresetNum": {
     "Id": "DormMaxPresetNum",
@@ -894,6 +898,26 @@
   "DormLikeLimit": {
     "Id": "DormLikeLimit",
     "Value": "3"
+  },
+  "DormFurnitureHaveLimit": {
+    "Id": "DormFurnitureHaveLimit",
+    "Value": "99"
+  },
+  "DormFurnitureBuildDisItemId": {
+    "Id": "DormFurnitureBuildDisItemId",
+    "Value": "701"
+  },
+  "DormFurnitureOverflowItem": {
+    "Id": "DormFurnitureOverflowItem",
+    "Value": "1,100"
+  },
+  "DormWomenMoWangId": {
+    "Id": "DormWomenMoWangId",
+    "Value": "9100"
+  },
+  "DormMenMoWangId": {
+    "Id": "DormMenMoWangId",
+    "Value": "9101"
   },
   "DailyShopSignReward": {
     "Id": "DailyShopSignReward",
@@ -1328,13 +1352,16 @@
     "Value": "201002"
   },
   "TouchEffect_Main": {
-    "Id": "TouchEffect_Main"
+    "Id": "TouchEffect_Main",
+    "Value": "2026Christmas/P_Main_Christmas"
   },
   "TouchEffect_Slide": {
-    "Id": "TouchEffect_Slide"
+    "Id": "TouchEffect_Slide",
+    "Value": "2026Christmas/P_Slide_Christmas"
   },
   "RedDot": {
-    "Id": "RedDot"
+    "Id": "RedDot",
+    "Value": "zs_common_new_4_xmas_1"
   },
   "TrekkerVersusInitHotValue": {
     "Id": "TrekkerVersusInitHotValue",
@@ -1407,5 +1434,13 @@
   "DisableAutoBattleFloor": {
     "Id": "DisableAutoBattleFloor",
     "Value": "1090501"
+  },
+  "MaxPlayerMusicCount": {
+    "Id": "MaxPlayerMusicCount",
+    "Value": "20"
+  },
+  "DefaultBGMId": {
+    "Id": "DefaultBGMId",
+    "Value": "211001"
   }
 }

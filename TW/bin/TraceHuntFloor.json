@@ -131,5 +131,33 @@
     "ConfigPrefabName": "TraceHunt_ChuanSongGuai_Fire_Hard",
     "BGM": "city_combatBoss_setState",
     "LeaveTriggerEvent": "amb_city_all_stop"
+  },
+  "10045": {
+    "Id": 10045,
+    "SceneName": "Levels/Roguelike/Roguelike_3/Roguelike_3_Boss_003",
+    "ConfigPrefabName": "TraceHunt_ShanDianLieQuan_Fire",
+    "BGM": "city_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop"
+  },
+  "10046": {
+    "Id": 10046,
+    "SceneName": "Levels/Roguelike/Roguelike_3/Roguelike_3_Boss_003",
+    "ConfigPrefabName": "TraceHunt_ShanDianLieQuan_Fire_Hard",
+    "BGM": "city_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop"
+  },
+  "10047": {
+    "Id": 10047,
+    "SceneName": "Levels/Roguelike/Roguelike_2/Roguelike_2_Boss_001",
+    "ConfigPrefabName": "TraceHunt_FanRong_Water",
+    "BGM": "city_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop"
+  },
+  "10048": {
+    "Id": 10048,
+    "SceneName": "Levels/Roguelike/Roguelike_2/Roguelike_2_Boss_001",
+    "ConfigPrefabName": "TraceHunt_FanRong_Water_Hard",
+    "BGM": "city_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop"
   }
 }
