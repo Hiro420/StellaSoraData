@@ -869,7 +869,8 @@
   "100010": {
     "Id": 100010,
     "Name": "SoldierSkin.100010.1",
-    "Model": "Actor/Monster/30931HaSaNa/30931HaSaNa_Actor",
+    "Icon": "Icon/SoldierPartner/Soldier_00_Partner_122_M",
+    "Model": "Actor/Monster/30931HaSaNa/30931HaSaNa_Actor_Soldier",
     "RunAnimationSpd": 40000,
     "WalkAnimationSpd": 40000,
     "BarHeight": 10000,
@@ -902,6 +903,7 @@
   "100013": {
     "Id": 100013,
     "Name": "SoldierSkin.100013.1",
+    "Icon": "Icon/SoldierPartner/Soldier_00_Partner_120_M",
     "Model": "Actor/Monster/30601YanHua/30601YanHua_Actor",
     "RunAnimationSpd": 40000,
     "WalkAnimationSpd": 40000,

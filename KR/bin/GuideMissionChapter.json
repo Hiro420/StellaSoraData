@@ -5,5 +5,13 @@
     "IconPath": "Icon/MapChapter/guidecover_01",
     "Index": "GuideMissionChapter.1.1",
     "Title": "GuideMissionChapter.1.2"
+  },
+  "2": {
+    "Id": 2,
+    "UnlockTime": "2026-12-01T11:00:00+08:00",
+    "IconPath": "Icon/MapChapter/guidecover_02",
+    "Index": "GuideMissionChapter.2.1",
+    "Title": "GuideMissionChapter.2.2",
+    "PreChapterId": 1
   }
 }

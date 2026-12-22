@@ -124,5 +124,68 @@
     ],
     "CharId": 156,
     "Icon": "Icon/Head/head_15601"
+  },
+  "7": {
+    "Id": 7,
+    "Title": "PenguinCardAide.7.1",
+    "MaxLevel": 3,
+    "Score": [
+      50,
+      100,
+      150
+    ],
+    "CardGroup": 1007,
+    "UpgradeGroup": [
+      114,
+      42
+    ],
+    "UpgradeNeed": [
+      2,
+      2
+    ],
+    "CharId": 125,
+    "Icon": "Icon/Head/head_12501"
+  },
+  "8": {
+    "Id": 8,
+    "Title": "PenguinCardAide.8.1",
+    "MaxLevel": 3,
+    "Score": [
+      20,
+      30,
+      50
+    ],
+    "CardGroup": 1008,
+    "UpgradeGroup": [
+      91,
+      202
+    ],
+    "UpgradeNeed": [
+      2,
+      2
+    ],
+    "CharId": 133,
+    "Icon": "Icon/Head/head_13301"
+  },
+  "9": {
+    "Id": 9,
+    "Title": "PenguinCardAide.9.1",
+    "MaxLevel": 3,
+    "Score": [
+      50,
+      100,
+      150
+    ],
+    "CardGroup": 1009,
+    "UpgradeGroup": [
+      54,
+      124
+    ],
+    "UpgradeNeed": [
+      2,
+      2
+    ],
+    "CharId": 166,
+    "Icon": "Icon/Head/head_16601"
   }
 }

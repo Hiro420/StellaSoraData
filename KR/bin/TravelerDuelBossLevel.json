@@ -66,5 +66,22 @@
     "Icon": "Icon/MapChallenge/duel_challenge_big_004",
     "Cover": "UI/TravelerDuelLevelSelect/Cover/Cover_Challenge_4001",
     "SkinId": 11501
+  },
+  "500100": {
+    "Id": 500100,
+    "BossId": 5001,
+    "Name": "TravelerDuelBossLevel.500100.1",
+    "Desc": "TravelerDuelBossLevel.500100.2",
+    "SuggestedPower": 90,
+    "RecommendBuildRank": 35,
+    "EET": [
+      4
+    ],
+    "Timelimit": 180,
+    "PreviewMonsterGroupId": 70004,
+    "FloorId": 6008101,
+    "Icon": "Icon/MapChallenge/duel_challenge_big_003",
+    "Cover": "UI/TravelerDuelLevelSelect/Cover/Cover_Challenge_3001",
+    "SkinId": 11501
   }
 }

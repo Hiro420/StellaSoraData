@@ -1,0 +1,69 @@
+{
+  "2606102": {
+    "Id": 2606102,
+    "GroupId": 1,
+    "Index": 2,
+    "ItemType": 1,
+    "ItemSType": 2,
+    "TypeDesc": "SoldierSpecialItem.2606102.3",
+    "Sort": 2,
+    "Rarity": 4,
+    "Name": "SoldierSpecialItem.2606102.1",
+    "Icon": "Icon/SoldierEquip/Soldier_Item_Special_6102",
+    "Desc": "SoldierSpecialItem.2606102.2",
+    "UseType": 2,
+    "UseParams": [
+      101,
+      4
+    ],
+    "HoldLimit": 999,
+    "IsStacked": true
+  },
+  "2606201": {
+    "Id": 2606201,
+    "GroupId": 1,
+    "Index": 21,
+    "ItemType": 2,
+    "TypeDesc": "SoldierSpecialItem.2606201.3",
+    "Sort": 30,
+    "Rarity": 6,
+    "Name": "SoldierSpecialItem.2606201.1",
+    "Icon": "Icon/SoldierEquip/Soldier_Item_Special_6201",
+    "Desc": "SoldierSpecialItem.2606201.2",
+    "HoldLimit": 1,
+    "ClientBuff": [
+      260620101,
+      260620102
+    ]
+  },
+  "2606202": {
+    "Id": 2606202,
+    "GroupId": 1,
+    "Index": 22,
+    "ItemType": 2,
+    "TypeDesc": "SoldierSpecialItem.2606202.3",
+    "Sort": 30,
+    "Rarity": 6,
+    "Name": "SoldierSpecialItem.2606202.1",
+    "Icon": "Icon/SoldierEquip/Soldier_Item_Special_6202",
+    "Desc": "SoldierSpecialItem.2606202.2",
+    "HoldLimit": 1,
+    "Path": "AIScript.Soldier.SoldierSpecialItem.SoldierSpecialItem_6202"
+  },
+  "2606203": {
+    "Id": 2606203,
+    "GroupId": 1,
+    "Index": 23,
+    "ItemType": 2,
+    "TypeDesc": "SoldierSpecialItem.2606203.3",
+    "Sort": 30,
+    "Rarity": 6,
+    "Name": "SoldierSpecialItem.2606203.1",
+    "Icon": "Icon/SoldierEquip/Soldier_Item_Special_6203",
+    "Desc": "SoldierSpecialItem.2606203.2",
+    "HoldLimit": 1,
+    "ClientBuff": [
+      260620301
+    ]
+  }
+}

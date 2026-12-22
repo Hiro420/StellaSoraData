@@ -2,7 +2,7 @@
   "SoldierPartnerGroup.1.1": "空白旅团",
   "SoldierPartnerGroup.1.2": "【空白旅团】成员施放技能时，全体【空白旅团】成员获得「雏菊」。\n「雏菊」：提升5%攻击<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>，提升10%暴击伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritPower\" tint></color>。\n全场「雏菊」总层数达到30层时开启「三连新星」。\n「三连新星」：所有成员提升20%回能效率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_RecoveryEnergy\" tint></color>，提升100%暴击率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>，持续5秒，结束后清除场上所有「雏菊」。",
   "SoldierPartnerGroup.10.1": "联合种业",
-  "SoldierPartnerGroup.10.2": "可通过多种方式获得额外金币奖励<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，每通过该羁绊获取1枚金币<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，叠加1层「绩效」。\n「绩效」：每层使【联合种业】成员提升2%最大生命<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和5%攻击力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>。\n当前「绩效」层数：<color=#f98037>==HARVEST==</color>",
+  "SoldierPartnerGroup.10.2": "可通过多种方式获得额外金币奖励<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，每通过该羁绊获取1枚金币<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>，叠加1层「绩效」。\n「绩效」：每层使【联合种业】成员提升2%最大生命<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和3%攻击力<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>。\n当前「绩效」层数：<color=#f98037>==HARVEST==</color>",
   "SoldierPartnerGroup.11.1": "森林朋友",
   "SoldierPartnerGroup.11.2": "每隔一定时间触发1次「自然生长」。\n「自然生长」：回复主战配置成员3%最大生命<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>，【森林朋友】成员效果翻倍。",
   "SoldierPartnerGroup.12.1": "夏洛克",
@@ -16,7 +16,7 @@
   "SoldierPartnerGroup.16.1": "巅峰战士",
   "SoldierPartnerGroup.16.2": "【巅峰战士】成员施放技能时，自身获得1层「武者气势」（上限5层）。\n每层「武者气势」带来技能伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>提升。",
   "SoldierPartnerGroup.17.1": "魅力满溢",
-  "SoldierPartnerGroup.17.2": "【魅力满溢】成员施放技能时，给全体敌人施加「魅惑」。\n「魅惑」：提升10%受到伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>，持续8秒。",
+  "SoldierPartnerGroup.17.2": "【魅力满溢】成员施放技能时，给全体敌人施加「魅惑」。\n「魅惑」：提升12%受到伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>，持续8秒。",
   "SoldierPartnerGroup.18.1": "人多势众",
   "SoldierPartnerGroup.18.2": "每激活1种其他羁绊，提升攻击<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>和暴击率<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>。",
   "SoldierPartnerGroup.19.1": "摸鱼高手",
@@ -30,7 +30,7 @@
   "SoldierPartnerGroup.22.1": "沙蝎佣兵团",
   "SoldierPartnerGroup.22.2": "召唤「荒沙战傀」协助战斗。\n「荒沙战傀」随羁绊等级提升解锁更多技能，其最大生命<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>和攻击<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>随【沙蝎佣兵团】成员总星级提升。",
   "SoldierPartnerGroup.23.1": "黎明近卫",
-  "SoldierPartnerGroup.23.2": "敌方单位死亡时，【黎明近卫】成员立即获得「追猎」效果。\n「追猎」：提升60%技能伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>，施放技能后消耗1层「追猎」。",
+  "SoldierPartnerGroup.23.2": "敌方单位死亡时，【黎明近卫】成员立即获得「追猎」效果。\n「追猎」：提升60%最终伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>，施放技能后消耗1层「追猎」。",
   "SoldierPartnerGroup.24.1": "航海专家",
   "SoldierPartnerGroup.24.2": "战斗开始时随机获得一种「天气」效果。【航海专家】成员会获得额外加成并免疫恶劣「天气」。",
   "SoldierPartnerGroup.25.1": "王牌特工",
@@ -72,5 +72,5 @@
   "SoldierPartnerGroup.8.1": "自由旅人",
   "SoldierPartnerGroup.8.2": "出场后给全队提升特定属性，【自由旅人】成员额外获得100%提升。",
   "SoldierPartnerGroup.9.1": "灰风俱乐部",
-  "SoldierPartnerGroup.9.2": "【灰风俱乐部】成员对敌人造成伤害时，添加「围攻」标记，标记持续5秒。\n【灰风俱乐部】成员对携带「围攻」标记的成员造成伤害时，提升20%造成伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>。"
+  "SoldierPartnerGroup.9.2": "【灰风俱乐部】成员对敌人造成伤害时，添加「围攻」标记。\n【灰风俱乐部】成员对携带「围攻」标记的成员造成伤害时，每层「围攻」提升20%最终伤害<color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>。"
 }

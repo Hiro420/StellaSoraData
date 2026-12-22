@@ -2392,5 +2392,61 @@
     "VoiceKey": "greet",
     "Action": "chat_a",
     "BubbleEmoji": "avg_emoji_star"
+  },
+  "16601": {
+    "Id": 16601,
+    "CharId": 166,
+    "Type": "happy",
+    "VoiceKey": "happy",
+    "Action": "presents_a",
+    "BubbleEmoji": "avg_emoji_flower"
+  },
+  "16602": {
+    "Id": 16602,
+    "CharId": 166,
+    "Type": "happy2",
+    "VoiceKey": "excit",
+    "Action": "presents_b",
+    "BubbleEmoji": "avg_emoji_love"
+  },
+  "16603": {
+    "Id": 16603,
+    "CharId": 166,
+    "Type": "normal",
+    "VoiceKey": "confirm",
+    "Action": "chat_a",
+    "BubbleEmoji": "avg_emoji_happy"
+  },
+  "16604": {
+    "Id": 16604,
+    "CharId": 166,
+    "Type": "normal2",
+    "VoiceKey": "confirm",
+    "Action": "chat_b",
+    "BubbleEmoji": "avg_emoji_attention"
+  },
+  "16605": {
+    "Id": 16605,
+    "CharId": 166,
+    "Type": "think",
+    "VoiceKey": "question",
+    "Action": "think_a",
+    "BubbleEmoji": "avg_emoji_speechless"
+  },
+  "16606": {
+    "Id": 16606,
+    "CharId": 166,
+    "Type": "shy",
+    "VoiceKey": "happy",
+    "Action": "shy_a",
+    "BubbleEmoji": "avg_emoji_shy"
+  },
+  "16607": {
+    "Id": 16607,
+    "CharId": 166,
+    "Type": "greet",
+    "VoiceKey": "greet",
+    "Action": "chat_a",
+    "BubbleEmoji": "avg_emoji_star"
   }
 }

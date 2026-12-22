@@ -20,6 +20,13 @@
     "StoryTypeId": 1103,
     "OptionRule": 11113
   },
+  "110128": {
+    "Id": 110128,
+    "GroupId": 1101,
+    "Weight": "0",
+    "StoryTypeId": 1104,
+    "OptionRule": 11114
+  },
   "110204": {
     "Id": 110204,
     "GroupId": 1102,
@@ -40,6 +47,13 @@
     "Weight": "100",
     "StoryTypeId": 1103,
     "OptionRule": 11123
+  },
+  "110229": {
+    "Id": 110229,
+    "GroupId": 1102,
+    "Weight": "0",
+    "StoryTypeId": 1104,
+    "OptionRule": 11124
   },
   "110307": {
     "Id": 110307,
@@ -62,6 +76,13 @@
     "StoryTypeId": 1103,
     "OptionRule": 11133
   },
+  "110330": {
+    "Id": 110330,
+    "GroupId": 1103,
+    "Weight": "20",
+    "StoryTypeId": 1104,
+    "OptionRule": 11134
+  },
   "120110": {
     "Id": 120110,
     "GroupId": 1201,
@@ -82,6 +103,13 @@
     "Weight": "100",
     "StoryTypeId": 1103,
     "OptionRule": 12113
+  },
+  "120131": {
+    "Id": 120131,
+    "GroupId": 1201,
+    "Weight": "10",
+    "StoryTypeId": 1104,
+    "OptionRule": 12114
   },
   "120213": {
     "Id": 120213,
@@ -104,6 +132,13 @@
     "StoryTypeId": 1103,
     "OptionRule": 12123
   },
+  "120232": {
+    "Id": 120232,
+    "GroupId": 1202,
+    "Weight": "50",
+    "StoryTypeId": 1104,
+    "OptionRule": 12124
+  },
   "120316": {
     "Id": 120316,
     "GroupId": 1203,
@@ -124,6 +159,13 @@
     "Weight": "100",
     "StoryTypeId": 1103,
     "OptionRule": 12133
+  },
+  "120333": {
+    "Id": 120333,
+    "GroupId": 1203,
+    "Weight": "60",
+    "StoryTypeId": 1104,
+    "OptionRule": 12134
   },
   "130119": {
     "Id": 130119,
@@ -146,6 +188,13 @@
     "StoryTypeId": 1103,
     "OptionRule": 13113
   },
+  "130134": {
+    "Id": 130134,
+    "GroupId": 1301,
+    "Weight": "10",
+    "StoryTypeId": 1104,
+    "OptionRule": 13114
+  },
   "130222": {
     "Id": 130222,
     "GroupId": 1302,
@@ -166,6 +215,13 @@
     "Weight": "100",
     "StoryTypeId": 1103,
     "OptionRule": 13123
+  },
+  "130235": {
+    "Id": 130235,
+    "GroupId": 1302,
+    "Weight": "50",
+    "StoryTypeId": 1104,
+    "OptionRule": 13124
   },
   "130325": {
     "Id": 130325,
@@ -188,12 +244,110 @@
     "StoryTypeId": 1103,
     "OptionRule": 13133
   },
+  "130336": {
+    "Id": 130336,
+    "GroupId": 1303,
+    "Weight": "100",
+    "StoryTypeId": 1104,
+    "OptionRule": 13134
+  },
+  "140137": {
+    "Id": 140137,
+    "GroupId": 1401,
+    "Weight": "100",
+    "StoryTypeId": 1101,
+    "OptionRule": 14111
+  },
+  "140138": {
+    "Id": 140138,
+    "GroupId": 1401,
+    "Weight": "100",
+    "StoryTypeId": 1102,
+    "OptionRule": 14112
+  },
+  "140139": {
+    "Id": 140139,
+    "GroupId": 1401,
+    "Weight": "100",
+    "StoryTypeId": 1103,
+    "OptionRule": 14113
+  },
+  "140146": {
+    "Id": 140146,
+    "GroupId": 1401,
+    "Weight": "10",
+    "StoryTypeId": 1104,
+    "OptionRule": 14114
+  },
+  "140240": {
+    "Id": 140240,
+    "GroupId": 1402,
+    "Weight": "100",
+    "StoryTypeId": 1101,
+    "OptionRule": 14121
+  },
+  "140241": {
+    "Id": 140241,
+    "GroupId": 1402,
+    "Weight": "100",
+    "StoryTypeId": 1102,
+    "OptionRule": 14122
+  },
+  "140242": {
+    "Id": 140242,
+    "GroupId": 1402,
+    "Weight": "100",
+    "StoryTypeId": 1103,
+    "OptionRule": 14123
+  },
+  "140247": {
+    "Id": 140247,
+    "GroupId": 1402,
+    "Weight": "800",
+    "StoryTypeId": 1104,
+    "OptionRule": 14124
+  },
+  "140343": {
+    "Id": 140343,
+    "GroupId": 1403,
+    "Weight": "100",
+    "StoryTypeId": 1101,
+    "OptionRule": 14131
+  },
+  "140344": {
+    "Id": 140344,
+    "GroupId": 1403,
+    "Weight": "100",
+    "StoryTypeId": 1102,
+    "OptionRule": 14132
+  },
+  "140345": {
+    "Id": 140345,
+    "GroupId": 1403,
+    "Weight": "100",
+    "StoryTypeId": 1103,
+    "OptionRule": 14133
+  },
+  "140348": {
+    "Id": 140348,
+    "GroupId": 1403,
+    "Weight": "20",
+    "StoryTypeId": 1104,
+    "OptionRule": 14134
+  },
   "210101": {
     "Id": 210101,
     "GroupId": 2101,
     "Weight": "100",
     "StoryTypeId": 2101,
     "OptionRule": 211110
+  },
+  "210102": {
+    "Id": 210102,
+    "GroupId": 2101,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 211210
   },
   "210204": {
     "Id": 210204,
@@ -202,12 +356,26 @@
     "StoryTypeId": 2101,
     "OptionRule": 212110
   },
+  "210205": {
+    "Id": 210205,
+    "GroupId": 2102,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 212210
+  },
   "210307": {
     "Id": 210307,
     "GroupId": 2103,
     "Weight": "100",
     "StoryTypeId": 2101,
     "OptionRule": 213110
+  },
+  "210308": {
+    "Id": 210308,
+    "GroupId": 2103,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 213210
   },
   "220110": {
     "Id": 220110,
@@ -216,12 +384,26 @@
     "StoryTypeId": 2101,
     "OptionRule": 221110
   },
+  "220111": {
+    "Id": 220111,
+    "GroupId": 2201,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 221210
+  },
   "220213": {
     "Id": 220213,
     "GroupId": 2202,
     "Weight": "100",
     "StoryTypeId": 2101,
     "OptionRule": 222110
+  },
+  "220214": {
+    "Id": 220214,
+    "GroupId": 2202,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 222210
   },
   "220316": {
     "Id": 220316,
@@ -230,12 +412,26 @@
     "StoryTypeId": 2101,
     "OptionRule": 223110
   },
+  "220317": {
+    "Id": 220317,
+    "GroupId": 2203,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 223210
+  },
   "230119": {
     "Id": 230119,
     "GroupId": 2301,
     "Weight": "100",
     "StoryTypeId": 2101,
     "OptionRule": 231110
+  },
+  "230120": {
+    "Id": 230120,
+    "GroupId": 2301,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 231210
   },
   "230222": {
     "Id": 230222,
@@ -244,11 +440,67 @@
     "StoryTypeId": 2101,
     "OptionRule": 232110
   },
+  "230223": {
+    "Id": 230223,
+    "GroupId": 2302,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 232210
+  },
   "230325": {
     "Id": 230325,
     "GroupId": 2303,
     "Weight": "100",
     "StoryTypeId": 2101,
     "OptionRule": 233110
+  },
+  "230326": {
+    "Id": 230326,
+    "GroupId": 2303,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 233210
+  },
+  "240128": {
+    "Id": 240128,
+    "GroupId": 2401,
+    "Weight": "100",
+    "StoryTypeId": 2101,
+    "OptionRule": 241110
+  },
+  "240129": {
+    "Id": 240129,
+    "GroupId": 2401,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 241210
+  },
+  "240231": {
+    "Id": 240231,
+    "GroupId": 2402,
+    "Weight": "100",
+    "StoryTypeId": 2101,
+    "OptionRule": 242110
+  },
+  "240232": {
+    "Id": 240232,
+    "GroupId": 2402,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 242210
+  },
+  "240334": {
+    "Id": 240334,
+    "GroupId": 2403,
+    "Weight": "100",
+    "StoryTypeId": 2101,
+    "OptionRule": 243110
+  },
+  "240335": {
+    "Id": 240335,
+    "GroupId": 2403,
+    "Weight": "100",
+    "StoryTypeId": 2102,
+    "OptionRule": 243210
   }
 }

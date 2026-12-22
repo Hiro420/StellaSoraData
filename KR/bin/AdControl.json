@@ -165,6 +165,15 @@
       71
     ]
   },
+  "201020": {
+    "Id": 201020,
+    "UIAssets": "_201020/storyCollection_act_15",
+    "CtrlName": "StoryCollectionActCtrl",
+    "StartTime": "2027-01-05T12:00:00+08:00",
+    "JumpTo": [
+      71
+    ]
+  },
   "201021": {
     "Id": 201021,
     "UIAssets": "_201021/mainLineStory_act_02",
@@ -190,5 +199,11 @@
     "JumpTo": [
       42
     ]
+  },
+  "201023": {
+    "Id": 201023,
+    "UIAssets": "_201023/ChristmasAnniversaryAct",
+    "CtrlName": "ChristmasAnniversaryActCtrl",
+    "StartTime": "2026-12-22T11:00:00+08:00"
   }
 }

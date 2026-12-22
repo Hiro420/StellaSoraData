@@ -25541,6 +25541,600 @@
     "characterId": 162,
     "votype": "catchphrase"
   },
+  "1665601": {
+    "Id": 1665601,
+    "voResource": "vo_166_combat_ultskill_001",
+    "characterId": 166,
+    "votype": "ultskill"
+  },
+  "1665602": {
+    "Id": 1665602,
+    "voResource": "vo_166_combat_ultskill_002",
+    "characterId": 166,
+    "votype": "ultskill"
+  },
+  "1665701": {
+    "Id": 1665701,
+    "voResource": "vo_166_combat_dead_001",
+    "characterId": 166,
+    "votype": "dead"
+  },
+  "1665702": {
+    "Id": 1665702,
+    "voResource": "vo_166_combat_dead_002",
+    "characterId": 166,
+    "votype": "dead"
+  },
+  "1660101": {
+    "Id": 1660101,
+    "voResource": "vo_166_combat_perk_001",
+    "characterId": 166,
+    "votype": "perk"
+  },
+  "1660102": {
+    "Id": 1660102,
+    "voResource": "vo_166_combat_perk_002",
+    "characterId": 166,
+    "votype": "perk"
+  },
+  "1660103": {
+    "Id": 1660103,
+    "voResource": "vo_166_combat_perk_003",
+    "characterId": 166,
+    "votype": "perk"
+  },
+  "1660201": {
+    "Id": 1660201,
+    "voResource": "vo_166_combat_subPerk_001",
+    "characterId": 166,
+    "votype": "subPerk"
+  },
+  "1660202": {
+    "Id": 1660202,
+    "voResource": "vo_166_combat_subPerk_002",
+    "characterId": 166,
+    "votype": "subPerk"
+  },
+  "1660301": {
+    "Id": 1660301,
+    "voResource": "vo_166_combat_chat_001",
+    "characterId": 166,
+    "votype": "chat"
+  },
+  "1660302": {
+    "Id": 1660302,
+    "voResource": "vo_166_combat_chat_002",
+    "characterId": 166,
+    "votype": "chat"
+  },
+  "1660303": {
+    "Id": 1660303,
+    "voResource": "vo_166_combat_chat_003",
+    "characterId": 166,
+    "votype": "chat"
+  },
+  "1660304": {
+    "Id": 1660304,
+    "voResource": "vo_166_combat_chat_004",
+    "characterId": 166,
+    "votype": "chat"
+  },
+  "1660305": {
+    "Id": 1660305,
+    "voResource": "vo_166_combat_chat_005",
+    "characterId": 166,
+    "votype": "chat"
+  },
+  "1660401": {
+    "Id": 1660401,
+    "voResource": "vo_166_combat_chatLvUp_001",
+    "characterId": 166,
+    "votype": "chatLvUp"
+  },
+  "1660501": {
+    "Id": 1660501,
+    "voResource": "vo_166_combat_chatNext_001",
+    "characterId": 166,
+    "votype": "chatNext"
+  },
+  "1660601": {
+    "Id": 1660601,
+    "voResource": "vo_166_combat_shopRoom_001",
+    "characterId": 166,
+    "votype": "shopRoom"
+  },
+  "1660701": {
+    "Id": 1660701,
+    "voResource": "vo_166_combat_restRoom_001",
+    "characterId": 166,
+    "votype": "restRoom"
+  },
+  "1660801": {
+    "Id": 1660801,
+    "voResource": "vo_166_combat_eventRoom_001",
+    "characterId": 166,
+    "votype": "eventRoom"
+  },
+  "1660901": {
+    "Id": 1660901,
+    "voResource": "vo_166_combat_battleClear_001",
+    "characterId": 166,
+    "votype": "battleClear"
+  },
+  "1660902": {
+    "Id": 1660902,
+    "voResource": "vo_166_combat_battleClear_002",
+    "characterId": 166,
+    "votype": "battleClear"
+  },
+  "1660903": {
+    "Id": 1660903,
+    "voResource": "vo_166_combat_battleClear_003",
+    "characterId": 166,
+    "votype": "battleClear"
+  },
+  "1661001": {
+    "Id": 1661001,
+    "voResource": "vo_166_ui_greet_001",
+    "characterId": 166,
+    "votype": "greet"
+  },
+  "1661002": {
+    "Id": 1661002,
+    "voResource": "vo_166_ui_greet_002",
+    "characterId": 166,
+    "votype": "greet"
+  },
+  "1661101": {
+    "Id": 1661101,
+    "voResource": "vo_166_ui_greetmorn_001",
+    "characterId": 166,
+    "votype": "greetmorn"
+  },
+  "1661201": {
+    "Id": 1661201,
+    "voResource": "vo_166_ui_greetnoon_001",
+    "characterId": 166,
+    "votype": "greetnoon"
+  },
+  "1661301": {
+    "Id": 1661301,
+    "voResource": "vo_166_ui_greetnight_001",
+    "characterId": 166,
+    "votype": "greetnight"
+  },
+  "1661401": {
+    "Id": 1661401,
+    "voResource": "vo_166_ui_standee_001",
+    "characterId": 166,
+    "votype": "standee"
+  },
+  "1661402": {
+    "Id": 1661402,
+    "voResource": "vo_166_ui_standee_002",
+    "characterId": 166,
+    "votype": "standee"
+  },
+  "1661501": {
+    "Id": 1661501,
+    "voResource": "vo_166_ui_fullscreen_001",
+    "characterId": 166,
+    "votype": "fullscreen"
+  },
+  "1661502": {
+    "Id": 1661502,
+    "voResource": "vo_166_ui_fullscreen_002",
+    "characterId": 166,
+    "votype": "fullscreen"
+  },
+  "1661601": {
+    "Id": 1661601,
+    "voResource": "vo_166_ui_posterchat_001",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661602": {
+    "Id": 1661602,
+    "voResource": "vo_166_ui_posterchat_002",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661603": {
+    "Id": 1661603,
+    "voResource": "vo_166_ui_posterchat_003",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661604": {
+    "Id": 1661604,
+    "voResource": "vo_166_ui_posterchat_004",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661605": {
+    "Id": 1661605,
+    "voResource": "vo_166_ui_posterchat_005",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661606": {
+    "Id": 1661606,
+    "voResource": "vo_166_ui_posterchat_006",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1661701": {
+    "Id": 1661701,
+    "voResource": "vo_166_ui_affchat1_001",
+    "characterId": 166,
+    "votype": "affchat1"
+  },
+  "1661801": {
+    "Id": 1661801,
+    "voResource": "vo_166_ui_affchat2_001",
+    "characterId": 166,
+    "votype": "affchat2"
+  },
+  "1661901": {
+    "Id": 1661901,
+    "voResource": "vo_166_ui_affchat3_001",
+    "characterId": 166,
+    "votype": "affchat3"
+  },
+  "1662001": {
+    "Id": 1662001,
+    "voResource": "vo_166_ui_affchat4_001",
+    "characterId": 166,
+    "votype": "affchat4"
+  },
+  "1662101": {
+    "Id": 1662101,
+    "voResource": "vo_166_ui_affchat5_001",
+    "characterId": 166,
+    "votype": "affchat5"
+  },
+  "1662201": {
+    "Id": 1662201,
+    "voResource": "vo_166_ui_discuss_001",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1662202": {
+    "Id": 1662202,
+    "voResource": "vo_166_ui_discuss_002",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1662203": {
+    "Id": 1662203,
+    "voResource": "vo_166_ui_discuss_003",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1662204": {
+    "Id": 1662204,
+    "voResource": "vo_166_ui_discuss_004",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1662205": {
+    "Id": 1662205,
+    "voResource": "vo_166_ui_discuss_005",
+    "characterId": 166,
+    "votype": "posterchat"
+  },
+  "1662301": {
+    "Id": 1662301,
+    "voResource": "vo_166_ui_hfc_001",
+    "characterId": 166,
+    "votype": "hfc"
+  },
+  "1662302": {
+    "Id": 1662302,
+    "voResource": "vo_166_ui_hfc_002",
+    "characterId": 166,
+    "votype": "hfc"
+  },
+  "1662401": {
+    "Id": 1662401,
+    "voResource": "vo_166_ui_hang_001",
+    "characterId": 166,
+    "votype": "hang"
+  },
+  "1662402": {
+    "Id": 1662402,
+    "voResource": "vo_166_ui_hang_002",
+    "characterId": 166,
+    "votype": "hang"
+  },
+  "1662501": {
+    "Id": 1662501,
+    "voResource": "vo_166_ui_exhang_001",
+    "characterId": 166,
+    "votype": "exhang"
+  },
+  "1662601": {
+    "Id": 1662601,
+    "voResource": "vo_166_ui_logo_001",
+    "characterId": 166,
+    "votype": "yostar"
+  },
+  "1662701": {
+    "Id": 1662701,
+    "voResource": "vo_166_ui_gachaNew_001",
+    "characterId": 166,
+    "votype": "gachaNew"
+  },
+  "1662801": {
+    "Id": 1662801,
+    "voResource": "vo_166_ui_gacha_001",
+    "characterId": 166,
+    "votype": "gacha"
+  },
+  "1662901": {
+    "Id": 1662901,
+    "voResource": "vo_166_ui_win_001",
+    "characterId": 166,
+    "votype": "win"
+  },
+  "1662902": {
+    "Id": 1662902,
+    "voResource": "vo_166_ui_win_002",
+    "characterId": 166,
+    "votype": "win"
+  },
+  "1663001": {
+    "Id": 1663001,
+    "voResource": "vo_166_ui_lose_001",
+    "characterId": 166,
+    "votype": "lose"
+  },
+  "1663002": {
+    "Id": 1663002,
+    "voResource": "vo_166_ui_lose_002",
+    "characterId": 166,
+    "votype": "lose"
+  },
+  "1663101": {
+    "Id": 1663101,
+    "voResource": "vo_166_ui_charup_001",
+    "characterId": 166,
+    "votype": "charUp"
+  },
+  "1663201": {
+    "Id": 1663201,
+    "voResource": "vo_166_ui_excharup_001",
+    "characterId": 166,
+    "votype": "exCharUp"
+  },
+  "1663301": {
+    "Id": 1663301,
+    "voResource": "vo_166_ui_uniMusic_001",
+    "characterId": 166,
+    "votype": "uniMusic"
+  },
+  "1663401": {
+    "Id": 1663401,
+    "voResource": "vo_166_ui_music_001",
+    "characterId": 166,
+    "votype": "music"
+  },
+  "1663501": {
+    "Id": 1663501,
+    "voResource": "vo_166_ui_unlockLook_001",
+    "characterId": 166,
+    "votype": "unlockLook"
+  },
+  "1663601": {
+    "Id": 1663601,
+    "voResource": "vo_166_ui_unlockCG_001",
+    "characterId": 166,
+    "votype": "unlockCG"
+  },
+  "1663701": {
+    "Id": 1663701,
+    "voResource": "vo_166_ui_swap_001",
+    "characterId": 166,
+    "votype": "swap"
+  },
+  "1663702": {
+    "Id": 1663702,
+    "voResource": "vo_166_ui_swap_002",
+    "characterId": 166,
+    "votype": "swap"
+  },
+  "1663703": {
+    "Id": 1663703,
+    "voResource": "vo_166_ui_swap_003",
+    "characterId": 166,
+    "votype": "swap"
+  },
+  "1663704": {
+    "Id": 1663704,
+    "voResource": "vo_166_ui_swap_004",
+    "characterId": 166,
+    "votype": "swap"
+  },
+  "1663801": {
+    "Id": 1663801,
+    "voResource": "vo_166_ui_swap_001",
+    "characterId": 166,
+    "votype": "buildPick"
+  },
+  "1663802": {
+    "Id": 1663802,
+    "voResource": "vo_166_ui_swap_002",
+    "characterId": 166,
+    "votype": "buildPick"
+  },
+  "1663803": {
+    "Id": 1663803,
+    "voResource": "vo_166_ui_swap_003",
+    "characterId": 166,
+    "votype": "buildPick"
+  },
+  "1663804": {
+    "Id": 1663804,
+    "voResource": "vo_166_ui_swap_004",
+    "characterId": 166,
+    "votype": "buildPick"
+  },
+  "1663901": {
+    "Id": 1663901,
+    "voResource": "vo_166_ui_afflv1_001",
+    "characterId": 166,
+    "votype": "afflv1"
+  },
+  "1664001": {
+    "Id": 1664001,
+    "voResource": "vo_166_ui_afflv2_001",
+    "characterId": 166,
+    "votype": "afflv2"
+  },
+  "1664101": {
+    "Id": 1664101,
+    "voResource": "vo_166_ui_afflv3_001",
+    "characterId": 166,
+    "votype": "afflv3"
+  },
+  "1664201": {
+    "Id": 1664201,
+    "voResource": "vo_166_ui_afflv4_001",
+    "characterId": 166,
+    "votype": "afflv4"
+  },
+  "1664301": {
+    "Id": 1664301,
+    "voResource": "vo_166_ui_thankSmall_001",
+    "characterId": 166,
+    "votype": "thankSmall"
+  },
+  "1664401": {
+    "Id": 1664401,
+    "voResource": "vo_166_ui_thank_001",
+    "characterId": 166,
+    "votype": "thank"
+  },
+  "1664501": {
+    "Id": 1664501,
+    "voResource": "vo_166_ui_thankEx_001",
+    "characterId": 166,
+    "votype": "thankEx"
+  },
+  "1665801": {
+    "Id": 1665801,
+    "voResource": "vo_166_ui_valentine_001",
+    "characterId": 166,
+    "votype": "valentine"
+  },
+  "1665901": {
+    "Id": 1665901,
+    "voResource": "vo_166_ui_xmas_001",
+    "characterId": 166,
+    "votype": "xmas"
+  },
+  "1666001": {
+    "Id": 1666001,
+    "voResource": "vo_166_ui_newyear_001",
+    "characterId": 166,
+    "votype": "newyear"
+  },
+  "1666101": {
+    "Id": 1666101,
+    "voResource": "vo_166_ui_birth_001",
+    "characterId": 166,
+    "votype": "birth"
+  },
+  "1666201": {
+    "Id": 1666201,
+    "voResource": "vo_166_ui_yourbirth_001",
+    "characterId": 166,
+    "votype": "yourbirth"
+  },
+  "1664601": {
+    "Id": 1664601,
+    "voResource": "vo_story_166_001_confirm",
+    "characterId": 166,
+    "votype": "confirm"
+  },
+  "1664701": {
+    "Id": 1664701,
+    "voResource": "vo_story_166_002_deny",
+    "characterId": 166,
+    "votype": "deny"
+  },
+  "1664801": {
+    "Id": 1664801,
+    "voResource": "vo_story_166_003_question",
+    "characterId": 166,
+    "votype": "question"
+  },
+  "1664901": {
+    "Id": 1664901,
+    "voResource": "vo_story_166_004_confuse",
+    "characterId": 166,
+    "votype": "confuse"
+  },
+  "1665001": {
+    "Id": 1665001,
+    "voResource": "vo_story_166_005_sad",
+    "characterId": 166,
+    "votype": "sad"
+  },
+  "1665101": {
+    "Id": 1665101,
+    "voResource": "vo_story_166_006_excit",
+    "characterId": 166,
+    "votype": "excit"
+  },
+  "1665201": {
+    "Id": 1665201,
+    "voResource": "vo_story_166_007_angry",
+    "characterId": 166,
+    "votype": "angry"
+  },
+  "1665301": {
+    "Id": 1665301,
+    "voResource": "vo_story_166_008_happy",
+    "characterId": 166,
+    "votype": "happy"
+  },
+  "1665401": {
+    "Id": 1665401,
+    "voResource": "vo_story_166_009_sigh",
+    "characterId": 166,
+    "votype": "sigh"
+  },
+  "1665501": {
+    "Id": 1665501,
+    "voResource": "vo_story_166_010_catchphrase",
+    "characterId": 166,
+    "votype": "catchphrase"
+  },
+  "1665502": {
+    "Id": 1665502,
+    "voResource": "vo_story_166_011_catchphrase",
+    "characterId": 166,
+    "votype": "catchphrase"
+  },
+  "1665503": {
+    "Id": 1665503,
+    "voResource": "vo_story_166_012_catchphrase",
+    "characterId": 166,
+    "votype": "catchphrase"
+  },
+  "1665504": {
+    "Id": 1665504,
+    "voResource": "vo_story_166_013_catchphrase",
+    "characterId": 166,
+    "votype": "catchphrase"
+  },
+  "1665505": {
+    "Id": 1665505,
+    "voResource": "vo_story_166_014_catchphrase",
+    "characterId": 166,
+    "votype": "catchphrase"
+  },
   "81100101": {
     "Id": 81100101,
     "voResource": "vo_110_ui_greet_001",
@@ -27749,6 +28343,120 @@
     "characterId": 8162,
     "votype": "exhang_npc"
   },
+  "81660101": {
+    "Id": 81660101,
+    "voResource": "vo_166_ui_greet_001",
+    "characterId": 8166,
+    "votype": "greet_npc"
+  },
+  "81660102": {
+    "Id": 81660102,
+    "voResource": "vo_166_ui_greet_002",
+    "characterId": 8166,
+    "votype": "greet_npc"
+  },
+  "81660201": {
+    "Id": 81660201,
+    "voResource": "vo_166_ui_greetmorn_001",
+    "characterId": 8166,
+    "votype": "greetmorn_npc"
+  },
+  "81660301": {
+    "Id": 81660301,
+    "voResource": "vo_166_ui_greetnoon_001",
+    "characterId": 8166,
+    "votype": "greetnoon_npc"
+  },
+  "81660401": {
+    "Id": 81660401,
+    "voResource": "vo_166_ui_greetnight_001",
+    "characterId": 8166,
+    "votype": "greetnight_npc"
+  },
+  "81660501": {
+    "Id": 81660501,
+    "voResource": "vo_166_ui_posterchat_001",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660502": {
+    "Id": 81660502,
+    "voResource": "vo_166_ui_posterchat_002",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660503": {
+    "Id": 81660503,
+    "voResource": "vo_166_ui_posterchat_003",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660504": {
+    "Id": 81660504,
+    "voResource": "vo_166_ui_posterchat_004",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660505": {
+    "Id": 81660505,
+    "voResource": "vo_166_ui_posterchat_005",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660506": {
+    "Id": 81660506,
+    "voResource": "vo_166_ui_posterchat_006",
+    "characterId": 8166,
+    "votype": "posterchat_npc"
+  },
+  "81660601": {
+    "Id": 81660601,
+    "voResource": "vo_166_eventshop_001",
+    "characterId": 8166,
+    "votype": "limited"
+  },
+  "81660602": {
+    "Id": 81660602,
+    "voResource": "vo_166_eventshop_002",
+    "characterId": 8166,
+    "votype": "limited"
+  },
+  "81660603": {
+    "Id": 81660603,
+    "voResource": "vo_166_eventshop_003",
+    "characterId": 8166,
+    "votype": "limited"
+  },
+  "81660701": {
+    "Id": 81660701,
+    "voResource": "vo_story_166_010_catchphrase",
+    "characterId": 8166,
+    "votype": "hfc_npc"
+  },
+  "81660702": {
+    "Id": 81660702,
+    "voResource": "vo_story_166_011_catchphrase",
+    "characterId": 8166,
+    "votype": "hfc_npc"
+  },
+  "81660801": {
+    "Id": 81660801,
+    "voResource": "vo_story_166_012_catchphrase",
+    "characterId": 8166,
+    "votype": "hang_npc"
+  },
+  "81660802": {
+    "Id": 81660802,
+    "voResource": "vo_story_166_013_catchphrase",
+    "characterId": 8166,
+    "votype": "hang_npc"
+  },
+  "81660901": {
+    "Id": 81660901,
+    "voResource": "vo_166_ui_exhang_001",
+    "characterId": 8166,
+    "votype": "exhang_npc"
+  },
   "-1431835591": {
     "Id": -1431835591,
     "voResource": "vo_LoginNpc158_Xmas25_day01",
@@ -27791,18 +28499,6 @@
     "characterId": 7125,
     "votype": "login_npc_day05"
   },
-  "-1456835586": {
-    "Id": -1456835586,
-    "voResource": "vo_LoginNpc133_NewYear26_day06",
-    "characterId": 7133,
-    "votype": "login_npc_day06"
-  },
-  "-1455835585": {
-    "Id": -1455835585,
-    "voResource": "vo_LoginNpc134_NewYear26_day07",
-    "characterId": 7134,
-    "votype": "login_npc_day07"
-  },
   "-1479835588": {
     "Id": -1479835588,
     "voResource": "vo_LoginNpc110_Valentine26_day04",
@@ -27815,42 +28511,6 @@
     "characterId": 713503,
     "votype": "login_npc_day05"
   },
-  "-1472835591": {
-    "Id": -1472835591,
-    "voResource": "vo_LoginNpc117_ChineseNewYear26_day01",
-    "characterId": 7117,
-    "votype": "login_npc_day01"
-  },
-  "-1448835590": {
-    "Id": -1448835590,
-    "voResource": "vo_LoginNpc141_ChineseNewYear26_day02",
-    "characterId": 7141,
-    "votype": "login_npc_day02"
-  },
-  "-1476835589": {
-    "Id": -1476835589,
-    "voResource": "vo_LoginNpc113_ChineseNewYear26_day03",
-    "characterId": 7113,
-    "votype": "login_npc_day03"
-  },
-  "-1486835588": {
-    "Id": -1486835588,
-    "voResource": "vo_LoginNpc103_ChineseNewYear26_day04",
-    "characterId": 7103,
-    "votype": "login_npc_day04"
-  },
-  "-1478835587": {
-    "Id": -1478835587,
-    "voResource": "vo_LoginNpc111_ChineseNewYear26_day05",
-    "characterId": 7111,
-    "votype": "login_npc_day05"
-  },
-  "-1477835586": {
-    "Id": -1477835586,
-    "voResource": "vo_LoginNpc112_ChineseNewYear26_day06",
-    "characterId": 7112,
-    "votype": "login_npc_day06"
-  },
   "-1430835585": {
     "Id": -1430835585,
     "voResource": "vo_LoginNpc159_ChineseNewYear26_day07",
@@ -27862,12 +28522,6 @@
     "voResource": "vo_LoginNpc133_HalfAnniversary_day04",
     "characterId": 7133,
     "votype": "login_npc_day04"
-  },
-  "-1433835587": {
-    "Id": -1433835587,
-    "voResource": "vo_LoginNpc156_HalfAnniversary_day05",
-    "characterId": 7156,
-    "votype": "login_npc_day05"
   },
   "-1445835586": {
     "Id": -1445835586,
@@ -27963,6 +28617,78 @@
     "Id": -1427835585,
     "voResource": "vo_LoginNpc162_FirstAnniversary_day07",
     "characterId": 7162,
+    "votype": "login_npc_day07"
+  },
+  "-1423835591": {
+    "Id": -1423835591,
+    "voResource": "vo_LoginNpc166_Xmas26_day01",
+    "characterId": 7166,
+    "votype": "login_npc_day01"
+  },
+  "-1423835590": {
+    "Id": -1423835590,
+    "voResource": "vo_LoginNpc166_Xmas26_day02",
+    "characterId": 7166,
+    "votype": "login_npc_day02"
+  },
+  "-1423835589": {
+    "Id": -1423835589,
+    "voResource": "vo_LoginNpc166_Xmas26_day03",
+    "characterId": 7166,
+    "votype": "login_npc_day03"
+  },
+  "-1423835588": {
+    "Id": -1423835588,
+    "voResource": "vo_LoginNpc166_Xmas26_day04",
+    "characterId": 7166,
+    "votype": "login_npc_day04"
+  },
+  "-1423835587": {
+    "Id": -1423835587,
+    "voResource": "vo_LoginNpc166_Xmas26_day05",
+    "characterId": 7166,
+    "votype": "login_npc_day05"
+  },
+  "-1486835591": {
+    "Id": -1486835591,
+    "voResource": "vo_LoginNpc103_NewYear27_day01",
+    "characterId": 7103,
+    "votype": "login_npc_day01"
+  },
+  "-1477835590": {
+    "Id": -1477835590,
+    "voResource": "vo_LoginNpc112_NewYear27_day02",
+    "characterId": 7112,
+    "votype": "login_npc_day02"
+  },
+  "-1478835589": {
+    "Id": -1478835589,
+    "voResource": "vo_LoginNpc111_NewYear27_day03",
+    "characterId": 7111,
+    "votype": "login_npc_day03"
+  },
+  "-1455835588": {
+    "Id": -1455835588,
+    "voResource": "vo_LoginNpc134_NewYear27_day04",
+    "characterId": 7134,
+    "votype": "login_npc_day04"
+  },
+  "-1456835587": {
+    "Id": -1456835587,
+    "voResource": "vo_LoginNpc133_NewYear27_day05",
+    "characterId": 7133,
+    "votype": "login_npc_day05"
+  },
+  "-1464835586": {
+    "Id": -1464835586,
+    "voResource": "vo_LoginNpc125_NewYear27_day06",
+    "characterId": 7125,
+    "votype": "login_npc_day06"
+  },
+  "-1454835585": {
+    "Id": -1454835585,
+    "voResource": "vo_LoginNpc135_NewYear27_day07",
+    "characterId": 7135,
     "votype": "login_npc_day07"
   },
   "91020101": {

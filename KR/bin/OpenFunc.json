@@ -324,5 +324,21 @@
     "NeedWorldClass": 15,
     "Desc": "OpenFunc.FastAdvance.2",
     "Tips": "OpenFunc.FastAdvance.3"
+  },
+  "41": {
+    "Id": 41,
+    "Name": "OpenFunc.Training.1",
+    "NeedWorldClass": 10,
+    "Desc": "OpenFunc.Training.2",
+    "Tips": "OpenFunc.Training.3",
+    "Param1": "10"
+  },
+  "39": {
+    "Id": 39,
+    "Name": "OpenFunc.BuildGenerator.1",
+    "NeedWorldClass": 25,
+    "Desc": "OpenFunc.BuildGenerator.2",
+    "Tips": "OpenFunc.BuildGenerator.3",
+    "Param1": "25"
   }
 }

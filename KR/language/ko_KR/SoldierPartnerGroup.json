@@ -2,7 +2,7 @@
   "SoldierPartnerGroup.1.1": "공백 여단",
   "SoldierPartnerGroup.1.2": "「공백 여단」 인원 스킬 시전 시 「공백 여단」 전체 「히나기쿠」 획득. \n「히나기쿠」: <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>공격 5% 증가, <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritPower\" tint></color>치명타 피해 10% 증가.\n필드의 「히나기쿠」 총 스택 수가 30스택이 되면 「3연속 신성」 활성화.\n「3연속 신성」: 모든 인원의 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_RecoveryEnergy\" tint></color>SP 회복 효율 20% 증가, <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>치명타율 100% 증가. 5초간 지속. 종료 후 필드의 모든 「히나기쿠」 제거.",
   "SoldierPartnerGroup.10.1": "아그리 유니온",
-  "SoldierPartnerGroup.10.2": "여러 방식으로 추가 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>금화 보상 획득, 해당 시너지로 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>금화 1개 획득 시마다 「실적」 1스택 중첩.\n「실적」: 스택마다 「아그리 유니온」 인원 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>최대 HP 2% 및 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>공격력 5% 증가\n현재 「실적」 스택: <color=#f98037>==HARVEST==</color>",
+  "SoldierPartnerGroup.10.2": "여러 방식으로 추가 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>금화 보상 획득, 해당 시너지로 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>금화 1개 획득 시마다 「실적」 1스택 중첩.\n「실적」: 스택마다 「아그리 유니온」 인원 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>최대 HP 2% 및 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>공격력 3% 증가\n현재 「실적」 스택: <color=#f98037>==HARVEST==</color>",
   "SoldierPartnerGroup.11.1": "숲의 친구",
   "SoldierPartnerGroup.11.2": "일정 시간마다 「자연의 성장」 1회 발동. \n「자연의 성장」: 메인 슬롯 인원의 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>최대 HP 3% 회복. 「숲의 친구」 인원은 효과 두 배 적용.",
   "SoldierPartnerGroup.12.1": "샤로",
@@ -16,7 +16,7 @@
   "SoldierPartnerGroup.16.1": "최고의 전사",
   "SoldierPartnerGroup.16.2": "「최고의 전사」 인원이 스킬을 시전하면, 자신이 「용사의 기운」 1스택 획득. 최대 5스택 중첩. \n「용사의 기운」 스택마다 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>스킬 피해 증가.",
   "SoldierPartnerGroup.17.1": "매력 만점",
-  "SoldierPartnerGroup.17.2": "「매력 만점」 인원이 스킬을 시전하면 전체 적에게 「매혹」 부여. \n「매혹」: <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>받는 피해 10% 증가. 8초간 지속.",
+  "SoldierPartnerGroup.17.2": "「매력 만점」 인원이 스킬을 시전하면 전체 적에게 「매혹」 부여. \n「매혹」: <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>받는 피해 12% 증가. 8초간 지속.",
   "SoldierPartnerGroup.18.1": "인해전술",
   "SoldierPartnerGroup.18.2": "다른 시너지가 1종 활성화될 때마다 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>공격 및 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>치명타율 증가.",
   "SoldierPartnerGroup.19.1": "땡땡이 고수",
@@ -30,7 +30,7 @@
   "SoldierPartnerGroup.22.1": "모래전갈 용병단",
   "SoldierPartnerGroup.22.2": "「모래 전투 인형」을 소환하여 전투 지원 \n「모래 전투 인형」이 시너지 레벨 증가에 따라 더 많은 스킬 해제, <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>최대 HP 및 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>공격이 「모래전갈 용병단」 인원 총 성급에 따라 증가",
   "SoldierPartnerGroup.23.1": "여명단",
-  "SoldierPartnerGroup.23.2": "적 사망 시 「여명단」 인원이 「추격 사냥」 효과 즉시 획득 \n「추격 사냥」: <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>스킬 피해 60% 증가, 스킬 시전 후 「추격 사냥」 1스택 소모",
+  "SoldierPartnerGroup.23.2": "적 사망 시 「여명단」 인원이 「추격 사냥」 효과 즉시 획득 \n「추격 사냥」: <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>최종 피해 60% 증가, 스킬 시전 후 「추격 사냥」 1스택 소모",
   "SoldierPartnerGroup.24.1": "항해 전문가",
   "SoldierPartnerGroup.24.2": "전투 시작 시 랜덤 「날씨」 효과 1종 획득. 「항해 전문가」 인원은 추가 보너스 획득 및 악천후 「날씨」 면역",
   "SoldierPartnerGroup.25.1": "에이스 특공대",
@@ -72,5 +72,5 @@
   "SoldierPartnerGroup.8.1": "자유 여행가",
   "SoldierPartnerGroup.8.2": "출전하면 팀 전체의 특정 속성 증가. 「자유 여행가」 인원은 100% 증가 효과 추가 획득",
   "SoldierPartnerGroup.9.1": "윈드 애시",
-  "SoldierPartnerGroup.9.2": "「윈드 애시」 인원이 적에게 피해를 입히면 「포위 공격」 표식 추가. 표식은 5초간 지속. \n「윈드 애시」 인원이 「포위 공격」 표식을 보유한 인원에게 피해를 입히면, <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>입히는 피해 20% 증가."
+  "SoldierPartnerGroup.9.2": "「윈드 애시」 인원이 적에게 피해를 입히면 「포위 공격」 표식 추가 \n「윈드 애시」 인원이 「포위 공격」 표식을 보유한 적에게 피해를 입히면, 「포위 공격」 스택마다 <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>최종 피해 20% 증가."
 }

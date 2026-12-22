@@ -5066,6 +5066,92 @@
     "Desc": "Skill.14370000.2",
     "MaxLevel": 1
   },
+  "16610000": {
+    "Id": 16610000,
+    "Title": "Skill.16610000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_NormalAttack",
+    "Type": 1,
+    "BriefDesc": "Skill.16610000.13",
+    "Desc": "Skill.16610000.2",
+    "Icon": "Icon/Skill/16601_Normal",
+    "MaxLevel": 10,
+    "GetEnergyLimit": 44700,
+    "Param1": "HitDamage,DamageNum,166100001",
+    "Param2": "HitDamage,DamageNum,166100002",
+    "Param3": "HitDamage,DamageNum,166100003",
+    "Param4": "HitDamage,DamageNum,166100004",
+    "CheckSkillInterval": true
+  },
+  "16620000": {
+    "Id": 16620000,
+    "Title": "Skill.16620000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_Dodge",
+    "Type": 6,
+    "BriefDesc": "Skill.16620000.13",
+    "Desc": "Skill.16620000.2",
+    "Icon": "Icon/Skill/Common_Dodge",
+    "SkillCD": 10000,
+    "MaxLevel": 1,
+    "UseInterval": 2000,
+    "CheckSkillInterval": true
+  },
+  "16631000": {
+    "Id": 16631000,
+    "Title": "Skill.16631000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_Skill",
+    "Type": 3,
+    "BriefDesc": "Skill.16631000.13",
+    "Desc": "Skill.16631000.2",
+    "Icon": "Icon/Skill/16601_Skill_Main",
+    "SkillCD": 110000,
+    "MaxLevel": 10,
+    "GetEnergyLimit": 387900,
+    "Param1": "HitDamage,DamageNum,166300001",
+    "Param2": "HitDamage,DamageNum,166300002",
+    "Param3": "HitDamage,DamageNum,166000001",
+    "CheckSkillInterval": true
+  },
+  "16632000": {
+    "Id": 16632000,
+    "Title": "Skill.16632000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_Support",
+    "Type": 4,
+    "BriefDesc": "Skill.16632000.13",
+    "Desc": "Skill.16632000.2",
+    "Icon": "Icon/Skill/16601_Skill_Support",
+    "SkillCD": 120000,
+    "MaxLevel": 10,
+    "Param1": "HitDamage,DamageNum,166300011",
+    "Param2": "HitDamage,DamageNum,166300012",
+    "Param3": "HitDamage,DamageNum,166000001",
+    "CheckSkillInterval": true
+  },
+  "16640000": {
+    "Id": 16640000,
+    "Title": "Skill.16640000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_Ultra",
+    "Type": 5,
+    "BriefDesc": "Skill.16640000.13",
+    "Desc": "Skill.16640000.2",
+    "Icon": "Icon/Skill/16601_Ultra",
+    "SkillCD": 400000,
+    "MaxLevel": 10,
+    "UltraEnergy": 2000000,
+    "Param1": "BuffValue,NoLevel,16600013,Time,10K",
+    "Param2": "HitDamage,DamageNum,166900001",
+    "Param3": "HitDamage,DamageNum,166000001",
+    "CheckSkillInterval": true
+  },
+  "16670000": {
+    "Id": 16670000,
+    "Title": "Skill.16670000.1",
+    "FCPath": "AIScript.Character._16601.SkillScript_Rush",
+    "Type": 7,
+    "BriefDesc": "Skill.16670000.13",
+    "Desc": "Skill.16670000.2",
+    "MaxLevel": 1,
+    "CheckSkillInterval": true
+  },
   "11610000": {
     "Id": 11610000,
     "Title": "Skill.11610000.1",
@@ -6857,6 +6943,56 @@
     "BriefDesc": "Skill.8800101.13",
     "Desc": "Skill.8800101.2",
     "MaxLevel": 1
+  },
+  "8800190": {
+    "Id": 8800190,
+    "Title": "Skill.8800190.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Wind_Cyclone",
+    "Type": 2,
+    "BriefDesc": "Skill.8800190.13",
+    "Desc": "Skill.8800190.2",
+    "MaxLevel": 1
+  },
+  "8800191": {
+    "Id": 8800191,
+    "Title": "Skill.8800191.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Light_Lightning",
+    "Type": 2,
+    "BriefDesc": "Skill.8800191.13",
+    "Desc": "Skill.8800191.2",
+    "MaxLevel": 1
+  },
+  "8800192": {
+    "Id": 8800192,
+    "Title": "Skill.8800192.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Earth_1_Throw",
+    "Type": 2,
+    "BriefDesc": "Skill.8800192.13",
+    "Desc": "Skill.8800192.2"
+  },
+  "8800193": {
+    "Id": 8800193,
+    "Title": "Skill.8800193.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Fire_3m_Explode",
+    "Type": 2,
+    "BriefDesc": "Skill.8800193.13",
+    "Desc": "Skill.8800193.2"
+  },
+  "8800194": {
+    "Id": 8800194,
+    "Title": "Skill.8800194.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Water_3_Shoot",
+    "Type": 2,
+    "BriefDesc": "Skill.8800194.13",
+    "Desc": "Skill.8800194.2"
+  },
+  "8800195": {
+    "Id": 8800195,
+    "Title": "Skill.8800195.1",
+    "FCPath": "AIScript.Monster.Activity.Vampire.Skill_Dark_Wave",
+    "Type": 2,
+    "BriefDesc": "Skill.8800195.13",
+    "Desc": "Skill.8800195.2"
   },
   "9999100": {
     "Id": 9999100,
@@ -20849,6 +20985,15 @@
     "Desc": "Skill.3093128.2",
     "MaxLevel": 1
   },
+  "3093129": {
+    "Id": 3093129,
+    "Title": "Skill.3093129.1",
+    "FCPath": "AIScript.Monster._30931HaSaNa_WeekBoss.Skill_Spawn_WeekBoss",
+    "Type": 2,
+    "BriefDesc": "Skill.3093129.13",
+    "Desc": "Skill.3093129.2",
+    "MaxLevel": 1
+  },
   "1700101": {
     "Id": 1700101,
     "Title": "Skill.1700101.1",
@@ -23167,6 +23312,32 @@
     "Type": 2,
     "BriefDesc": "Skill.3180008.13",
     "Desc": "Skill.3180008.2"
+  },
+  "3200199": {
+    "Id": 3200199,
+    "Title": "Skill.3200199.1",
+    "FCPath": "AIScript.Monster._32001CaoMeiDanGao.Skill_Spawn",
+    "Type": 2,
+    "BriefDesc": "Skill.3200199.13",
+    "Desc": "Skill.3200199.2"
+  },
+  "3200198": {
+    "Id": 3200198,
+    "Title": "Skill.3200198.1",
+    "FCPath": "AIScript.Monster._32001CaoMeiDanGao.Skill_Die",
+    "Type": 2,
+    "BriefDesc": "Skill.3200198.13",
+    "Desc": "Skill.3200198.2",
+    "MaxLevel": 1
+  },
+  "3200197": {
+    "Id": 3200197,
+    "Title": "Skill.3200197.1",
+    "FCPath": "AIScript.Monster._30271ShengDanQieChe.Skill14_Story20_KillMonster",
+    "Type": 2,
+    "BriefDesc": "Skill.3200197.13",
+    "Desc": "Skill.3200197.2",
+    "MaxLevel": 1
   },
   "5000901": {
     "Id": 5000901,

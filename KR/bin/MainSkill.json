@@ -5198,6 +5198,114 @@
     "Param2": "2%",
     "Param3": "10"
   },
+  "402501": {
+    "Id": 402501,
+    "GroupId": 4025,
+    "Level": 1,
+    "EffectId": [
+      4025001,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402501.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402501.2",
+    "Param1": "10%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "402502": {
+    "Id": 402502,
+    "GroupId": 4025,
+    "Level": 2,
+    "EffectId": [
+      4025002,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402502.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402502.2",
+    "Param1": "12%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "402503": {
+    "Id": 402503,
+    "GroupId": 4025,
+    "Level": 3,
+    "EffectId": [
+      4025003,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402503.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402503.2",
+    "Param1": "14%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "402504": {
+    "Id": 402504,
+    "GroupId": 4025,
+    "Level": 4,
+    "EffectId": [
+      4025004,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402504.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402504.2",
+    "Param1": "16%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "402505": {
+    "Id": 402505,
+    "GroupId": 4025,
+    "Level": 5,
+    "EffectId": [
+      4025005,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402505.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402505.2",
+    "Param1": "18%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "402506": {
+    "Id": 402506,
+    "GroupId": 4025,
+    "Level": 6,
+    "EffectId": [
+      4025006,
+      4025011,
+      4025031
+    ],
+    "Name": "MainSkill.402506.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214025",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_3",
+    "Desc": "MainSkill.402506.2",
+    "Param1": "20%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
   "402601": {
     "Id": 402601,
     "GroupId": 4026,
@@ -5905,6 +6013,228 @@
     "Param2": "50%",
     "Param3": "8.5%",
     "Param4": "10%"
+  },
+  "403401": {
+    "Id": 403401,
+    "GroupId": 4034,
+    "Level": 1,
+    "EffectId": [
+      4034001,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403401.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403401.2",
+    "Param1": "10%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403402": {
+    "Id": 403402,
+    "GroupId": 4034,
+    "Level": 2,
+    "EffectId": [
+      4034002,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403402.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403402.2",
+    "Param1": "12%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403403": {
+    "Id": 403403,
+    "GroupId": 4034,
+    "Level": 3,
+    "EffectId": [
+      4034003,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403403.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403403.2",
+    "Param1": "14%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403404": {
+    "Id": 403404,
+    "GroupId": 4034,
+    "Level": 4,
+    "EffectId": [
+      4034004,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403404.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403404.2",
+    "Param1": "16%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403405": {
+    "Id": 403405,
+    "GroupId": 4034,
+    "Level": 5,
+    "EffectId": [
+      4034005,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403405.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403405.2",
+    "Param1": "18%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403406": {
+    "Id": 403406,
+    "GroupId": 4034,
+    "Level": 6,
+    "EffectId": [
+      4034006,
+      4034011,
+      4034031
+    ],
+    "Name": "MainSkill.403406.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214034",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_6",
+    "Desc": "MainSkill.403406.2",
+    "Param1": "20%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "403501": {
+    "Id": 403501,
+    "GroupId": 4035,
+    "Level": 1,
+    "EffectId": [
+      4035001,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403501.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403501.2",
+    "Param1": "10%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "403502": {
+    "Id": 403502,
+    "GroupId": 4035,
+    "Level": 2,
+    "EffectId": [
+      4035002,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403502.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403502.2",
+    "Param1": "12%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "403503": {
+    "Id": 403503,
+    "GroupId": 4035,
+    "Level": 3,
+    "EffectId": [
+      4035003,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403503.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403503.2",
+    "Param1": "14%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "403504": {
+    "Id": 403504,
+    "GroupId": 4035,
+    "Level": 4,
+    "EffectId": [
+      4035004,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403504.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403504.2",
+    "Param1": "16%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "403505": {
+    "Id": 403505,
+    "GroupId": 4035,
+    "Level": 5,
+    "EffectId": [
+      4035005,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403505.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403505.2",
+    "Param1": "18%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "403506": {
+    "Id": 403506,
+    "GroupId": 4035,
+    "Level": 6,
+    "EffectId": [
+      4035006,
+      4035011,
+      4035031
+    ],
+    "Name": "MainSkill.403506.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214035",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_5",
+    "Desc": "MainSkill.403506.2",
+    "Param1": "20%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
   },
   "403601": {
     "Id": 403601,
@@ -9182,6 +9512,342 @@
     "Param2": "12%",
     "Param3": "30%"
   },
+  "406301": {
+    "Id": 406301,
+    "GroupId": 4063,
+    "Level": 1,
+    "EffectId": [
+      4063001,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406301.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406301.2",
+    "Param1": "10%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406302": {
+    "Id": 406302,
+    "GroupId": 4063,
+    "Level": 2,
+    "EffectId": [
+      4063002,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406302.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406302.2",
+    "Param1": "12%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406303": {
+    "Id": 406303,
+    "GroupId": 4063,
+    "Level": 3,
+    "EffectId": [
+      4063003,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406303.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406303.2",
+    "Param1": "14%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406304": {
+    "Id": 406304,
+    "GroupId": 4063,
+    "Level": 4,
+    "EffectId": [
+      4063004,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406304.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406304.2",
+    "Param1": "16%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406305": {
+    "Id": 406305,
+    "GroupId": 4063,
+    "Level": 5,
+    "EffectId": [
+      4063005,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406305.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406305.2",
+    "Param1": "18%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406306": {
+    "Id": 406306,
+    "GroupId": 4063,
+    "Level": 6,
+    "EffectId": [
+      4063006,
+      4063011,
+      4063031
+    ],
+    "Name": "MainSkill.406306.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214063",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.406306.2",
+    "Param1": "20%",
+    "Param2": "5%",
+    "Param3": "5",
+    "Param4": "8%"
+  },
+  "406401": {
+    "Id": 406401,
+    "GroupId": 4064,
+    "Level": 1,
+    "EffectId": [
+      4064001,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406401.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406401.2",
+    "Param1": "10%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406402": {
+    "Id": 406402,
+    "GroupId": 4064,
+    "Level": 2,
+    "EffectId": [
+      4064002,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406402.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406402.2",
+    "Param1": "12%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406403": {
+    "Id": 406403,
+    "GroupId": 4064,
+    "Level": 3,
+    "EffectId": [
+      4064003,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406403.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406403.2",
+    "Param1": "14%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406404": {
+    "Id": 406404,
+    "GroupId": 4064,
+    "Level": 4,
+    "EffectId": [
+      4064004,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406404.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406404.2",
+    "Param1": "16%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406405": {
+    "Id": 406405,
+    "GroupId": 4064,
+    "Level": 5,
+    "EffectId": [
+      4064005,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406405.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406405.2",
+    "Param1": "18%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406406": {
+    "Id": 406406,
+    "GroupId": 4064,
+    "Level": 6,
+    "EffectId": [
+      4064006,
+      4064011,
+      4064031
+    ],
+    "Name": "MainSkill.406406.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214064",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_1",
+    "Desc": "MainSkill.406406.2",
+    "Param1": "20%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406501": {
+    "Id": 406501,
+    "GroupId": 4065,
+    "Level": 1,
+    "EffectId": [
+      4065001,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406501.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406501.2",
+    "Param1": "10%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406502": {
+    "Id": 406502,
+    "GroupId": 4065,
+    "Level": 2,
+    "EffectId": [
+      4065002,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406502.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406502.2",
+    "Param1": "12%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406503": {
+    "Id": 406503,
+    "GroupId": 4065,
+    "Level": 3,
+    "EffectId": [
+      4065003,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406503.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406503.2",
+    "Param1": "14%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406504": {
+    "Id": 406504,
+    "GroupId": 4065,
+    "Level": 4,
+    "EffectId": [
+      4065004,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406504.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406504.2",
+    "Param1": "16%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406505": {
+    "Id": 406505,
+    "GroupId": 4065,
+    "Level": 5,
+    "EffectId": [
+      4065005,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406505.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406505.2",
+    "Param1": "18%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
+  "406506": {
+    "Id": 406506,
+    "GroupId": 4065,
+    "Level": 6,
+    "EffectId": [
+      4065006,
+      4065011,
+      4065031
+    ],
+    "Name": "MainSkill.406506.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214065",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_2",
+    "Desc": "MainSkill.406506.2",
+    "Param1": "20%",
+    "Param2": "35%",
+    "Param3": "10%",
+    "Param4": "5",
+    "Param5": "8%"
+  },
   "406601": {
     "Id": 406601,
     "GroupId": 4066,
@@ -9679,5 +10345,167 @@
     "Param2": "15",
     "Param3": "15%",
     "Param4": "15"
+  },
+  "407201": {
+    "Id": 407201,
+    "GroupId": 4072,
+    "Level": 1,
+    "Name": "MainSkill.407201.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407201.2",
+    "Param1": "6",
+    "Param2": "15%",
+    "Param3": "20%",
+    "Param4": "15%",
+    "Param5": "8"
+  },
+  "407202": {
+    "Id": 407202,
+    "GroupId": 4072,
+    "Level": 2,
+    "Name": "MainSkill.407202.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407202.2",
+    "Param1": "6",
+    "Param2": "18%",
+    "Param3": "24%",
+    "Param4": "18%",
+    "Param5": "8"
+  },
+  "407203": {
+    "Id": 407203,
+    "GroupId": 4072,
+    "Level": 3,
+    "Name": "MainSkill.407203.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407203.2",
+    "Param1": "6",
+    "Param2": "21%",
+    "Param3": "28%",
+    "Param4": "21%",
+    "Param5": "8"
+  },
+  "407204": {
+    "Id": 407204,
+    "GroupId": 4072,
+    "Level": 4,
+    "Name": "MainSkill.407204.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407204.2",
+    "Param1": "6",
+    "Param2": "24%",
+    "Param3": "32%",
+    "Param4": "24%",
+    "Param5": "8"
+  },
+  "407205": {
+    "Id": 407205,
+    "GroupId": 4072,
+    "Level": 5,
+    "Name": "MainSkill.407205.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407205.2",
+    "Param1": "6",
+    "Param2": "27%",
+    "Param3": "36%",
+    "Param4": "27%",
+    "Param5": "8"
+  },
+  "407206": {
+    "Id": 407206,
+    "GroupId": 4072,
+    "Level": 6,
+    "Name": "MainSkill.407206.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214072",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407206.2",
+    "Param1": "6",
+    "Param2": "30%",
+    "Param3": "40%",
+    "Param4": "30%",
+    "Param5": "8"
+  },
+  "407301": {
+    "Id": 407301,
+    "GroupId": 4073,
+    "Level": 1,
+    "Name": "MainSkill.407301.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407301.2",
+    "Param1": "1%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "2.5%"
+  },
+  "407302": {
+    "Id": 407302,
+    "GroupId": 4073,
+    "Level": 2,
+    "Name": "MainSkill.407302.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407302.2",
+    "Param1": "1.2%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "3%"
+  },
+  "407303": {
+    "Id": 407303,
+    "GroupId": 4073,
+    "Level": 3,
+    "Name": "MainSkill.407303.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407303.2",
+    "Param1": "1.4%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "3.5%"
+  },
+  "407304": {
+    "Id": 407304,
+    "GroupId": 4073,
+    "Level": 4,
+    "Name": "MainSkill.407304.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407304.2",
+    "Param1": "1.6%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "4%"
+  },
+  "407305": {
+    "Id": 407305,
+    "GroupId": 4073,
+    "Level": 5,
+    "Name": "MainSkill.407305.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407305.2",
+    "Param1": "1.8%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "4.5%"
+  },
+  "407306": {
+    "Id": 407306,
+    "GroupId": 4073,
+    "Level": 6,
+    "Name": "MainSkill.407306.1",
+    "Icon": "Icon/DiscSkill/DiscSkill_214073",
+    "IconBg": "Icon/DiscSkill/db_DiscSkill_4",
+    "Desc": "MainSkill.407306.2",
+    "Param1": "2%",
+    "Param2": "10",
+    "Param3": "10",
+    "Param4": "5%"
   }
 }

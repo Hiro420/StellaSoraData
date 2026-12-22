@@ -2,18 +2,94 @@
   "10101": {
     "Id": 10101,
     "SeasonId": 1,
+    "Index": 1,
     "EndingTitle": "SoldierEndingPlan.10101.1",
     "Desc": "SoldierEndingPlan.10101.2",
     "CG": "Icon/SoldierAVG/soldier_s1_ending_001",
-    "EndingCondition1": 1
+    "EndingCondition1": 1,
+    "PriorityOrder": 1
   },
   "10102": {
     "Id": 10102,
     "SeasonId": 1,
+    "Index": 2,
     "EndingTitle": "SoldierEndingPlan.10102.1",
     "Desc": "SoldierEndingPlan.10102.2",
     "IsBossCG": true,
     "BossCG": "Icon/SoldierAVG/soldier_s1_ending_002",
-    "EndingCondition1": 2
+    "EndingCondition1": 2,
+    "PriorityOrder": 2
+  },
+  "10103": {
+    "Id": 10103,
+    "SeasonId": 1,
+    "Index": 3,
+    "EndingTitle": "SoldierEndingPlan.10103.1",
+    "Desc": "SoldierEndingPlan.10103.2",
+    "CG": "Icon/SoldierAVG/soldier_s1_ending_003",
+    "EndingCondition1": 6,
+    "EndingParam1": [
+      10101
+    ],
+    "EndingCondition2": 1,
+    "EndingCondition3": 3,
+    "EndingParam3": [
+      500
+    ],
+    "PriorityOrder": 3
+  },
+  "10104": {
+    "Id": 10104,
+    "SeasonId": 1,
+    "Index": 4,
+    "EndingTitle": "SoldierEndingPlan.10104.1",
+    "Desc": "SoldierEndingPlan.10104.2",
+    "CG": "Icon/SoldierAVG/soldier_s1_ending_004",
+    "EndingCondition1": 6,
+    "EndingParam1": [
+      10101
+    ],
+    "EndingCondition2": 1,
+    "EndingCondition3": 4,
+    "EndingParam3": [
+      2606201
+    ],
+    "PriorityOrder": 4
+  },
+  "10105": {
+    "Id": 10105,
+    "SeasonId": 1,
+    "Index": 5,
+    "EndingTitle": "SoldierEndingPlan.10105.1",
+    "Desc": "SoldierEndingPlan.10105.2",
+    "CG": "Icon/SoldierAVG/soldier_s1_ending_005",
+    "EndingCondition1": 6,
+    "EndingParam1": [
+      10101
+    ],
+    "EndingCondition2": 1,
+    "EndingCondition3": 4,
+    "EndingParam3": [
+      2606203
+    ],
+    "PriorityOrder": 5
+  },
+  "10106": {
+    "Id": 10106,
+    "SeasonId": 1,
+    "Index": 6,
+    "EndingTitle": "SoldierEndingPlan.10106.1",
+    "Desc": "SoldierEndingPlan.10106.2",
+    "CG": "Icon/SoldierAVG/soldier_s1_ending_006",
+    "EndingCondition1": 6,
+    "EndingParam1": [
+      10101
+    ],
+    "EndingCondition2": 1,
+    "EndingCondition3": 4,
+    "EndingParam3": [
+      2606202
+    ],
+    "PriorityOrder": 6
   }
 }

@@ -980,6 +980,15 @@
     "Name": "MainScreenCG.2019.1",
     "Sort": 1982
   },
+  "2020": {
+    "Id": 2020,
+    "IsShown": true,
+    "FullScreenImg": "CG/2020/2020",
+    "ListImg": "Icon/CGHead/story_tales_20_001_L",
+    "Icon": "Icon/CGHead/story_tales_20_001_S",
+    "Name": "MainScreenCG.2020.1",
+    "Sort": 1981
+  },
   "30101": {
     "Id": 30101,
     "IsShown": true,
@@ -1310,5 +1319,50 @@
     "Icon": "Icon/CGHead/ev13bg_view_turtle_S",
     "Name": "MainScreenCG.31302.1",
     "Sort": 957
+  },
+  "31401": {
+    "Id": 31401,
+    "IsShown": true,
+    "FullScreenImg": "CG/31401/31401",
+    "ListImg": "Icon/CGHead/story_event_14_002_L",
+    "Icon": "Icon/CGHead/story_event_14_002_S",
+    "Name": "MainScreenCG.31401.1",
+    "Sort": 956
+  },
+  "31501": {
+    "Id": 31501,
+    "IsShown": true,
+    "FullScreenImg": "CG/31501/31501",
+    "ListImg": "Icon/CGHead/story_event_15_001_01_L",
+    "Icon": "Icon/CGHead/story_event_15_001_01_S",
+    "Name": "MainScreenCG.31501.1",
+    "Sort": 955
+  },
+  "31502": {
+    "Id": 31502,
+    "IsShown": true,
+    "FullScreenImg": "CG/31502/31502",
+    "ListImg": "Icon/CGHead/story_event_15_002_L",
+    "Icon": "Icon/CGHead/story_event_15_002_S",
+    "Name": "MainScreenCG.31502.1",
+    "Sort": 954
+  },
+  "31503": {
+    "Id": 31503,
+    "IsShown": true,
+    "FullScreenImg": "CG/31503/31503",
+    "ListImg": "Icon/CGHead/story_event_15_003_L",
+    "Icon": "Icon/CGHead/story_event_15_003_S",
+    "Name": "MainScreenCG.31503.1",
+    "Sort": 953
+  },
+  "31504": {
+    "Id": 31504,
+    "IsShown": true,
+    "FullScreenImg": "CG/31504/31504",
+    "ListImg": "Icon/CGHead/story_event_15_004_L",
+    "Icon": "Icon/CGHead/story_event_15_004_S",
+    "Name": "MainScreenCG.31504.1",
+    "Sort": 952
   }
 }

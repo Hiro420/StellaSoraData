@@ -254,6 +254,21 @@
     "EndTime": "2026-12-22T03:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_103001_lang"
   },
+  "103009": {
+    "Id": 103009,
+    "SortId": 5,
+    "ActivityType": 21,
+    "Name": "紧急悬赏",
+    "PreLimit": 1,
+    "LimitParam": "3",
+    "PlayCond": 1,
+    "PlayCondParams": "3",
+    "StartType": 2,
+    "StartTime": "2027-01-05T04:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T03:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_103001_lang"
+  },
   "103012": {
     "Id": 103012,
     "SortId": 5,
@@ -504,6 +519,54 @@
     "EndTime": "2026-12-04T10:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_301054_lang"
   },
+  "301061": {
+    "Id": 301061,
+    "SortId": 5,
+    "ActivityType": 2,
+    "Name": "圣诞小禾特殊签到",
+    "PreLimit": 1,
+    "LimitParam": "2",
+    "PlayCond": 1,
+    "PlayCondParams": "2",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_301061_lang",
+    "EntranceId": 1002
+  },
+  "301062": {
+    "Id": 301062,
+    "SortId": 6,
+    "ActivityType": 2,
+    "Name": "圣诞版本限定特殊签到",
+    "PreLimit": 1,
+    "LimitParam": "2",
+    "PlayCond": 1,
+    "PlayCondParams": "2",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_301062_lang",
+    "EntranceId": 1002
+  },
+  "301064": {
+    "Id": 301064,
+    "SortId": 4,
+    "ActivityType": 2,
+    "Name": "元旦特殊语音签到",
+    "PreLimit": 1,
+    "LimitParam": "2",
+    "PlayCond": 1,
+    "PlayCondParams": "2",
+    "StartType": 2,
+    "StartTime": "2026-12-29T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_301064_lang",
+    "EntranceId": 1002
+  },
   "302001": {
     "Id": 302001,
     "SortId": 1,
@@ -735,6 +798,17 @@
     "EndTime": "2026-12-04T10:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_sidestory"
   },
+  "201020": {
+    "Id": 201020,
+    "SortId": 14,
+    "ActivityType": 13,
+    "Name": "诺瓦异闻- 星雁前置故事集",
+    "StartType": 2,
+    "StartTime": "2027-01-02T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_sidestory"
+  },
   "201021": {
     "Id": 201021,
     "SortId": 14,
@@ -765,6 +839,22 @@
     "EndType": 2,
     "EndTime": "2026-11-13T10:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_infinitytower"
+  },
+  "201023": {
+    "Id": 201023,
+    "SortId": 14,
+    "ActivityType": 13,
+    "Name": "圣诞特惠",
+    "PreLimit": 1,
+    "LimitParam": "2",
+    "PlayCond": 1,
+    "PlayCondParams": "2",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_201023_lang",
+    "EntranceId": 1002
   },
   "400000": {
     "Id": 400000,
@@ -1037,6 +1127,18 @@
     "EndTime": "2026-11-27T04:00:00+08:00",
     "MiniGameRedDot": 1130304
   },
+  "400021": {
+    "Id": 400021,
+    "MidGroupId": 20105,
+    "SortId": 4,
+    "ActivityType": 33,
+    "Name": "飘香饼干屋",
+    "ActivityThemeType": 25,
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00"
+  },
   "500001": {
     "Id": 500001,
     "SortId": 6,
@@ -1261,6 +1363,22 @@
     "BannerRes": "banner_activity_05",
     "TabBgRes": "Icon/Banner/tab_activity_05"
   },
+  "500015": {
+    "Id": 500015,
+    "SortId": 6,
+    "ActivityType": 14,
+    "Name": "BD兑换活动",
+    "PreLimit": 1,
+    "LimitParam": "10",
+    "PlayCond": 1,
+    "PlayCondParams": "10",
+    "StartType": 2,
+    "StartTime": "2027-01-05T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T11:00:00+08:00",
+    "BannerRes": "banner_activity_05",
+    "TabBgRes": "Icon/Banner/tab_activity_05"
+  },
   "510001": {
     "Id": 510001,
     "SortId": 4,
@@ -1389,6 +1507,22 @@
     "EnterRes": "Icon/Banner/banner_avtivity_m",
     "TabBgRes": "Icon/Banner/tab_activity_jointdrill"
   },
+  "510009": {
+    "Id": 510009,
+    "SortId": 4,
+    "ActivityType": 7,
+    "Name": "总力战S9",
+    "PreLimit": 1,
+    "LimitParam": "6",
+    "PlayCond": 1,
+    "PlayCondParams": "10",
+    "StartType": 2,
+    "StartTime": "2027-01-04T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-13T03:59:59+08:00",
+    "EnterRes": "Icon/Banner/banner_avtivity_m_2",
+    "TabBgRes": "Icon/Banner/tab_activity_jointdrill_2"
+  },
   "520001": {
     "Id": 520001,
     "SortId": 13,
@@ -1466,6 +1600,22 @@
     "StartTime": "2026-10-20T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-11-10T10:59:59+08:00",
+    "EnterRes": "Icon/Banner/banner_travelerduel_r_lang",
+    "HideFromActivityList": true
+  },
+  "600005": {
+    "Id": 600005,
+    "SortId": 8,
+    "ActivityType": 16,
+    "Name": "巅峰秀场",
+    "PreLimit": 1,
+    "LimitParam": "10",
+    "PlayCond": 1,
+    "PlayCondParams": "10",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
     "EnterRes": "Icon/Banner/banner_travelerduel_r_lang",
     "HideFromActivityList": true
   },
@@ -1875,6 +2025,50 @@
     "EndTime": "2026-12-18T10:59:59+08:00",
     "TabBgRes": "Icon/Banner/tab_activity_trial_114_lang"
   },
+  "700138": {
+    "Id": 700138,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-圣诞小禾",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_166_lang"
+  },
+  "700139": {
+    "Id": 700139,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-多娜",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_130_lang"
+  },
+  "700140": {
+    "Id": 700140,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-斯帕克拉",
+    "StartType": 2,
+    "StartTime": "2027-01-05T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-19T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_140_lang"
+  },
+  "700141": {
+    "Id": 700141,
+    "SortId": 7,
+    "ActivityType": 6,
+    "Name": "浅试身手-圣诞菈露",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_trial_158"
+  },
   "1010001": {
     "Id": 1010001,
     "MidGroupId": 10100,
@@ -1994,6 +2188,22 @@
     "StartTime": "2025-12-09T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2025-12-30T04:00:00+08:00"
+  },
+  "2110101": {
+    "Id": 2110101,
+    "SortId": 3,
+    "ActivityType": 1,
+    "Name": "#（雪愿节的祝福礼 系列纪念任务）",
+    "SpecialParam": "2010102",
+    "PreLimit": 1,
+    "LimitParam": "5",
+    "PlayCond": 1,
+    "PlayCondParams": "5",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_2110101_lang"
   },
   "2010101": {
     "Id": 2010101,
@@ -2163,6 +2373,20 @@
     "EndTime": "2026-11-03T04:00:00+08:00",
     "MiniGameRedDot": 2010405
   },
+  "800007": {
+    "Id": 800007,
+    "ActivityType": 18,
+    "PreLimit": 1,
+    "LimitParam": "5",
+    "PlayCond": 1,
+    "PlayCondParams": "5",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T10:59:59+08:00",
+    "BannerRes": "banner_PengCard",
+    "TabBgRes": "Icon/Banner/tab_activity_PengCard"
+  },
   "900001": {
     "Id": 900001,
     "ActivityType": 25,
@@ -2329,6 +2553,22 @@
     "StartTime": "2026-02-24T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-03-17T10:59:59+08:00"
+  },
+  "1110601": {
+    "Id": 1110601,
+    "SortId": 3,
+    "ActivityType": 1,
+    "Name": "#（多娜 复刻卡池纪念任务）",
+    "SpecialParam": "1010602",
+    "PreLimit": 1,
+    "LimitParam": "5",
+    "PlayCond": 1,
+    "PlayCondParams": "5",
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_1110601_lang"
   },
   "1010601": {
     "Id": 1010601,
@@ -2518,6 +2758,22 @@
     "StartTime": "2026-05-14T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-06-02T10:59:59+08:00"
+  },
+  "1110801": {
+    "Id": 1110801,
+    "SortId": 3,
+    "ActivityType": 1,
+    "Name": "#（斯帕克拉 复刻卡池纪念任务）",
+    "SpecialParam": "1010802",
+    "PreLimit": 1,
+    "LimitParam": "5",
+    "PlayCond": 1,
+    "PlayCondParams": "5",
+    "StartType": 2,
+    "StartTime": "2027-01-05T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-19T10:59:59+08:00",
+    "TabBgRes": "Icon/Banner/tab_activity_1110801_lang"
   },
   "1010801": {
     "Id": 1010801,
@@ -3088,5 +3344,53 @@
     "StartTime": "2026-12-04T12:00:00+08:00",
     "EndType": 2,
     "EndTime": "2026-12-22T10:59:59+08:00"
+  },
+  "2010501": {
+    "Id": 2010501,
+    "MidGroupId": 20105,
+    "SortId": 8,
+    "ActivityType": 9,
+    "Name": "圣诞小禾战斗关卡",
+    "ActivityThemeType": 25,
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T04:00:00+08:00"
+  },
+  "2010502": {
+    "Id": 2010502,
+    "MidGroupId": 20105,
+    "SortId": 10,
+    "ActivityType": 30,
+    "Name": "圣诞小禾活动剧情",
+    "ActivityThemeType": 25,
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-05T04:00:00+08:00"
+  },
+  "2010503": {
+    "Id": 2010503,
+    "MidGroupId": 20105,
+    "SortId": 11,
+    "ActivityType": 11,
+    "Name": "圣诞小禾活动任务",
+    "ActivityThemeType": 25,
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00"
+  },
+  "2010504": {
+    "Id": 2010504,
+    "MidGroupId": 20105,
+    "SortId": 12,
+    "ActivityType": 12,
+    "Name": "圣诞小禾活动商店",
+    "ActivityThemeType": 25,
+    "StartType": 2,
+    "StartTime": "2026-12-22T12:00:00+08:00",
+    "EndType": 2,
+    "EndTime": "2027-01-12T10:59:59+08:00"
   }
 }
