@@ -2725,6 +2725,309 @@
     "Aim": "ActivityStory.101140210.3",
     "AvgLuaName": "STev_14_08",
     "AvgMotion": "style_19",
+    "IsLast": true,
+    "FirstCompleteReward": "{\"2\":50}"
+  },
+  "201050201": {
+    "Id": 201050201,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050201.4",
+    "Title": "ActivityStory.201050201.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_01",
+    "Desc": "ActivityStory.201050201.2",
+    "Type": 3,
+    "StoryId": "STev_15_01",
+    "ConditionId": 201050201,
+    "Aim": "ActivityStory.201050201.3",
+    "AvgLuaName": "STev_15_01",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050202": {
+    "Id": 201050202,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050202.4",
+    "Title": "ActivityStory.201050202.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_02",
+    "Desc": "ActivityStory.201050202.2",
+    "Type": 3,
+    "IsBattle": true,
+    "StoryId": "STev_15_BT01",
+    "FloorId": [
+      302025
+    ],
+    "TrialBuild": 200106,
+    "PreviewMonsterGroupId": 302001,
+    "Recommend": "40",
+    "ConditionId": 201050202,
+    "ParentStoryId": [
+      "STev_15_01"
+    ],
+    "Aim": "ActivityStory.201050202.3",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050203": {
+    "Id": 201050203,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050203.4",
+    "Title": "ActivityStory.201050203.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_03",
+    "Desc": "ActivityStory.201050203.2",
+    "Type": 3,
+    "StoryId": "STev_15_02",
+    "ConditionId": 201050203,
+    "ParentStoryId": [
+      "STev_15_BT01"
+    ],
+    "Aim": "ActivityStory.201050203.3",
+    "AvgLuaName": "STev_15_02",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050204": {
+    "Id": 201050204,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050204.4",
+    "Title": "ActivityStory.201050204.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_04",
+    "Desc": "ActivityStory.201050204.2",
+    "Type": 3,
+    "StoryId": "STev_15_03",
+    "ConditionId": 201050204,
+    "ParentStoryId": [
+      "STev_15_02"
+    ],
+    "Aim": "ActivityStory.201050204.3",
+    "AvgLuaName": "STev_15_03",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050205": {
+    "Id": 201050205,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050205.4",
+    "Title": "ActivityStory.201050205.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_05",
+    "Desc": "ActivityStory.201050205.2",
+    "Type": 3,
+    "StoryId": "STev_15_04_a",
+    "ConditionId": 201050205,
+    "ParentStoryId": [
+      "STev_15_03"
+    ],
+    "Aim": "ActivityStory.201050205.3",
+    "AvgLuaName": "STev_15_04_a",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050206": {
+    "Id": 201050206,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050206.4",
+    "Title": "ActivityStory.201050206.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_06",
+    "Desc": "ActivityStory.201050206.2",
+    "Type": 3,
+    "StoryId": "STev_15_04_b",
+    "ConditionId": 201050206,
+    "ParentStoryId": [
+      "STev_15_03"
+    ],
+    "Aim": "ActivityStory.201050206.3",
+    "AvgLuaName": "STev_15_04_b",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050207": {
+    "Id": 201050207,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050207.4",
+    "Title": "ActivityStory.201050207.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_07",
+    "Desc": "ActivityStory.201050207.2",
+    "Type": 3,
+    "StoryId": "STev_15_04_c",
+    "ConditionId": 201050207,
+    "ParentStoryId": [
+      "STev_15_03"
+    ],
+    "Aim": "ActivityStory.201050207.3",
+    "AvgLuaName": "STev_15_04_c",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050208": {
+    "Id": 201050208,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050208.4",
+    "Title": "ActivityStory.201050208.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_08",
+    "Desc": "ActivityStory.201050208.2",
+    "Type": 3,
+    "StoryId": "STev_15_05",
+    "ConditionId": 201050208,
+    "ParentStoryId": [
+      "STev_15_04_a",
+      "STev_15_04_b",
+      "STev_15_04_c"
+    ],
+    "Aim": "ActivityStory.201050208.3",
+    "HasEvidence": true,
+    "AvgLuaName": "STev_15_05",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050209": {
+    "Id": 201050209,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050209.4",
+    "Title": "ActivityStory.201050209.1",
+    "Desc": "ActivityStory.201050209.2",
+    "Type": 3,
+    "StoryId": "STev_15_be1",
+    "ConditionId": 201050209,
+    "IsBranch": true,
+    "ParentStoryId": [
+      "STev_15_05"
+    ],
+    "Aim": "ActivityStory.201050209.3",
+    "AvgLuaName": "STev_15_be1",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050210": {
+    "Id": 201050210,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050210.4",
+    "Title": "ActivityStory.201050210.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_10",
+    "Desc": "ActivityStory.201050210.2",
+    "Type": 3,
+    "StoryId": "STev_15_06",
+    "ConditionId": 201050210,
+    "ParentStoryId": [
+      "STev_15_05"
+    ],
+    "Aim": "ActivityStory.201050210.3",
+    "AvgLuaName": "STev_15_06",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050211": {
+    "Id": 201050211,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050211.4",
+    "Title": "ActivityStory.201050211.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_11",
+    "Desc": "ActivityStory.201050211.2",
+    "Type": 3,
+    "StoryId": "STev_15_07",
+    "ConditionId": 201050211,
+    "ParentStoryId": [
+      "STev_15_06"
+    ],
+    "Aim": "ActivityStory.201050211.3",
+    "HasEvidence": true,
+    "AvgLuaName": "STev_15_07",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050212": {
+    "Id": 201050212,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050212.4",
+    "Title": "ActivityStory.201050212.1",
+    "Desc": "ActivityStory.201050212.2",
+    "Type": 3,
+    "StoryId": "STev_15_be2",
+    "ConditionId": 201050212,
+    "IsBranch": true,
+    "ParentStoryId": [
+      "STev_15_07"
+    ],
+    "Aim": "ActivityStory.201050212.3",
+    "AvgLuaName": "STev_15_be2",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050213": {
+    "Id": 201050213,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050213.4",
+    "Title": "ActivityStory.201050213.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_13",
+    "Desc": "ActivityStory.201050213.2",
+    "Type": 3,
+    "StoryId": "STev_15_08",
+    "ConditionId": 201050213,
+    "ParentStoryId": [
+      "STev_15_07"
+    ],
+    "Aim": "ActivityStory.201050213.3",
+    "AvgLuaName": "STev_15_08",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050214": {
+    "Id": 201050214,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050214.4",
+    "Title": "ActivityStory.201050214.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_14",
+    "Desc": "ActivityStory.201050214.2",
+    "Type": 3,
+    "IsBattle": true,
+    "StoryId": "STev_15_BT02",
+    "FloorId": [
+      302026
+    ],
+    "TrialBuild": 200107,
+    "PreviewMonsterGroupId": 302024,
+    "Recommend": "40",
+    "ConditionId": 201050214,
+    "ParentStoryId": [
+      "STev_15_08"
+    ],
+    "Aim": "ActivityStory.201050214.3",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050215": {
+    "Id": 201050215,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050215.4",
+    "Title": "ActivityStory.201050215.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_15",
+    "Desc": "ActivityStory.201050215.2",
+    "Type": 3,
+    "StoryId": "STev_15_09",
+    "ConditionId": 201050215,
+    "ParentStoryId": [
+      "STev_15_BT02"
+    ],
+    "Aim": "ActivityStory.201050215.3",
+    "AvgLuaName": "STev_15_09",
+    "AvgMotion": "style_59",
+    "FirstCompleteReward": "{\"2\":30}"
+  },
+  "201050216": {
+    "Id": 201050216,
+    "ChapterId": 20105,
+    "Index": "ActivityStory.201050216.4",
+    "Title": "ActivityStory.201050216.1",
+    "IconRes": "Icon/ActivityStory/ep_event15_bg_16",
+    "Desc": "ActivityStory.201050216.2",
+    "Type": 3,
+    "StoryId": "STev_15_10",
+    "ConditionId": 201050216,
+    "ParentStoryId": [
+      "STev_15_09"
+    ],
+    "Aim": "ActivityStory.201050216.3",
+    "AvgLuaName": "STev_15_10",
+    "AvgMotion": "style_59",
+    "IsLast": true,
     "FirstCompleteReward": "{\"2\":50}"
   }
 }

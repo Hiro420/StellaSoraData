@@ -751,6 +751,10 @@
     "Id": "GachaCover_GuaranteeRemainTip",
     "Text": "UIText.GachaCover_GuaranteeRemainTip.1"
   },
+  "GachaCover_GuaranteeRemainTip_Return": {
+    "Id": "GachaCover_GuaranteeRemainTip_Return",
+    "Text": "UIText.GachaCover_GuaranteeRemainTip_Return.1"
+  },
   "GachaCover_GuaranteeGetOverTip": {
     "Id": "GachaCover_GuaranteeGetOverTip",
     "Text": "UIText.GachaCover_GuaranteeGetOverTip.1"
@@ -806,6 +810,10 @@
   "Gacha_GachaTimeLimitTips": {
     "Id": "Gacha_GachaTimeLimitTips",
     "Text": "UIText.Gacha_GachaTimeLimitTips.1"
+  },
+  "GachaCover_GoExchange": {
+    "Id": "GachaCover_GoExchange",
+    "Text": "UIText.GachaCover_GoExchange.1"
   },
   "Guide_Jump": {
     "Id": "Guide_Jump",
@@ -1762,6 +1770,42 @@
   "Guide_510_3": {
     "Id": "Guide_510_3",
     "Text": "UIText.Guide_510_3.1"
+  },
+  "Guide_511_1": {
+    "Id": "Guide_511_1",
+    "Text": "UIText.Guide_511_1.1"
+  },
+  "Guide_511_2": {
+    "Id": "Guide_511_2",
+    "Text": "UIText.Guide_511_2.1"
+  },
+  "Guide_511_3": {
+    "Id": "Guide_511_3",
+    "Text": "UIText.Guide_511_3.1"
+  },
+  "Guide_511_4": {
+    "Id": "Guide_511_4",
+    "Text": "UIText.Guide_511_4.1"
+  },
+  "Guide_511_5": {
+    "Id": "Guide_511_5",
+    "Text": "UIText.Guide_511_5.1"
+  },
+  "Guide_511_6": {
+    "Id": "Guide_511_6",
+    "Text": "UIText.Guide_511_6.1"
+  },
+  "Guide_511_7": {
+    "Id": "Guide_511_7",
+    "Text": "UIText.Guide_511_7.1"
+  },
+  "Guide_511_8": {
+    "Id": "Guide_511_8",
+    "Text": "UIText.Guide_511_8.1"
+  },
+  "Guide_511_9": {
+    "Id": "Guide_511_9",
+    "Text": "UIText.Guide_511_9.1"
   },
   "Infinity_OpenDay_Type1": {
     "Id": "Infinity_OpenDay_Type1",
@@ -3027,6 +3071,10 @@
     "Id": "Soldier_Shop_Refresh_Disable",
     "Text": "UIText.Soldier_Shop_Refresh_Disable.1"
   },
+  "Soldier_Shop_Refresh_Limit": {
+    "Id": "Soldier_Shop_Refresh_Limit",
+    "Text": "UIText.Soldier_Shop_Refresh_Limit.1"
+  },
   "Soldier_Sandtable_Reward": {
     "Id": "Soldier_Sandtable_Reward",
     "Text": "UIText.Soldier_Sandtable_Reward.1"
@@ -3491,6 +3539,10 @@
     "Id": "Soldier_Tech_Node_SkillFinalDamageUp",
     "Text": "UIText.Soldier_Tech_Node_SkillFinalDamageUp.1"
   },
+  "Soldier_Tech_Node_NormalDamageUp": {
+    "Id": "Soldier_Tech_Node_NormalDamageUp",
+    "Text": "UIText.Soldier_Tech_Node_NormalDamageUp.1"
+  },
   "Soldier_Event_NeedCoin": {
     "Id": "Soldier_Event_NeedCoin",
     "Text": "UIText.Soldier_Event_NeedCoin.1"
@@ -3550,6 +3602,214 @@
   "Soldier_Recommend_AlreadyCollected": {
     "Id": "Soldier_Recommend_AlreadyCollected",
     "Text": "UIText.Soldier_Recommend_AlreadyCollected.1"
+  },
+  "Soldier_Continue_Tips": {
+    "Id": "Soldier_Continue_Tips",
+    "Text": "UIText.Soldier_Continue_Tips.1"
+  },
+  "Soldier_Continue_Btn": {
+    "Id": "Soldier_Continue_Btn",
+    "Text": "UIText.Soldier_Continue_Btn.1"
+  },
+  "Soldier_GiveUp_Btn": {
+    "Id": "Soldier_GiveUp_Btn",
+    "Text": "UIText.Soldier_GiveUp_Btn.1"
+  },
+  "Soldier_Result_GiveUp": {
+    "Id": "Soldier_Result_GiveUp",
+    "Text": "UIText.Soldier_Result_GiveUp.1"
+  },
+  "Soldier_Final_Boss_Tips": {
+    "Id": "Soldier_Final_Boss_Tips",
+    "Text": "UIText.Soldier_Final_Boss_Tips.1"
+  },
+  "Soldier_EndCond1": {
+    "Id": "Soldier_EndCond1",
+    "Text": "UIText.Soldier_EndCond1.1"
+  },
+  "Soldier_EndCond2": {
+    "Id": "Soldier_EndCond2",
+    "Text": "UIText.Soldier_EndCond2.1"
+  },
+  "Soldier_EndCond3": {
+    "Id": "Soldier_EndCond3",
+    "Text": "UIText.Soldier_EndCond3.1"
+  },
+  "Soldier_EndCond4": {
+    "Id": "Soldier_EndCond4",
+    "Text": "UIText.Soldier_EndCond4.1"
+  },
+  "Soldier_EndCond5": {
+    "Id": "Soldier_EndCond5",
+    "Text": "UIText.Soldier_EndCond5.1"
+  },
+  "Soldier_EndCond6": {
+    "Id": "Soldier_EndCond6",
+    "Text": "UIText.Soldier_EndCond6.1"
+  },
+  "SoldierEnding_Avg": {
+    "Id": "SoldierEnding_Avg",
+    "Text": "UIText.SoldierEnding_Avg.1"
+  },
+  "SoldierEnding_NotUnlock": {
+    "Id": "SoldierEnding_NotUnlock",
+    "Text": "UIText.SoldierEnding_NotUnlock.1"
+  },
+  "Soldier_Handbook_Equip": {
+    "Id": "Soldier_Handbook_Equip",
+    "Text": "UIText.Soldier_Handbook_Equip.1"
+  },
+  "Soldier_Handbook_NoviceStory": {
+    "Id": "Soldier_Handbook_NoviceStory",
+    "Text": "UIText.Soldier_Handbook_NoviceStory.1"
+  },
+  "Soldier_Handbook_UnlockItemName": {
+    "Id": "Soldier_Handbook_UnlockItemName",
+    "Text": "UIText.Soldier_Handbook_UnlockItemName.1"
+  },
+  "Soldier_Handbook_Equip_Unlock": {
+    "Id": "Soldier_Handbook_Equip_Unlock",
+    "Text": "UIText.Soldier_Handbook_Equip_Unlock.1"
+  },
+  "Soldier_Tag1": {
+    "Id": "Soldier_Tag1",
+    "Text": "UIText.Soldier_Tag1.1"
+  },
+  "Soldier_Tag2": {
+    "Id": "Soldier_Tag2",
+    "Text": "UIText.Soldier_Tag2.1"
+  },
+  "Soldier_Tag3": {
+    "Id": "Soldier_Tag3",
+    "Text": "UIText.Soldier_Tag3.1"
+  },
+  "Soldier_OriginEquipTitle": {
+    "Id": "Soldier_OriginEquipTitle",
+    "Text": "UIText.Soldier_OriginEquipTitle.1"
+  },
+  "Soldier_Handbook_DetailCharListTitle": {
+    "Id": "Soldier_Handbook_DetailCharListTitle",
+    "Text": "UIText.Soldier_Handbook_DetailCharListTitle.1"
+  },
+  "Soldier_Handbook_DetailEquipListTitle": {
+    "Id": "Soldier_Handbook_DetailEquipListTitle",
+    "Text": "UIText.Soldier_Handbook_DetailEquipListTitle.1"
+  },
+  "Soldier_Handbook_DetailLock": {
+    "Id": "Soldier_Handbook_DetailLock",
+    "Text": "UIText.Soldier_Handbook_DetailLock.1"
+  },
+  "Soldier_Handbook_UnlockItemTypeDesc": {
+    "Id": "Soldier_Handbook_UnlockItemTypeDesc",
+    "Text": "UIText.Soldier_Handbook_UnlockItemTypeDesc.1"
+  },
+  "Soldier_Handbook_UnlockItemDesc": {
+    "Id": "Soldier_Handbook_UnlockItemDesc",
+    "Text": "UIText.Soldier_Handbook_UnlockItemDesc.1"
+  },
+  "Soldier_ChallengeUpdate": {
+    "Id": "Soldier_ChallengeUpdate",
+    "Text": "UIText.Soldier_ChallengeUpdate.1"
+  },
+  "Soldier_LevelUpdate": {
+    "Id": "Soldier_LevelUpdate",
+    "Text": "UIText.Soldier_LevelUpdate.1"
+  },
+  "Soldier_NoticeWindowTitle": {
+    "Id": "Soldier_NoticeWindowTitle",
+    "Text": "UIText.Soldier_NoticeWindowTitle.1"
+  },
+  "Soldier_Equipment_Chess_Equip_Max": {
+    "Id": "Soldier_Equipment_Chess_Equip_Max",
+    "Text": "UIText.Soldier_Equipment_Chess_Equip_Max.1"
+  },
+  "Soldier_EquipmentTips_Exclusive": {
+    "Id": "Soldier_EquipmentTips_Exclusive",
+    "Text": "UIText.Soldier_EquipmentTips_Exclusive.1"
+  },
+  "Soldier_EquipmentTips_Activate": {
+    "Id": "Soldier_EquipmentTips_Activate",
+    "Text": "UIText.Soldier_EquipmentTips_Activate.1"
+  },
+  "Soldier_EquipmentTips_LabelProp": {
+    "Id": "Soldier_EquipmentTips_LabelProp",
+    "Text": "UIText.Soldier_EquipmentTips_LabelProp.1"
+  },
+  "Soldier_EquipmentTips_LabelLayer": {
+    "Id": "Soldier_EquipmentTips_LabelLayer",
+    "Text": "UIText.Soldier_EquipmentTips_LabelLayer.1"
+  },
+  "Soldier_BasicPropsTips_Details": {
+    "Id": "Soldier_BasicPropsTips_Details",
+    "Text": "UIText.Soldier_BasicPropsTips_Details.1"
+  },
+  "Soldier_BasicPropsTips_Title": {
+    "Id": "Soldier_BasicPropsTips_Title",
+    "Text": "UIText.Soldier_BasicPropsTips_Title.1"
+  },
+  "Soldier_BaseEquip_Select_Title": {
+    "Id": "Soldier_BaseEquip_Select_Title",
+    "Text": "UIText.Soldier_BaseEquip_Select_Title.1"
+  },
+  "Soldier_SpecialItem_Use_Fold_Btn": {
+    "Id": "Soldier_SpecialItem_Use_Fold_Btn",
+    "Text": "UIText.Soldier_SpecialItem_Use_Fold_Btn.1"
+  },
+  "Soldier_CharTips_Recommend": {
+    "Id": "Soldier_CharTips_Recommend",
+    "Text": "UIText.Soldier_CharTips_Recommend.1"
+  },
+  "Soldier_RecommendEquip_Title": {
+    "Id": "Soldier_RecommendEquip_Title",
+    "Text": "UIText.Soldier_RecommendEquip_Title.1"
+  },
+  "Soldier_EquipDetailItem_Exclusive": {
+    "Id": "Soldier_EquipDetailItem_Exclusive",
+    "Text": "UIText.Soldier_EquipDetailItem_Exclusive.1"
+  },
+  "Soldier_EquipDetailItem_LabelProp": {
+    "Id": "Soldier_EquipDetailItem_LabelProp",
+    "Text": "UIText.Soldier_EquipDetailItem_LabelProp.1"
+  },
+  "Soldier_EquipRefactoring_NoChess": {
+    "Id": "Soldier_EquipRefactoring_NoChess",
+    "Text": "UIText.Soldier_EquipRefactoring_NoChess.1"
+  },
+  "Soldier_Equip_DisableChess_Tips": {
+    "Id": "Soldier_Equip_DisableChess_Tips",
+    "Text": "UIText.Soldier_Equip_DisableChess_Tips.1"
+  },
+  "Soldier_BuffCard_ReRoll": {
+    "Id": "Soldier_BuffCard_ReRoll",
+    "Text": "UIText.Soldier_BuffCard_ReRoll.1"
+  },
+  "Soldier_Equip_WearExclusive_Tips_1": {
+    "Id": "Soldier_Equip_WearExclusive_Tips_1",
+    "Text": "UIText.Soldier_Equip_WearExclusive_Tips_1.1"
+  },
+  "Soldier_Equip_WearExclusive_Tips_2": {
+    "Id": "Soldier_Equip_WearExclusive_Tips_2",
+    "Text": "UIText.Soldier_Equip_WearExclusive_Tips_2.1"
+  },
+  "Soldier_Equipment_Same_Partner": {
+    "Id": "Soldier_Equipment_Same_Partner",
+    "Text": "UIText.Soldier_Equipment_Same_Partner.1"
+  },
+  "Soldier_Equip_CannotWear_Tips": {
+    "Id": "Soldier_Equip_CannotWear_Tips",
+    "Text": "UIText.Soldier_Equip_CannotWear_Tips.1"
+  },
+  "Soldier_Equip_CannotRemoveOrTransfer_Tips": {
+    "Id": "Soldier_Equip_CannotRemoveOrTransfer_Tips",
+    "Text": "UIText.Soldier_Equip_CannotRemoveOrTransfer_Tips.1"
+  },
+  "Soldier_Equip_HoldLimit_Tips": {
+    "Id": "Soldier_Equip_HoldLimit_Tips",
+    "Text": "UIText.Soldier_Equip_HoldLimit_Tips.1"
+  },
+  "Soldier_Battle_Export_Empty_Char_Title": {
+    "Id": "Soldier_Battle_Export_Empty_Char_Title",
+    "Text": "UIText.Soldier_Battle_Export_Empty_Char_Title.1"
   },
   "AutoDecision_DefualtPresetName": {
     "Id": "AutoDecision_DefualtPresetName",
@@ -3814,6 +4074,70 @@
   "AutoDecision_SettingBusy": {
     "Id": "AutoDecision_SettingBusy",
     "Text": "UIText.AutoDecision_SettingBusy.1"
+  },
+  "AutoDecision_NotePriority_Tip": {
+    "Id": "AutoDecision_NotePriority_Tip",
+    "Text": "UIText.AutoDecision_NotePriority_Tip.1"
+  },
+  "AutoDecision_NotePriority_Title": {
+    "Id": "AutoDecision_NotePriority_Title",
+    "Text": "UIText.AutoDecision_NotePriority_Title.1"
+  },
+  "AutoDecision_NotePriority_Add": {
+    "Id": "AutoDecision_NotePriority_Add",
+    "Text": "UIText.AutoDecision_NotePriority_Add.1"
+  },
+  "AutoDecision_NotePriority_Prefer": {
+    "Id": "AutoDecision_NotePriority_Prefer",
+    "Text": "UIText.AutoDecision_NotePriority_Prefer.1"
+  },
+  "AutoDecision_NotePriority_Discount": {
+    "Id": "AutoDecision_NotePriority_Discount",
+    "Text": "UIText.AutoDecision_NotePriority_Discount.1"
+  },
+  "AutoDecision_NotePriority_Avoid": {
+    "Id": "AutoDecision_NotePriority_Avoid",
+    "Text": "UIText.AutoDecision_NotePriority_Avoid.1"
+  },
+  "AutoDecision_MultiBattle_Title": {
+    "Id": "AutoDecision_MultiBattle_Title",
+    "Text": "UIText.AutoDecision_MultiBattle_Title.1"
+  },
+  "AutoDecision_MultiBattle_Tip": {
+    "Id": "AutoDecision_MultiBattle_Tip",
+    "Text": "UIText.AutoDecision_MultiBattle_Tip.1"
+  },
+  "AutoDecision_MultiBattle_CountTitle": {
+    "Id": "AutoDecision_MultiBattle_CountTitle",
+    "Text": "UIText.AutoDecision_MultiBattle_CountTitle.1"
+  },
+  "AutoDecision_MultiBattle_Start": {
+    "Id": "AutoDecision_MultiBattle_Start",
+    "Text": "UIText.AutoDecision_MultiBattle_Start.1"
+  },
+  "AutoDecision_MultiBattle_Count": {
+    "Id": "AutoDecision_MultiBattle_Count",
+    "Text": "UIText.AutoDecision_MultiBattle_Count.1"
+  },
+  "AutoDecision_ImportPlan": {
+    "Id": "AutoDecision_ImportPlan",
+    "Text": "UIText.AutoDecision_ImportPlan.1"
+  },
+  "AutoDecision_ImportPlan_PlaceHolder": {
+    "Id": "AutoDecision_ImportPlan_PlaceHolder",
+    "Text": "UIText.AutoDecision_ImportPlan_PlaceHolder.1"
+  },
+  "AutoDecision_ImportPlan_Tip": {
+    "Id": "AutoDecision_ImportPlan_Tip",
+    "Text": "UIText.AutoDecision_ImportPlan_Tip.1"
+  },
+  "AutoDecision_ExportPlan": {
+    "Id": "AutoDecision_ExportPlan",
+    "Text": "UIText.AutoDecision_ExportPlan.1"
+  },
+  "AutoDecision_ExportPlan_Success": {
+    "Id": "AutoDecision_ExportPlan_Success",
+    "Text": "UIText.AutoDecision_ExportPlan_Success.1"
   },
   "OUTFIT_04": {
     "Id": "OUTFIT_04",
@@ -5030,6 +5354,18 @@
   "FastAdvance_CoinNotEnough": {
     "Id": "FastAdvance_CoinNotEnough",
     "Text": "UIText.FastAdvance_CoinNotEnough.1"
+  },
+  "BDPreset_Disc_MainDiscChange": {
+    "Id": "BDPreset_Disc_MainDiscChange",
+    "Text": "UIText.BDPreset_Disc_MainDiscChange.1"
+  },
+  "BDPreset_Potential_PreferDisable": {
+    "Id": "BDPreset_Potential_PreferDisable",
+    "Text": "UIText.BDPreset_Potential_PreferDisable.1"
+  },
+  "SideBanner_GetClue": {
+    "Id": "SideBanner_GetClue",
+    "Text": "UIText.SideBanner_GetClue.1"
   },
   "Level_2_5_1": {
     "Id": "Level_2_5_1",
@@ -6959,6 +7295,10 @@
     "Id": "Settings_AutoBattle_Ultra",
     "Text": "UIText.Settings_AutoBattle_Ultra.1"
   },
+  "Settings_Show_Skin": {
+    "Id": "Settings_Show_Skin",
+    "Text": "UIText.Settings_Show_Skin.1"
+  },
   "Settings_Tip_IllegalDevice": {
     "Id": "Settings_Tip_IllegalDevice",
     "Text": "UIText.Settings_Tip_IllegalDevice.1"
@@ -7878,6 +8218,10 @@
   "Friend_HeadReview": {
     "Id": "Friend_HeadReview",
     "Text": "UIText.Friend_HeadReview.1"
+  },
+  "Friend_Head_SelectHead": {
+    "Id": "Friend_Head_SelectHead",
+    "Text": "UIText.Friend_Head_SelectHead.1"
   },
   "Friend_Btn_Confirm": {
     "Id": "Friend_Btn_Confirm",
@@ -9011,6 +9355,22 @@
     "Id": "Mall_Package_FurnitureList",
     "Text": "UIText.Mall_Package_FurnitureList.1"
   },
+  "Mall_Package_Custom_BuyDesc": {
+    "Id": "Mall_Package_Custom_BuyDesc",
+    "Text": "UIText.Mall_Package_Custom_BuyDesc.1"
+  },
+  "Mall_Package_Custom_WindowTitle": {
+    "Id": "Mall_Package_Custom_WindowTitle",
+    "Text": "UIText.Mall_Package_Custom_WindowTitle.1"
+  },
+  "Mall_Package_Custom_SelectTitle": {
+    "Id": "Mall_Package_Custom_SelectTitle",
+    "Text": "UIText.Mall_Package_Custom_SelectTitle.1"
+  },
+  "Mall_Package_Custom_Selected": {
+    "Id": "Mall_Package_Custom_Selected",
+    "Text": "UIText.Mall_Package_Custom_Selected.1"
+  },
   "Mall_Cond_WorldClass": {
     "Id": "Mall_Cond_WorldClass",
     "Text": "UIText.Mall_Cond_WorldClass.1"
@@ -9234,6 +9594,14 @@
   "Board_Switch_Skin": {
     "Id": "Board_Switch_Skin",
     "Text": "UIText.Board_Switch_Skin.1"
+  },
+  "Board_Switch_Random": {
+    "Id": "Board_Switch_Random",
+    "Text": "UIText.Board_Switch_Random.1"
+  },
+  "Board_Switch_Fixed": {
+    "Id": "Board_Switch_Fixed",
+    "Text": "UIText.Board_Switch_Fixed.1"
   },
   "Board_Disc_LockTip": {
     "Id": "Board_Disc_LockTip",
@@ -14591,6 +14959,10 @@
     "Id": "DiscFormation_SubUnlockHint",
     "Text": "UIText.DiscFormation_SubUnlockHint.1"
   },
+  "DiscFormation_Preset": {
+    "Id": "DiscFormation_Preset",
+    "Text": "UIText.DiscFormation_Preset.1"
+  },
   "Gacha_Prob_Time": {
     "Id": "Gacha_Prob_Time",
     "Text": "UIText.Gacha_Prob_Time.1"
@@ -18563,6 +18935,346 @@
     "Id": "FastAdvance_Btn_Confirm",
     "Text": "UIText.FastAdvance_Btn_Confirm.1"
   },
+  "GingerbreadHandbook_Title": {
+    "Id": "GingerbreadHandbook_Title",
+    "Text": "UIText.GingerbreadHandbook_Title.1"
+  },
+  "GingerbreadHandbook_Title2": {
+    "Id": "GingerbreadHandbook_Title2",
+    "Text": "UIText.GingerbreadHandbook_Title2.1"
+  },
+  "GingerbreadHandbook_Empty": {
+    "Id": "GingerbreadHandbook_Empty",
+    "Text": "UIText.GingerbreadHandbook_Empty.1"
+  },
+  "GingerbreadHandbook_Get": {
+    "Id": "GingerbreadHandbook_Get",
+    "Text": "UIText.GingerbreadHandbook_Get.1"
+  },
+  "Gingerbread_BtnGuide": {
+    "Id": "Gingerbread_BtnGuide",
+    "Text": "UIText.Gingerbread_BtnGuide.1"
+  },
+  "Gingerbread_BtnTask": {
+    "Id": "Gingerbread_BtnTask",
+    "Text": "UIText.Gingerbread_BtnTask.1"
+  },
+  "Gingerbread_BtnRestock": {
+    "Id": "Gingerbread_BtnRestock",
+    "Text": "UIText.Gingerbread_BtnRestock.1"
+  },
+  "Gingerbread_Complete": {
+    "Id": "Gingerbread_Complete",
+    "Text": "UIText.Gingerbread_Complete.1"
+  },
+  "Gingerbread_End": {
+    "Id": "Gingerbread_End",
+    "Text": "UIText.Gingerbread_End.1"
+  },
+  "Gingerbread_Score": {
+    "Id": "Gingerbread_Score",
+    "Text": "UIText.Gingerbread_Score.1"
+  },
+  "Gingerbread_Tips": {
+    "Id": "Gingerbread_Tips",
+    "Text": "UIText.Gingerbread_Tips.1"
+  },
+  "Gingerbread_Title": {
+    "Id": "Gingerbread_Title",
+    "Text": "UIText.Gingerbread_Title.1"
+  },
+  "Gingerbread_Finished": {
+    "Id": "Gingerbread_Finished",
+    "Text": "UIText.Gingerbread_Finished.1"
+  },
+  "Gingerbread_Quest_Title": {
+    "Id": "Gingerbread_Quest_Title",
+    "Text": "UIText.Gingerbread_Quest_Title.1"
+  },
+  "Gingerbread_CurScore_Title": {
+    "Id": "Gingerbread_CurScore_Title",
+    "Text": "UIText.Gingerbread_CurScore_Title.1"
+  },
+  "Gingerbread_GetAllReward": {
+    "Id": "Gingerbread_GetAllReward",
+    "Text": "UIText.Gingerbread_GetAllReward.1"
+  },
+  "Gingerbread_Receive": {
+    "Id": "Gingerbread_Receive",
+    "Text": "UIText.Gingerbread_Receive.1"
+  },
+  "Gingerbread_Uncomplete": {
+    "Id": "Gingerbread_Uncomplete",
+    "Text": "UIText.Gingerbread_Uncomplete.1"
+  },
+  "Gingerbread_QuestFinish": {
+    "Id": "Gingerbread_QuestFinish",
+    "Text": "UIText.Gingerbread_QuestFinish.1"
+  },
+  "Gingerbread_Locked": {
+    "Id": "Gingerbread_Locked",
+    "Text": "UIText.Gingerbread_Locked.1"
+  },
+  "BuildGenerator_CharPotentialTypeLimit": {
+    "Id": "BuildGenerator_CharPotentialTypeLimit",
+    "Text": "UIText.BuildGenerator_CharPotentialTypeLimit.1"
+  },
+  "BuildGenerator_CharPotentialLevelLimit": {
+    "Id": "BuildGenerator_CharPotentialLevelLimit",
+    "Text": "UIText.BuildGenerator_CharPotentialLevelLimit.1"
+  },
+  "BuildGenerator_CharSaveErr_1": {
+    "Id": "BuildGenerator_CharSaveErr_1",
+    "Text": "UIText.BuildGenerator_CharSaveErr_1.1"
+  },
+  "BuildGenerator_CharSaveErr_2": {
+    "Id": "BuildGenerator_CharSaveErr_2",
+    "Text": "UIText.BuildGenerator_CharSaveErr_2.1"
+  },
+  "BuildGenerator_CharSaveErr_3": {
+    "Id": "BuildGenerator_CharSaveErr_3",
+    "Text": "UIText.BuildGenerator_CharSaveErr_3.1"
+  },
+  "BuildGenerator_CharSaveErr_4": {
+    "Id": "BuildGenerator_CharSaveErr_4",
+    "Text": "UIText.BuildGenerator_CharSaveErr_4.1"
+  },
+  "BuildGenerator_UngetDiscInFormation": {
+    "Id": "BuildGenerator_UngetDiscInFormation",
+    "Text": "UIText.BuildGenerator_UngetDiscInFormation.1"
+  },
+  "BuildGenerator_DiscNotEnough": {
+    "Id": "BuildGenerator_DiscNotEnough",
+    "Text": "UIText.BuildGenerator_DiscNotEnough.1"
+  },
+  "BuildGenerator_NoteClearHint": {
+    "Id": "BuildGenerator_NoteClearHint",
+    "Text": "UIText.BuildGenerator_NoteClearHint.1"
+  },
+  "BuildGenerator_ClearCacheTips": {
+    "Id": "BuildGenerator_ClearCacheTips",
+    "Text": "UIText.BuildGenerator_ClearCacheTips.1"
+  },
+  "BuildGenerator_ClearPotentialTips": {
+    "Id": "BuildGenerator_ClearPotentialTips",
+    "Text": "UIText.BuildGenerator_ClearPotentialTips.1"
+  },
+  "BuildGenerator_NotEnoughRes": {
+    "Id": "BuildGenerator_NotEnoughRes",
+    "Text": "UIText.BuildGenerator_NotEnoughRes.1"
+  },
+  "BuildGenerator_GeneratorTips_1": {
+    "Id": "BuildGenerator_GeneratorTips_1",
+    "Text": "UIText.BuildGenerator_GeneratorTips_1.1"
+  },
+  "BuildGenerator_GeneratorTips_2": {
+    "Id": "BuildGenerator_GeneratorTips_2",
+    "Text": "UIText.BuildGenerator_GeneratorTips_2.1"
+  },
+  "BuildGenerator_GeneratorTips_3": {
+    "Id": "BuildGenerator_GeneratorTips_3",
+    "Text": "UIText.BuildGenerator_GeneratorTips_3.1"
+  },
+  "BuildGenerator_GeneratorTips": {
+    "Id": "BuildGenerator_GeneratorTips",
+    "Text": "UIText.BuildGenerator_GeneratorTips.1"
+  },
+  "BuildGenerator_BtnEditor": {
+    "Id": "BuildGenerator_BtnEditor",
+    "Text": "UIText.BuildGenerator_BtnEditor.1"
+  },
+  "BuildGenerator_UngetChar": {
+    "Id": "BuildGenerator_UngetChar",
+    "Text": "UIText.BuildGenerator_UngetChar.1"
+  },
+  "BuildGenerator_CharPotentialTitle": {
+    "Id": "BuildGenerator_CharPotentialTitle",
+    "Text": "UIText.BuildGenerator_CharPotentialTitle.1"
+  },
+  "BuildGenerator_CharPotentialTotal": {
+    "Id": "BuildGenerator_CharPotentialTotal",
+    "Text": "UIText.BuildGenerator_CharPotentialTotal.1"
+  },
+  "BuildGenerator_NeedAdjust": {
+    "Id": "BuildGenerator_NeedAdjust",
+    "Text": "UIText.BuildGenerator_NeedAdjust.1"
+  },
+  "BuildGenerator_DiscSelect": {
+    "Id": "BuildGenerator_DiscSelect",
+    "Text": "UIText.BuildGenerator_DiscSelect.1"
+  },
+  "BuildGenerator_UngetDisc": {
+    "Id": "BuildGenerator_UngetDisc",
+    "Text": "UIText.BuildGenerator_UngetDisc.1"
+  },
+  "BuildGenerator_MainDiscTitle": {
+    "Id": "BuildGenerator_MainDiscTitle",
+    "Text": "UIText.BuildGenerator_MainDiscTitle.1"
+  },
+  "BuildGenerator_SubDiscTitle": {
+    "Id": "BuildGenerator_SubDiscTitle",
+    "Text": "UIText.BuildGenerator_SubDiscTitle.1"
+  },
+  "BuildGenerator_NoteSelectTitle": {
+    "Id": "BuildGenerator_NoteSelectTitle",
+    "Text": "UIText.BuildGenerator_NoteSelectTitle.1"
+  },
+  "BuildGenerator_NoDiscSubSkill": {
+    "Id": "BuildGenerator_NoDiscSubSkill",
+    "Text": "UIText.BuildGenerator_NoDiscSubSkill.1"
+  },
+  "BuildGenerator_ImportBuild": {
+    "Id": "BuildGenerator_ImportBuild",
+    "Text": "UIText.BuildGenerator_ImportBuild.1"
+  },
+  "BuildGenerator_BtnBuildPreview": {
+    "Id": "BuildGenerator_BtnBuildPreview",
+    "Text": "UIText.BuildGenerator_BtnBuildPreview.1"
+  },
+  "BuildGenerator_NewRecordGenSuc": {
+    "Id": "BuildGenerator_NewRecordGenSuc",
+    "Text": "UIText.BuildGenerator_NewRecordGenSuc.1"
+  },
+  "BuildGenerator_PreviewNeedAdjust": {
+    "Id": "BuildGenerator_PreviewNeedAdjust",
+    "Text": "UIText.BuildGenerator_PreviewNeedAdjust.1"
+  },
+  "BuildGenerator_CodeImportErr": {
+    "Id": "BuildGenerator_CodeImportErr",
+    "Text": "UIText.BuildGenerator_CodeImportErr.1"
+  },
+  "BuildGenerator_CharPotentialTotalTitle": {
+    "Id": "BuildGenerator_CharPotentialTotalTitle",
+    "Text": "UIText.BuildGenerator_CharPotentialTotalTitle.1"
+  },
+  "BuildGenerator_PotentialNeedRepairHint": {
+    "Id": "BuildGenerator_PotentialNeedRepairHint",
+    "Text": "UIText.BuildGenerator_PotentialNeedRepairHint.1"
+  },
+  "BuildGenerator_AbandonCharPotentialHint": {
+    "Id": "BuildGenerator_AbandonCharPotentialHint",
+    "Text": "UIText.BuildGenerator_AbandonCharPotentialHint.1"
+  },
+  "BuildGenerator_CharPotentialUnSaveHint": {
+    "Id": "BuildGenerator_CharPotentialUnSaveHint",
+    "Text": "UIText.BuildGenerator_CharPotentialUnSaveHint.1"
+  },
+  "BuildGenerator_ClearCharPotentialHint": {
+    "Id": "BuildGenerator_ClearCharPotentialHint",
+    "Text": "UIText.BuildGenerator_ClearCharPotentialHint.1"
+  },
+  "BuildGenerator_BtnRepair": {
+    "Id": "BuildGenerator_BtnRepair",
+    "Text": "UIText.BuildGenerator_BtnRepair.1"
+  },
+  "BuildGenerator_DiscClearFormationHint": {
+    "Id": "BuildGenerator_DiscClearFormationHint",
+    "Text": "UIText.BuildGenerator_DiscClearFormationHint.1"
+  },
+  "BuildGenerator_DiscFastFormationNeedCharHint": {
+    "Id": "BuildGenerator_DiscFastFormationNeedCharHint",
+    "Text": "UIText.BuildGenerator_DiscFastFormationNeedCharHint.1"
+  },
+  "BuildGenerator_DiscPotentialUnSaveHint": {
+    "Id": "BuildGenerator_DiscPotentialUnSaveHint",
+    "Text": "UIText.BuildGenerator_DiscPotentialUnSaveHint.1"
+  },
+  "BuildGenerator_NotePotentialUnSaveHint": {
+    "Id": "BuildGenerator_NotePotentialUnSaveHint",
+    "Text": "UIText.BuildGenerator_NotePotentialUnSaveHint.1"
+  },
+  "BuildGenerator_NoteNeedAdujstHint": {
+    "Id": "BuildGenerator_NoteNeedAdujstHint",
+    "Text": "UIText.BuildGenerator_NoteNeedAdujstHint.1"
+  },
+  "BuildGenerator_NoteSelectCountTitle": {
+    "Id": "BuildGenerator_NoteSelectCountTitle",
+    "Text": "UIText.BuildGenerator_NoteSelectCountTitle.1"
+  },
+  "BuildGenerator_NoteLimitHint": {
+    "Id": "BuildGenerator_NoteLimitHint",
+    "Text": "UIText.BuildGenerator_NoteLimitHint.1"
+  },
+  "BuildGenerator_CodePackErr": {
+    "Id": "BuildGenerator_CodePackErr",
+    "Text": "UIText.BuildGenerator_CodePackErr.1"
+  },
+  "BuildGenerator_CodePackSuc": {
+    "Id": "BuildGenerator_CodePackSuc",
+    "Text": "UIText.BuildGenerator_CodePackSuc.1"
+  },
+  "BuildGenerator_EmptyCode": {
+    "Id": "BuildGenerator_EmptyCode",
+    "Text": "UIText.BuildGenerator_EmptyCode.1"
+  },
+  "BuildGenerator_ImportTips": {
+    "Id": "BuildGenerator_ImportTips",
+    "Text": "UIText.BuildGenerator_ImportTips.1"
+  },
+  "BuildGenerator_MinPotentialLevel": {
+    "Id": "BuildGenerator_MinPotentialLevel",
+    "Text": "UIText.BuildGenerator_MinPotentialLevel.1"
+  },
+  "BuildGenerator_MaxPotentialLevel": {
+    "Id": "BuildGenerator_MaxPotentialLevel",
+    "Text": "UIText.BuildGenerator_MaxPotentialLevel.1"
+  },
+  "BuildGenerator_MaxSinglePotentialLevel": {
+    "Id": "BuildGenerator_MaxSinglePotentialLevel",
+    "Text": "UIText.BuildGenerator_MaxSinglePotentialLevel.1"
+  },
+  "BuildGenerator_GenerateBtnTitle": {
+    "Id": "BuildGenerator_GenerateBtnTitle",
+    "Text": "UIText.BuildGenerator_GenerateBtnTitle.1"
+  },
+  "BuildGenerator_ClearBtnTitle": {
+    "Id": "BuildGenerator_ClearBtnTitle",
+    "Text": "UIText.BuildGenerator_ClearBtnTitle.1"
+  },
+  "BuildGenerator_CharPotentialTypeTitle": {
+    "Id": "BuildGenerator_CharPotentialTypeTitle",
+    "Text": "UIText.BuildGenerator_CharPotentialTypeTitle.1"
+  },
+  "BuildGenerator_NoteCountHint": {
+    "Id": "BuildGenerator_NoteCountHint",
+    "Text": "UIText.BuildGenerator_NoteCountHint.1"
+  },
+  "BuildGenerator_BuildCountLimit": {
+    "Id": "BuildGenerator_BuildCountLimit",
+    "Text": "UIText.BuildGenerator_BuildCountLimit.1"
+  },
+  "BuildGenerator_Import_Title": {
+    "Id": "BuildGenerator_Import_Title",
+    "Text": "UIText.BuildGenerator_Import_Title.1"
+  },
+  "BuildGenerator_Import_Input": {
+    "Id": "BuildGenerator_Import_Input",
+    "Text": "UIText.BuildGenerator_Import_Input.1"
+  },
+  "BuildGenerator_NoteCountTips1": {
+    "Id": "BuildGenerator_NoteCountTips1",
+    "Text": "UIText.BuildGenerator_NoteCountTips1.1"
+  },
+  "BuildGenerator_NoteCountTips2": {
+    "Id": "BuildGenerator_NoteCountTips2",
+    "Text": "UIText.BuildGenerator_NoteCountTips2.1"
+  },
+  "BuildGenerator_NoteCountTips3": {
+    "Id": "BuildGenerator_NoteCountTips3",
+    "Text": "UIText.BuildGenerator_NoteCountTips3.1"
+  },
+  "StarTower_Build_Share": {
+    "Id": "StarTower_Build_Share",
+    "Text": "UIText.StarTower_Build_Share.1"
+  },
+  "MainView_Training": {
+    "Id": "MainView_Training",
+    "Text": "UIText.MainView_Training.1"
+  },
+  "MainView_BuildGenerator": {
+    "Id": "MainView_BuildGenerator",
+    "Text": "UIText.MainView_BuildGenerator.1"
+  },
   "Activity_SeasonTower_Tip": {
     "Id": "Activity_SeasonTower_Tip",
     "Text": "UIText.Activity_SeasonTower_Tip.1"
@@ -18571,9 +19283,169 @@
     "Id": "Activity_SeaonTower_Des",
     "Text": "UIText.Activity_SeaonTower_Des.1"
   },
+  "BDPreset_NotOwned": {
+    "Id": "BDPreset_NotOwned",
+    "Text": "UIText.BDPreset_NotOwned.1"
+  },
+  "BDPreset_NotOwned_Disc": {
+    "Id": "BDPreset_NotOwned_Disc",
+    "Text": "UIText.BDPreset_NotOwned_Disc.1"
+  },
+  "BDPreset_SelectSwitch_Potential": {
+    "Id": "BDPreset_SelectSwitch_Potential",
+    "Text": "UIText.BDPreset_SelectSwitch_Potential.1"
+  },
+  "BDPreset_SelectSwitch_Disc": {
+    "Id": "BDPreset_SelectSwitch_Disc",
+    "Text": "UIText.BDPreset_SelectSwitch_Disc.1"
+  },
+  "BDPreset_NoneDiscSaveable": {
+    "Id": "BDPreset_NoneDiscSaveable",
+    "Text": "UIText.BDPreset_NoneDiscSaveable.1"
+  },
+  "BDPreset_Select_Disc": {
+    "Id": "BDPreset_Select_Disc",
+    "Text": "UIText.BDPreset_Select_Disc.1"
+  },
+  "BDPreset_Disc_MainSkillNone": {
+    "Id": "BDPreset_Disc_MainSkillNone",
+    "Text": "UIText.BDPreset_Disc_MainSkillNone.1"
+  },
+  "BDPreset_Disc_NoteNeed": {
+    "Id": "BDPreset_Disc_NoteNeed",
+    "Text": "UIText.BDPreset_Disc_NoteNeed.1"
+  },
+  "BDPreset_Disc_NoteNone": {
+    "Id": "BDPreset_Disc_NoteNone",
+    "Text": "UIText.BDPreset_Disc_NoteNone.1"
+  },
+  "BDPreset_Disc_SubSkillNoteNeed": {
+    "Id": "BDPreset_Disc_SubSkillNoteNeed",
+    "Text": "UIText.BDPreset_Disc_SubSkillNoteNeed.1"
+  },
+  "BDPreset_Disc_SubSkillNotSet": {
+    "Id": "BDPreset_Disc_SubSkillNotSet",
+    "Text": "UIText.BDPreset_Disc_SubSkillNotSet.1"
+  },
   "Activity_InfinitySeasonTower_Des": {
     "Id": "Activity_InfinitySeasonTower_Des",
     "Text": "UIText.Activity_InfinitySeasonTower_Des.1"
+  },
+  "StarTower_Potential_Remain_Strengthen_1": {
+    "Id": "StarTower_Potential_Remain_Strengthen_1",
+    "Text": "UIText.StarTower_Potential_Remain_Strengthen_1.1"
+  },
+  "StarTower_Potential_Remain_Strengthen_2": {
+    "Id": "StarTower_Potential_Remain_Strengthen_2",
+    "Text": "UIText.StarTower_Potential_Remain_Strengthen_2.1"
+  },
+  "ChristmasAnniversary_SkinName_1": {
+    "Id": "ChristmasAnniversary_SkinName_1",
+    "Text": "UIText.ChristmasAnniversary_SkinName_1.1"
+  },
+  "ChristmasAnniversary_SkinName_2": {
+    "Id": "ChristmasAnniversary_SkinName_2",
+    "Text": "UIText.ChristmasAnniversary_SkinName_2.1"
+  },
+  "Training_TimeSeconds": {
+    "Id": "Training_TimeSeconds",
+    "Text": "UIText.Training_TimeSeconds.1"
+  },
+  "Training_TimeUnlimited": {
+    "Id": "Training_TimeUnlimited",
+    "Text": "UIText.Training_TimeUnlimited.1"
+  },
+  "Training_SettingsTitle": {
+    "Id": "Training_SettingsTitle",
+    "Text": "UIText.Training_SettingsTitle.1"
+  },
+  "Training_SettingsCancel": {
+    "Id": "Training_SettingsCancel",
+    "Text": "UIText.Training_SettingsCancel.1"
+  },
+  "Training_SettingsConfirm": {
+    "Id": "Training_SettingsConfirm",
+    "Text": "UIText.Training_SettingsConfirm.1"
+  },
+  "Training_SettingsLevel": {
+    "Id": "Training_SettingsLevel",
+    "Text": "UIText.Training_SettingsLevel.1"
+  },
+  "Training_SettingsTime": {
+    "Id": "Training_SettingsTime",
+    "Text": "UIText.Training_SettingsTime.1"
+  },
+  "Training_SettingsAutoEnergy": {
+    "Id": "Training_SettingsAutoEnergy",
+    "Text": "UIText.Training_SettingsAutoEnergy.1"
+  },
+  "Training_SettingsAutoCooldown": {
+    "Id": "Training_SettingsAutoCooldown",
+    "Text": "UIText.Training_SettingsAutoCooldown.1"
+  },
+  "Training_OpenSettings": {
+    "Id": "Training_OpenSettings",
+    "Text": "UIText.Training_OpenSettings.1"
+  },
+  "Training_PauseTitle": {
+    "Id": "Training_PauseTitle",
+    "Text": "UIText.Training_PauseTitle.1"
+  },
+  "Training_ElapsedTime": {
+    "Id": "Training_ElapsedTime",
+    "Text": "UIText.Training_ElapsedTime.1"
+  },
+  "Training_DamageStats": {
+    "Id": "Training_DamageStats",
+    "Text": "UIText.Training_DamageStats.1"
+  },
+  "Training_TotalDamage": {
+    "Id": "Training_TotalDamage",
+    "Text": "UIText.Training_TotalDamage.1"
+  },
+  "Training_Dps": {
+    "Id": "Training_Dps",
+    "Text": "UIText.Training_Dps.1"
+  },
+  "Training_Continue": {
+    "Id": "Training_Continue",
+    "Text": "UIText.Training_Continue.1"
+  },
+  "Training_EndTraining": {
+    "Id": "Training_EndTraining",
+    "Text": "UIText.Training_EndTraining.1"
+  },
+  "Training_Skill": {
+    "Id": "Training_Skill",
+    "Text": "UIText.Training_Skill.1"
+  },
+  "Training_MaxEnergy": {
+    "Id": "Training_MaxEnergy",
+    "Text": "UIText.Training_MaxEnergy.1"
+  },
+  "Training_RefreshSkill": {
+    "Id": "Training_RefreshSkill",
+    "Text": "UIText.Training_RefreshSkill.1"
+  },
+  "Training_RestartBattle": {
+    "Id": "Training_RestartBattle",
+    "Text": "UIText.Training_RestartBattle.1"
+  },
+  "Story_Clue_Unobtained_Tips": {
+    "Id": "Story_Clue_Unobtained_Tips",
+    "Text": "UIText.Story_Clue_Unobtained_Tips.1"
+  },
+  "Baking_Cookies": {
+    "Id": "Baking_Cookies",
+    "Text": "UIText.Baking_Cookies.1"
+  },
+  "Story_Clue_Obtained_Tips": {
+    "Id": "Story_Clue_Obtained_Tips",
+    "Text": "UIText.Story_Clue_Obtained_Tips.1"
+  },
+  "Story_Clue_Title": {
+    "Id": "Story_Clue_Title",
+    "Text": "UIText.Story_Clue_Title.1"
   },
   "Dorm_Default_MusicName": {
     "Id": "Dorm_Default_MusicName",
@@ -19127,6 +19999,14 @@
     "Id": "ItemStype_52",
     "Text": "UIText.ItemStype_52.1"
   },
+  "ItemStype_53": {
+    "Id": "ItemStype_53",
+    "Text": "UIText.ItemStype_53.1"
+  },
+  "ItemStype_54": {
+    "Id": "ItemStype_54",
+    "Text": "UIText.ItemStype_54.1"
+  },
   "ItemStype_55": {
     "Id": "ItemStype_55",
     "Text": "UIText.ItemStype_55.1"
@@ -19138,5 +20018,165 @@
   "DormFriend_Visit": {
     "Id": "DormFriend_Visit",
     "Text": "UIText.DormFriend_Visit.1"
+  },
+  "Dorm_SceneChange_Title": {
+    "Id": "Dorm_SceneChange_Title",
+    "Text": "UIText.Dorm_SceneChange_Title.1"
+  },
+  "Dorm_SceneChange_Btn_Use": {
+    "Id": "Dorm_SceneChange_Btn_Use",
+    "Text": "UIText.Dorm_SceneChange_Btn_Use.1"
+  },
+  "Dorm_SceneChange_Btn_Inuse": {
+    "Id": "Dorm_SceneChange_Btn_Inuse",
+    "Text": "UIText.Dorm_SceneChange_Btn_Inuse.1"
+  },
+  "Dorm_SceneChange_MainmenuBtn": {
+    "Id": "Dorm_SceneChange_MainmenuBtn",
+    "Text": "UIText.Dorm_SceneChange_MainmenuBtn.1"
+  },
+  "Dorm_SceneChange_Hint1": {
+    "Id": "Dorm_SceneChange_Hint1",
+    "Text": "UIText.Dorm_SceneChange_Hint1.1"
+  },
+  "Dorm_SceneChange_Hint2": {
+    "Id": "Dorm_SceneChange_Hint2",
+    "Text": "UIText.Dorm_SceneChange_Hint2.1"
+  },
+  "DormMainMenu_SelectSkin": {
+    "Id": "DormMainMenu_SelectSkin",
+    "Text": "UIText.DormMainMenu_SelectSkin.1"
+  },
+  "Dorm_SelectSkin_CurSkin": {
+    "Id": "Dorm_SelectSkin_CurSkin",
+    "Text": "UIText.Dorm_SelectSkin_CurSkin.1"
+  },
+  "Dorm_SelectSkin_Confirm": {
+    "Id": "Dorm_SelectSkin_Confirm",
+    "Text": "UIText.Dorm_SelectSkin_Confirm.1"
+  },
+  "Dorm_SelectSkin_SuccessTips": {
+    "Id": "Dorm_SelectSkin_SuccessTips",
+    "Text": "UIText.Dorm_SelectSkin_SuccessTips.1"
+  },
+  "Dorm_FurnitureCustomization_Title1": {
+    "Id": "Dorm_FurnitureCustomization_Title1",
+    "Text": "UIText.Dorm_FurnitureCustomization_Title1.1"
+  },
+  "Dorm_FurnitureCustomization_Title2": {
+    "Id": "Dorm_FurnitureCustomization_Title2",
+    "Text": "UIText.Dorm_FurnitureCustomization_Title2.1"
+  },
+  "Dorm_FurnitureCustomization_Title3": {
+    "Id": "Dorm_FurnitureCustomization_Title3",
+    "Text": "UIText.Dorm_FurnitureCustomization_Title3.1"
+  },
+  "DormCustomization_Break": {
+    "Id": "DormCustomization_Break",
+    "Text": "UIText.DormCustomization_Break.1"
+  },
+  "DormCustomization_Make": {
+    "Id": "DormCustomization_Make",
+    "Text": "UIText.DormCustomization_Make.1"
+  },
+  "DormCustomization_BatchBreak": {
+    "Id": "DormCustomization_BatchBreak",
+    "Text": "UIText.DormCustomization_BatchBreak.1"
+  },
+  "DormCustomization_BatchMake": {
+    "Id": "DormCustomization_BatchMake",
+    "Text": "UIText.DormCustomization_BatchMake.1"
+  },
+  "DormCustomization_DisHint": {
+    "Id": "DormCustomization_DisHint",
+    "Text": "UIText.DormCustomization_DisHint.1"
+  },
+  "DormCustomization_MakeCoinNotEnough": {
+    "Id": "DormCustomization_MakeCoinNotEnough",
+    "Text": "UIText.DormCustomization_MakeCoinNotEnough.1"
+  },
+  "DormCustomization_BreakFreeNotEnough": {
+    "Id": "DormCustomization_BreakFreeNotEnough",
+    "Text": "UIText.DormCustomization_BreakFreeNotEnough.1"
+  },
+  "DormCustomization_BreakKeepOne": {
+    "Id": "DormCustomization_BreakKeepOne",
+    "Text": "UIText.DormCustomization_BreakKeepOne.1"
+  },
+  "DormCustomization_SelLimit": {
+    "Id": "DormCustomization_SelLimit",
+    "Text": "UIText.DormCustomization_SelLimit.1"
+  },
+  "DormCustomization_DetailConfirm": {
+    "Id": "DormCustomization_DetailConfirm",
+    "Text": "UIText.DormCustomization_DetailConfirm.1"
+  },
+  "DormCustomization_DetailConfirm2": {
+    "Id": "DormCustomization_DetailConfirm2",
+    "Text": "UIText.DormCustomization_DetailConfirm2.1"
+  },
+  "Dorm_CustomizationTitle": {
+    "Id": "Dorm_CustomizationTitle",
+    "Text": "UIText.Dorm_CustomizationTitle.1"
+  },
+  "Dorm_CustomizationBreakTips": {
+    "Id": "Dorm_CustomizationBreakTips",
+    "Text": "UIText.Dorm_CustomizationBreakTips.1"
+  },
+  "Dorm_CustomizationMainToggle1": {
+    "Id": "Dorm_CustomizationMainToggle1",
+    "Text": "UIText.Dorm_CustomizationMainToggle1.1"
+  },
+  "Dorm_CustomizationMainToggle2": {
+    "Id": "Dorm_CustomizationMainToggle2",
+    "Text": "UIText.Dorm_CustomizationMainToggle2.1"
+  },
+  "Dorm_CustomizationBtnTitle": {
+    "Id": "Dorm_CustomizationBtnTitle",
+    "Text": "UIText.Dorm_CustomizationBtnTitle.1"
+  },
+  "Dorm_RoomDefault": {
+    "Id": "Dorm_RoomDefault",
+    "Text": "UIText.Dorm_RoomDefault.1"
+  },
+  "Dorm_RoomSetDefault": {
+    "Id": "Dorm_RoomSetDefault",
+    "Text": "UIText.Dorm_RoomSetDefault.1"
+  },
+  "Dorm_ShopSetTips": {
+    "Id": "Dorm_ShopSetTips",
+    "Text": "UIText.Dorm_ShopSetTips.1"
+  },
+  "Dorm_FurnitureInterTips": {
+    "Id": "Dorm_FurnitureInterTips",
+    "Text": "UIText.Dorm_FurnitureInterTips.1"
+  },
+  "DormCustomization_SelLimit1": {
+    "Id": "DormCustomization_SelLimit1",
+    "Text": "UIText.DormCustomization_SelLimit1.1"
+  },
+  "DormCustomization_SelLimit2": {
+    "Id": "DormCustomization_SelLimit2",
+    "Text": "UIText.DormCustomization_SelLimit2.1"
+  },
+  "DormCustomization_BatchTitle1": {
+    "Id": "DormCustomization_BatchTitle1",
+    "Text": "UIText.DormCustomization_BatchTitle1.1"
+  },
+  "DormCustomization_BatchTitle2": {
+    "Id": "DormCustomization_BatchTitle2",
+    "Text": "UIText.DormCustomization_BatchTitle2.1"
+  },
+  "DormCustomization_ItemMaxMark": {
+    "Id": "DormCustomization_ItemMaxMark",
+    "Text": "UIText.DormCustomization_ItemMaxMark.1"
+  },
+  "DormCustomization_BatchChangeTogHint": {
+    "Id": "DormCustomization_BatchChangeTogHint",
+    "Text": "UIText.DormCustomization_BatchChangeTogHint.1"
+  },
+  "DormCustomization_ItemCountTitle": {
+    "Id": "DormCustomization_ItemCountTitle",
+    "Text": "UIText.DormCustomization_ItemCountTitle.1"
   }
 }

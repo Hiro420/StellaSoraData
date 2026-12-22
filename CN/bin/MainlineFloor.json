@@ -868,13 +868,490 @@
     "MonsterLv": 1,
     "LevelScript": "AIScript.LevelAndGroupController.Level.DcValueActivity_LevelController"
   },
-  "9920313": {
-    "Id": 9920313,
+  "9920314": {
+    "Id": 9920314,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_009_A_01",
+    "ConfigPrefabName": "StoryActivity_19_009_A_N1",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920315": {
+    "Id": 9920315,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_011_A_01",
+    "ConfigPrefabName": "StoryActivity_19_011_A_N2",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920316": {
+    "Id": 9920316,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_007_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_007_A_Mir_N3",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920317": {
+    "Id": 9920317,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_013_A_01",
+    "ConfigPrefabName": "StoryActivity_19_013_A_N4",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920318": {
+    "Id": 9920318,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_011_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_011_A_Mir_N5",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920319": {
+    "Id": 9920319,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_006_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_006_A_Mir_N6",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920320": {
+    "Id": 9920320,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_007_A_01",
+    "ConfigPrefabName": "StoryActivity_19_007_A_N7",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920321": {
+    "Id": 9920321,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_013_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_013_A_Mir_N8",
+    "Theme": 491,
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920322": {
+    "Id": 9920322,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_009_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_009_A_Mir_N9",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920323": {
+    "Id": 9920323,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_006_A_01",
+    "ConfigPrefabName": "StoryActivity_19_006_A_N10",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920324": {
+    "Id": 9920324,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_011_A_01",
+    "ConfigPrefabName": "StoryActivity_19_011_A_N11",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920325": {
+    "Id": 9920325,
     "SceneName": "Levels/Main/Forest/Forest02",
-    "ConfigPrefabName": "StoryActivity_19_Boss_C4",
+    "ConfigPrefabName": "StoryActivity_19_Boss_N12",
     "Theme": 492,
-    "BGM": "forest_combatElite_setState",
-    "LeaveTriggerEvent": "amb_forest_all_stop",
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
     "MonsterLv": 1
+  },
+  "9920326": {
+    "Id": 9920326,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_013_A_01",
+    "ConfigPrefabName": "StoryActivity_19_013_A_H1",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920327": {
+    "Id": 9920327,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_006_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_006_A_Mir_H2",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920328": {
+    "Id": 9920328,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_009_A_01",
+    "ConfigPrefabName": "StoryActivity_19_009_A_H3",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920329": {
+    "Id": 9920329,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_011_A_01",
+    "ConfigPrefabName": "StoryActivity_19_011_A_H4",
+    "Theme": 491,
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920330": {
+    "Id": 9920330,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_007_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_007_A_Mir_H5",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920331": {
+    "Id": 9920331,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_006_A_01",
+    "ConfigPrefabName": "StoryActivity_19_006_A_H6",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920332": {
+    "Id": 9920332,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_013_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_013_A_Mir_H7",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920333": {
+    "Id": 9920333,
+    "SceneName": "Levels/Main/Forest/Forest02",
+    "ConfigPrefabName": "StoryActivity_19_Boss_H8",
+    "Theme": 492,
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1
+  },
+  "9920334": {
+    "Id": 9920334,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_011_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_011_A_Mir_C1",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920335": {
+    "Id": 9920335,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_007_A_01",
+    "ConfigPrefabName": "StoryActivity_19_007_A_C2",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920336": {
+    "Id": 9920336,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_006_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_19_006_A_Mir_C3",
+    "Theme": 491,
+    "BGM": "amb_900001_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920337": {
+    "Id": 9920337,
+    "SceneName": "Levels/StoryActivity/StoryActivity_19/StoryActivity_19_013_A_01",
+    "ConfigPrefabName": "StoryActivity_19_013_A_C4",
+    "Theme": 491,
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "MonsterLv": 1,
+    "LevelScript": "AIScript.LevelAndGroupController.Level.FyActivity_LevelController"
+  },
+  "9920338": {
+    "Id": 9920338,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_007_A_01",
+    "ConfigPrefabName": "StoryActivity_20_007_A_01_N1",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920339": {
+    "Id": 9920339,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_014_A_01",
+    "ConfigPrefabName": "StoryActivity_20_014_A_01_N2",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920340": {
+    "Id": 9920340,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_010_B_01",
+    "ConfigPrefabName": "StoryActivity_20_010_B_01_N3",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920341": {
+    "Id": 9920341,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_003_A_01",
+    "ConfigPrefabName": "StoryActivity_20_003_A_01_N4",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920342": {
+    "Id": 9920342,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_015_A_01",
+    "ConfigPrefabName": "StoryActivity_20_015_A_01_N5",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920343": {
+    "Id": 9920343,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_010_B_01",
+    "ConfigPrefabName": "StoryActivity_20_010_B_01_N6",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920344": {
+    "Id": 9920344,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_007_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_007_A_01_Mir_N7",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920345": {
+    "Id": 9920345,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_D_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_D_01_N8",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatQie_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920346": {
+    "Id": 9920346,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_015_A_01",
+    "ConfigPrefabName": "StoryActivity_20_015_A_01_N9",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920347": {
+    "Id": 9920347,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_014_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_014_A_01_Mir_N10",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920348": {
+    "Id": 9920348,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_007_A_01",
+    "ConfigPrefabName": "StoryActivity_20_007_A_01_N11",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920349": {
+    "Id": 9920349,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_C_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_C_01_N12",
+    "Theme": 497,
+    "BGM": "mode_christmas_combatTalou_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_m32001_base_Born"
+  },
+  "9920350": {
+    "Id": 9920350,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_007_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_007_A_01_Mir_H1",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920351": {
+    "Id": 9920351,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_015_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_015_A_01_Mir_H2",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920352": {
+    "Id": 9920352,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_003_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_003_A_01_Mir_H3",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920353": {
+    "Id": 9920353,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_D_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_D_01_H4",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatQie_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920354": {
+    "Id": 9920354,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_003_A_01",
+    "ConfigPrefabName": "StoryActivity_20_003_A_01_H5",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920355": {
+    "Id": 9920355,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_014_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_014_A_01_Mir_H6",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920356": {
+    "Id": 9920356,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_014_A_01",
+    "ConfigPrefabName": "StoryActivity_20_014_A_01_H7",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920357": {
+    "Id": 9920357,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_C_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_C_01_H8",
+    "Theme": 497,
+    "BGM": "mode_christmas_combatTalou_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_m32001_base_Born"
+  },
+  "9920358": {
+    "Id": 9920358,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_015_A_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_015_A_01_Mir_C1",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920359": {
+    "Id": 9920359,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_D_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_D_01_C2",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatQie_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920360": {
+    "Id": 9920360,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_010_B_01_Mir",
+    "ConfigPrefabName": "StoryActivity_20_010_B_01_Mir_C3",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920361": {
+    "Id": 9920361,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_C_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_C_01_C4",
+    "Theme": 497,
+    "BGM": "mode_christmas_combatTalou_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_m32001_base_Born"
+  },
+  "9920362": {
+    "Id": 9920362,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_007_A_01",
+    "ConfigPrefabName": "StoryActivity_20_007_A_01_Story1",
+    "Theme": 496,
+    "BGM": "mode_christmas_combatNormal_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1
+  },
+  "9920363": {
+    "Id": 9920363,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_C_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_C_01_Story2",
+    "Theme": 497,
+    "BGM": "mode_christmas_combatTalou_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_m32001_base_Born"
+  },
+  "9920364": {
+    "Id": 9920364,
+    "SceneName": "Levels/StoryActivity/StoryActivity_20/StoryActivity_20_Boss_C_01",
+    "ConfigPrefabName": "StoryActivity_20_Boss_C_01_test",
+    "Theme": 497,
+    "BGM": "mode_christmas_combatTalou_setState",
+    "LeaveTriggerEvent": "amb_christmas_all_stop",
+    "MonsterLv": 1,
+    "IntroCutscene": "fx_m32001_base_Born"
   }
 }

@@ -14518,5 +14518,855 @@
     "ThreeStarDesc": "ActivityLevelsLevel.1140304.5",
     "Desc": "ActivityLevelsLevel.1140304.2",
     "CompleteRewardPreview": "[[2,100,1],[73119,500,1],[1,500000,1]]"
+  },
+  "2050101": {
+    "Id": 2050101,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050101.1",
+    "Type": 1,
+    "Difficulty": 1,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "FloorId": [
+      302001
+    ],
+    "PreviewMonsterGroupId": 302001,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 5,
+    "SuggestedPower": 10,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050101.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050101.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050101.5",
+    "Desc": "ActivityLevelsLevel.2050101.2",
+    "CompleteRewardPreview": "[[73120,1200,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050102": {
+    "Id": 2050102,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050102.1",
+    "Type": 1,
+    "Difficulty": 2,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050101,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302002
+    ],
+    "PreviewMonsterGroupId": 302002,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 6,
+    "SuggestedPower": 10,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050102.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050102.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050102.5",
+    "Desc": "ActivityLevelsLevel.2050102.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050103": {
+    "Id": 2050103,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050103.1",
+    "Type": 1,
+    "Difficulty": 3,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050102,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302003
+    ],
+    "PreviewMonsterGroupId": 302003,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 7,
+    "SuggestedPower": 15,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050103.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050103.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050103.5",
+    "Desc": "ActivityLevelsLevel.2050103.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050104": {
+    "Id": 2050104,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050104.1",
+    "Type": 1,
+    "Difficulty": 4,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050103,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302004
+    ],
+    "PreviewMonsterGroupId": 302004,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 8,
+    "SuggestedPower": 15,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050104.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050104.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050104.5",
+    "Desc": "ActivityLevelsLevel.2050104.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050105": {
+    "Id": 2050105,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050105.1",
+    "Type": 1,
+    "Difficulty": 5,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050104,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302005
+    ],
+    "PreviewMonsterGroupId": 302005,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 9,
+    "SuggestedPower": 20,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050105.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050105.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050105.5",
+    "Desc": "ActivityLevelsLevel.2050105.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050106": {
+    "Id": 2050106,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050106.1",
+    "Type": 1,
+    "Difficulty": 6,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050105,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302006
+    ],
+    "PreviewMonsterGroupId": 302006,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 9,
+    "SuggestedPower": 20,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050106.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050106.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050106.5",
+    "Desc": "ActivityLevelsLevel.2050106.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050107": {
+    "Id": 2050107,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050107.1",
+    "Type": 1,
+    "Difficulty": 7,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050106,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302007
+    ],
+    "PreviewMonsterGroupId": 302007,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 10,
+    "SuggestedPower": 20,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050107.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050107.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050107.5",
+    "Desc": "ActivityLevelsLevel.2050107.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050108": {
+    "Id": 2050108,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050108.1",
+    "Type": 1,
+    "Difficulty": 8,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050107,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302008
+    ],
+    "PreviewMonsterGroupId": 302008,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 10,
+    "SuggestedPower": 20,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050108.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050108.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050108.5",
+    "Desc": "ActivityLevelsLevel.2050108.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050109": {
+    "Id": 2050109,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050109.1",
+    "Type": 1,
+    "Difficulty": 9,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050108,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302009
+    ],
+    "PreviewMonsterGroupId": 302009,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 11,
+    "SuggestedPower": 25,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050109.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050109.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050109.5",
+    "Desc": "ActivityLevelsLevel.2050109.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050110": {
+    "Id": 2050110,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050110.1",
+    "Type": 1,
+    "Difficulty": 10,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050109,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302010
+    ],
+    "PreviewMonsterGroupId": 302010,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 11,
+    "SuggestedPower": 25,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050110.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050110.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050110.5",
+    "Desc": "ActivityLevelsLevel.2050110.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050111": {
+    "Id": 2050111,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050111.1",
+    "Type": 1,
+    "Difficulty": 11,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050110,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302011
+    ],
+    "PreviewMonsterGroupId": 302011,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 12,
+    "SuggestedPower": 30,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050111.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050111.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050111.5",
+    "Desc": "ActivityLevelsLevel.2050111.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050112": {
+    "Id": 2050112,
+    "ActivityId": 2010501,
+    "Name": "ActivityLevelsLevel.2050112.1",
+    "Type": 1,
+    "Difficulty": 12,
+    "EnergyConsume": 30,
+    "EnergyConsumeOnRetry": true,
+    "PreLevelId": 2050111,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302012
+    ],
+    "PreviewMonsterGroupId": 302012,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 12,
+    "SuggestedPower": 30,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      150
+    ],
+    "TwoStarCondition": [
+      120
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050112.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050112.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050112.5",
+    "Desc": "ActivityLevelsLevel.2050112.2",
+    "CompleteRewardPreview": "[[73120,1500,1],[73120,500,0]]",
+    "ThreeStarSweep": true
+  },
+  "2050201": {
+    "Id": 2050201,
+    "ActivityId": 2010501,
+    "DayOpen": 6,
+    "Name": "ActivityLevelsLevel.2050201.1",
+    "Type": 2,
+    "Difficulty": 1,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050112,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302013
+    ],
+    "PreviewMonsterGroupId": 302013,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 14,
+    "SuggestedPower": 45,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050201.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050201.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050201.5",
+    "Desc": "ActivityLevelsLevel.2050201.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050202": {
+    "Id": 2050202,
+    "ActivityId": 2010501,
+    "DayOpen": 6,
+    "Name": "ActivityLevelsLevel.2050202.1",
+    "Type": 2,
+    "Difficulty": 2,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050201,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302014
+    ],
+    "PreviewMonsterGroupId": 302014,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 14,
+    "SuggestedPower": 45,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050202.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050202.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050202.5",
+    "Desc": "ActivityLevelsLevel.2050202.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050203": {
+    "Id": 2050203,
+    "ActivityId": 2010501,
+    "DayOpen": 6,
+    "Name": "ActivityLevelsLevel.2050203.1",
+    "Type": 2,
+    "Difficulty": 3,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050202,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302015
+    ],
+    "PreviewMonsterGroupId": 302015,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 16,
+    "SuggestedPower": 50,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050203.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050203.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050203.5",
+    "Desc": "ActivityLevelsLevel.2050203.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050204": {
+    "Id": 2050204,
+    "ActivityId": 2010501,
+    "DayOpen": 6,
+    "Name": "ActivityLevelsLevel.2050204.1",
+    "Type": 2,
+    "Difficulty": 4,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050203,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302016
+    ],
+    "PreviewMonsterGroupId": 302016,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 16,
+    "SuggestedPower": 50,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050204.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050204.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050204.5",
+    "Desc": "ActivityLevelsLevel.2050204.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050205": {
+    "Id": 2050205,
+    "ActivityId": 2010501,
+    "DayOpen": 7,
+    "Name": "ActivityLevelsLevel.2050205.1",
+    "Type": 2,
+    "Difficulty": 5,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050204,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302017
+    ],
+    "PreviewMonsterGroupId": 302017,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 18,
+    "SuggestedPower": 55,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050205.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050205.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050205.5",
+    "Desc": "ActivityLevelsLevel.2050205.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050206": {
+    "Id": 2050206,
+    "ActivityId": 2010501,
+    "DayOpen": 7,
+    "Name": "ActivityLevelsLevel.2050206.1",
+    "Type": 2,
+    "Difficulty": 6,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050205,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302018
+    ],
+    "PreviewMonsterGroupId": 302018,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 18,
+    "SuggestedPower": 55,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050206.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050206.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050206.5",
+    "Desc": "ActivityLevelsLevel.2050206.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050207": {
+    "Id": 2050207,
+    "ActivityId": 2010501,
+    "DayOpen": 7,
+    "Name": "ActivityLevelsLevel.2050207.1",
+    "Type": 2,
+    "Difficulty": 7,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050206,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302019
+    ],
+    "PreviewMonsterGroupId": 302019,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 20,
+    "SuggestedPower": 60,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050207.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050207.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050207.5",
+    "Desc": "ActivityLevelsLevel.2050207.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050208": {
+    "Id": 2050208,
+    "ActivityId": 2010501,
+    "DayOpen": 7,
+    "Name": "ActivityLevelsLevel.2050208.1",
+    "Type": 2,
+    "Difficulty": 8,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050207,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302020
+    ],
+    "PreviewMonsterGroupId": 302020,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 20,
+    "SuggestedPower": 60,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      150
+    ],
+    "TwoStarCondition": [
+      120
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050208.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050208.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050208.5",
+    "Desc": "ActivityLevelsLevel.2050208.2",
+    "CompleteRewardPreview": "[[73120,1500,1]]"
+  },
+  "2050301": {
+    "Id": 2050301,
+    "ActivityId": 2010501,
+    "DayOpen": 8,
+    "Name": "ActivityLevelsLevel.2050301.1",
+    "Type": 4,
+    "Difficulty": 1,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050208,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302021
+    ],
+    "PreviewMonsterGroupId": 302021,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 28,
+    "SuggestedPower": 90,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050301.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050301.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050301.5",
+    "Desc": "ActivityLevelsLevel.2050301.2",
+    "CompleteRewardPreview": "[[73120,1000,1]]"
+  },
+  "2050302": {
+    "Id": 2050302,
+    "ActivityId": 2010501,
+    "DayOpen": 8,
+    "Name": "ActivityLevelsLevel.2050302.1",
+    "Type": 4,
+    "Difficulty": 2,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050301,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302022
+    ],
+    "PreviewMonsterGroupId": 302022,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 28,
+    "SuggestedPower": 90,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050302.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050302.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050302.5",
+    "Desc": "ActivityLevelsLevel.2050302.2",
+    "CompleteRewardPreview": "[[73120,1000,1]]"
+  },
+  "2050303": {
+    "Id": 2050303,
+    "ActivityId": 2010501,
+    "DayOpen": 8,
+    "Name": "ActivityLevelsLevel.2050303.1",
+    "Type": 4,
+    "Difficulty": 3,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050302,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302023
+    ],
+    "PreviewMonsterGroupId": 302023,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 28,
+    "SuggestedPower": 90,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      120
+    ],
+    "TwoStarCondition": [
+      100
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050303.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050303.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050303.5",
+    "Desc": "ActivityLevelsLevel.2050303.2",
+    "CompleteRewardPreview": "[[73120,1000,1]]"
+  },
+  "2050304": {
+    "Id": 2050304,
+    "ActivityId": 2010501,
+    "DayOpen": 8,
+    "Name": "ActivityLevelsLevel.2050304.1",
+    "Type": 4,
+    "Difficulty": 4,
+    "EnergyConsume": 30,
+    "PreLevelId": 2050303,
+    "PreLevelStar": 1,
+    "FloorId": [
+      302024
+    ],
+    "PreviewMonsterGroupId": 302024,
+    "EET": [
+      7
+    ],
+    "RecommendBuildRank": 28,
+    "SuggestedPower": 90,
+    "StarConditionType": 3,
+    "OneStarCondition": [
+      150
+    ],
+    "TwoStarCondition": [
+      120
+    ],
+    "ThreeStarCondition": [
+      90
+    ],
+    "OneStarDesc": "ActivityLevelsLevel.2050304.3",
+    "TwoStarDesc": "ActivityLevelsLevel.2050304.4",
+    "ThreeStarDesc": "ActivityLevelsLevel.2050304.5",
+    "Desc": "ActivityLevelsLevel.2050304.2",
+    "CompleteRewardPreview": "[[73120,1000,1]]"
   }
 }

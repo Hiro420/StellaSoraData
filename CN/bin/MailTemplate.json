@@ -502,6 +502,36 @@
     "Desc": "MailTemplate.4020.3",
     "Type": 1
   },
+  "4021": {
+    "Id": 4021,
+    "Explanation": "活动结束补偿邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.4021.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.4021.2",
+    "Desc": "MailTemplate.4021.3",
+    "Type": 1
+  },
+  "4022": {
+    "Id": 4022,
+    "Explanation": "活动结束补偿邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.4022.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.4022.2",
+    "Desc": "MailTemplate.4022.3",
+    "Type": 1
+  },
+  "4024": {
+    "Id": 4024,
+    "Explanation": "活动结束补偿邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.4024.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.4024.2",
+    "Desc": "MailTemplate.4024.3",
+    "Type": 1
+  },
   "4027": {
     "Id": 4027,
     "Explanation": "活动结束补偿邮件",
@@ -510,6 +540,16 @@
     "LetterPaper": "background2",
     "Subject": "MailTemplate.4027.2",
     "Desc": "MailTemplate.4027.3",
+    "Type": 1
+  },
+  "4028": {
+    "Id": 4028,
+    "Explanation": "活动结束补偿邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.4028.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.4028.2",
+    "Desc": "MailTemplate.4028.3",
     "Type": 1
   },
   "5001": {
@@ -952,6 +992,36 @@
     "Desc": "MailTemplate.920162.3",
     "Type": 1
   },
+  "910166": {
+    "Id": 910166,
+    "Explanation": "灯火甜蜜蜜，点亮你的夜！卡池关闭提示",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.910166.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.910166.2",
+    "Desc": "MailTemplate.910166.3",
+    "Type": 1
+  },
+  "810166": {
+    "Id": 810166,
+    "Explanation": "灯火甜蜜蜜，点亮你的夜！卡池关闭代币转换邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.810166.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.810166.2",
+    "Desc": "MailTemplate.810166.3",
+    "Type": 1
+  },
+  "820166": {
+    "Id": 820166,
+    "Explanation": "抓住最闪耀的雪愿星！卡池关闭代币转换邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.820166.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.820166.2",
+    "Desc": "MailTemplate.820166.3",
+    "Type": 1
+  },
   "10801": {
     "Id": 10801,
     "Explanation": "心跳！柔光狂想曲 活动结束倒计时邮件",
@@ -1220,6 +1290,36 @@
     "LetterPaper": "background2",
     "Subject": "MailTemplate.11403.2",
     "Desc": "MailTemplate.11403.3",
+    "Type": 1
+  },
+  "20501": {
+    "Id": 20501,
+    "Explanation": "雪夜对决 · 梦幻舞台的嫌疑人X 活动结束倒计时邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.20501.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.20501.2",
+    "Desc": "MailTemplate.20501.3",
+    "Type": 1
+  },
+  "20502": {
+    "Id": 20502,
+    "Explanation": "雪夜对决 · 梦幻舞台的嫌疑人X 活动结束货币转换邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.20502.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.20502.2",
+    "Desc": "MailTemplate.20502.3",
+    "Type": 1
+  },
+  "20503": {
+    "Id": 20503,
+    "Explanation": "雪夜对决 · 梦幻舞台的嫌疑人X 活动任务结束未领取邮件",
+    "Icon": "Icon/Head/head_12501",
+    "Author": "MailTemplate.20503.1",
+    "LetterPaper": "background2",
+    "Subject": "MailTemplate.20503.2",
+    "Desc": "MailTemplate.20503.3",
     "Type": 1
   }
 }

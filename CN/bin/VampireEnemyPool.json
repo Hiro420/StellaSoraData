@@ -1237,27 +1237,291 @@
     "PoolType": 2
   },
   "169": {
+    "PoolId": 1401,
+    "WaveNum": 1,
+    "MonsterLevel": 97,
+    "EnemySetID": 140101,
+    "WaveKeepTime": 30
+  },
+  "170": {
+    "PoolId": 1401,
+    "WaveNum": 2,
+    "MonsterLevel": 98,
+    "EnemySetID": 140102,
+    "WaveKeepTime": 30
+  },
+  "171": {
+    "PoolId": 1401,
+    "WaveNum": 3,
+    "MonsterLevel": 99,
+    "EnemySetID": 140111,
+    "WaveKeepTime": 30
+  },
+  "172": {
+    "PoolId": 1401,
+    "WaveNum": 4,
+    "MonsterLevel": 100,
+    "EnemySetID": 140112,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "173": {
+    "PoolId": 1401,
+    "WaveNum": 5,
+    "MonsterLevel": 101,
+    "EnemySetID": 140113,
+    "WaveKeepTime": 30
+  },
+  "174": {
+    "PoolId": 1401,
+    "WaveNum": 6,
+    "MonsterLevel": 102,
+    "EnemySetID": 140114,
+    "WaveKeepTime": 30
+  },
+  "175": {
+    "PoolId": 1401,
+    "WaveNum": 7,
+    "MonsterLevel": 103,
+    "EnemySetID": 140115,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "176": {
+    "PoolId": 1402,
+    "WaveNum": 1,
+    "MonsterLevel": 104,
+    "EnemySetID": 140201,
+    "WaveKeepTime": 30
+  },
+  "177": {
+    "PoolId": 1402,
+    "WaveNum": 2,
+    "MonsterLevel": 105,
+    "EnemySetID": 140202,
+    "WaveKeepTime": 30
+  },
+  "178": {
+    "PoolId": 1402,
+    "WaveNum": 3,
+    "MonsterLevel": 106,
+    "EnemySetID": 140206,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "179": {
+    "PoolId": 1402,
+    "WaveNum": 4,
+    "MonsterLevel": 107,
+    "EnemySetID": 140208,
+    "WaveKeepTime": 30
+  },
+  "180": {
+    "PoolId": 1402,
+    "WaveNum": 5,
+    "MonsterLevel": 108,
+    "EnemySetID": 140209,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "181": {
+    "PoolId": 1403,
+    "WaveNum": 1,
+    "MonsterLevel": 109,
+    "EnemySetID": 140301,
+    "WaveKeepTime": 30
+  },
+  "182": {
+    "PoolId": 1403,
+    "WaveNum": 2,
+    "MonsterLevel": 110,
+    "EnemySetID": 140302,
+    "WaveKeepTime": 30
+  },
+  "183": {
+    "PoolId": 1403,
+    "WaveNum": 3,
+    "MonsterLevel": 111,
+    "EnemySetID": 140311,
+    "WaveKeepTime": 30
+  },
+  "184": {
+    "PoolId": 1403,
+    "WaveNum": 4,
+    "MonsterLevel": 112,
+    "EnemySetID": 140312,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "185": {
+    "PoolId": 1403,
+    "WaveNum": 5,
+    "MonsterLevel": 113,
+    "EnemySetID": 140313,
+    "WaveKeepTime": 30
+  },
+  "186": {
+    "PoolId": 1403,
+    "WaveNum": 6,
+    "MonsterLevel": 114,
+    "EnemySetID": 140314,
+    "WaveKeepTime": 30
+  },
+  "187": {
+    "PoolId": 1403,
+    "WaveNum": 7,
+    "MonsterLevel": 115,
+    "EnemySetID": 140315,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "188": {
+    "PoolId": 1404,
+    "WaveNum": 1,
+    "MonsterLevel": 116,
+    "EnemySetID": 140401,
+    "WaveKeepTime": 30
+  },
+  "189": {
+    "PoolId": 1404,
+    "WaveNum": 2,
+    "MonsterLevel": 117,
+    "EnemySetID": 140402,
+    "WaveKeepTime": 30
+  },
+  "190": {
+    "PoolId": 1404,
+    "WaveNum": 3,
+    "MonsterLevel": 118,
+    "EnemySetID": 140406,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "191": {
+    "PoolId": 1404,
+    "WaveNum": 4,
+    "MonsterLevel": 119,
+    "EnemySetID": 140408,
+    "WaveKeepTime": 30
+  },
+  "192": {
+    "PoolId": 1404,
+    "WaveNum": 5,
+    "MonsterLevel": 120,
+    "EnemySetID": 140409,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "193": {
+    "PoolId": 1405,
+    "WaveNum": 1,
+    "MonsterLevel": 121,
+    "EnemySetID": 140501,
+    "WaveKeepTime": 30
+  },
+  "194": {
+    "PoolId": 1405,
+    "WaveNum": 2,
+    "MonsterLevel": 122,
+    "EnemySetID": 140502,
+    "WaveKeepTime": 30
+  },
+  "195": {
+    "PoolId": 1405,
+    "WaveNum": 3,
+    "MonsterLevel": 123,
+    "EnemySetID": 140511,
+    "WaveKeepTime": 30
+  },
+  "196": {
+    "PoolId": 1405,
+    "WaveNum": 4,
+    "MonsterLevel": 124,
+    "EnemySetID": 140512,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "197": {
+    "PoolId": 1405,
+    "WaveNum": 5,
+    "MonsterLevel": 125,
+    "EnemySetID": 140513,
+    "WaveKeepTime": 30
+  },
+  "198": {
+    "PoolId": 1405,
+    "WaveNum": 6,
+    "MonsterLevel": 126,
+    "EnemySetID": 140514,
+    "WaveKeepTime": 30
+  },
+  "199": {
+    "PoolId": 1405,
+    "WaveNum": 7,
+    "MonsterLevel": 127,
+    "EnemySetID": 140515,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "200": {
+    "PoolId": 1406,
+    "WaveNum": 1,
+    "MonsterLevel": 128,
+    "EnemySetID": 140601,
+    "WaveKeepTime": 30
+  },
+  "201": {
+    "PoolId": 1406,
+    "WaveNum": 2,
+    "MonsterLevel": 129,
+    "EnemySetID": 140602,
+    "WaveKeepTime": 30
+  },
+  "202": {
+    "PoolId": 1406,
+    "WaveNum": 3,
+    "MonsterLevel": 130,
+    "EnemySetID": 140606,
+    "WaveKeepTime": 30,
+    "PoolType": 1
+  },
+  "203": {
+    "PoolId": 1406,
+    "WaveNum": 4,
+    "MonsterLevel": 131,
+    "EnemySetID": 140608,
+    "WaveKeepTime": 30
+  },
+  "204": {
+    "PoolId": 1406,
+    "WaveNum": 5,
+    "MonsterLevel": 132,
+    "EnemySetID": 140609,
+    "WaveKeepTime": 60,
+    "PoolType": 2
+  },
+  "205": {
     "PoolId": 1005,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 100501,
     "WaveKeepTime": 30
   },
-  "170": {
+  "206": {
     "PoolId": 1005,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 100502,
     "WaveKeepTime": 30
   },
-  "171": {
+  "207": {
     "PoolId": 1005,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 100511,
     "WaveKeepTime": 30
   },
-  "172": {
+  "208": {
     "PoolId": 1005,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -1265,21 +1529,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "173": {
+  "209": {
     "PoolId": 1005,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 100513,
     "WaveKeepTime": 30
   },
-  "174": {
+  "210": {
     "PoolId": 1005,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 100514,
     "WaveKeepTime": 30
   },
-  "175": {
+  "211": {
     "PoolId": 1005,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -1287,21 +1551,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "176": {
+  "212": {
     "PoolId": 1006,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 100601,
     "WaveKeepTime": 30
   },
-  "177": {
+  "213": {
     "PoolId": 1006,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 100602,
     "WaveKeepTime": 30
   },
-  "178": {
+  "214": {
     "PoolId": 1006,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -1309,14 +1573,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "179": {
+  "215": {
     "PoolId": 1006,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 100608,
     "WaveKeepTime": 30
   },
-  "180": {
+  "216": {
     "PoolId": 1006,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -1324,28 +1588,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "181": {
+  "217": {
     "PoolId": 1015,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 101501,
     "WaveKeepTime": 30
   },
-  "182": {
+  "218": {
     "PoolId": 1015,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 101502,
     "WaveKeepTime": 30
   },
-  "183": {
+  "219": {
     "PoolId": 1015,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 101511,
     "WaveKeepTime": 30
   },
-  "184": {
+  "220": {
     "PoolId": 1015,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -1353,21 +1617,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "185": {
+  "221": {
     "PoolId": 1015,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 101513,
     "WaveKeepTime": 30
   },
-  "186": {
+  "222": {
     "PoolId": 1015,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 101514,
     "WaveKeepTime": 30
   },
-  "187": {
+  "223": {
     "PoolId": 1015,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -1375,21 +1639,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "188": {
+  "224": {
     "PoolId": 1016,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 101601,
     "WaveKeepTime": 30
   },
-  "189": {
+  "225": {
     "PoolId": 1016,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 101602,
     "WaveKeepTime": 30
   },
-  "190": {
+  "226": {
     "PoolId": 1016,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -1397,14 +1661,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "191": {
+  "227": {
     "PoolId": 1016,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 101608,
     "WaveKeepTime": 30
   },
-  "192": {
+  "228": {
     "PoolId": 1016,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -1412,28 +1676,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "193": {
+  "229": {
     "PoolId": 1025,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 102501,
     "WaveKeepTime": 30
   },
-  "194": {
+  "230": {
     "PoolId": 1025,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 102502,
     "WaveKeepTime": 30
   },
-  "195": {
+  "231": {
     "PoolId": 1025,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 102511,
     "WaveKeepTime": 30
   },
-  "196": {
+  "232": {
     "PoolId": 1025,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -1441,21 +1705,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "197": {
+  "233": {
     "PoolId": 1025,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 102513,
     "WaveKeepTime": 30
   },
-  "198": {
+  "234": {
     "PoolId": 1025,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 102514,
     "WaveKeepTime": 30
   },
-  "199": {
+  "235": {
     "PoolId": 1025,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -1463,21 +1727,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "200": {
+  "236": {
     "PoolId": 1026,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 102601,
     "WaveKeepTime": 30
   },
-  "201": {
+  "237": {
     "PoolId": 1026,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 102602,
     "WaveKeepTime": 30
   },
-  "202": {
+  "238": {
     "PoolId": 1026,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -1485,14 +1749,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "203": {
+  "239": {
     "PoolId": 1026,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 102608,
     "WaveKeepTime": 30
   },
-  "204": {
+  "240": {
     "PoolId": 1026,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -1500,28 +1764,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "205": {
+  "241": {
     "PoolId": 1035,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 103501,
     "WaveKeepTime": 30
   },
-  "206": {
+  "242": {
     "PoolId": 1035,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 103502,
     "WaveKeepTime": 30
   },
-  "207": {
+  "243": {
     "PoolId": 1035,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 103511,
     "WaveKeepTime": 30
   },
-  "208": {
+  "244": {
     "PoolId": 1035,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -1529,21 +1793,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "209": {
+  "245": {
     "PoolId": 1035,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 103513,
     "WaveKeepTime": 30
   },
-  "210": {
+  "246": {
     "PoolId": 1035,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 103514,
     "WaveKeepTime": 30
   },
-  "211": {
+  "247": {
     "PoolId": 1035,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -1551,21 +1815,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "212": {
+  "248": {
     "PoolId": 1036,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 103601,
     "WaveKeepTime": 30
   },
-  "213": {
+  "249": {
     "PoolId": 1036,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 103602,
     "WaveKeepTime": 30
   },
-  "214": {
+  "250": {
     "PoolId": 1036,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -1573,14 +1837,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "215": {
+  "251": {
     "PoolId": 1036,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 103608,
     "WaveKeepTime": 30
   },
-  "216": {
+  "252": {
     "PoolId": 1036,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -1588,28 +1852,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "217": {
+  "253": {
     "PoolId": 1045,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 104501,
     "WaveKeepTime": 30
   },
-  "218": {
+  "254": {
     "PoolId": 1045,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 104502,
     "WaveKeepTime": 30
   },
-  "219": {
+  "255": {
     "PoolId": 1045,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 104511,
     "WaveKeepTime": 30
   },
-  "220": {
+  "256": {
     "PoolId": 1045,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -1617,21 +1881,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "221": {
+  "257": {
     "PoolId": 1045,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 104513,
     "WaveKeepTime": 30
   },
-  "222": {
+  "258": {
     "PoolId": 1045,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 104514,
     "WaveKeepTime": 30
   },
-  "223": {
+  "259": {
     "PoolId": 1045,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -1639,21 +1903,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "224": {
+  "260": {
     "PoolId": 1046,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 104601,
     "WaveKeepTime": 30
   },
-  "225": {
+  "261": {
     "PoolId": 1046,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 104602,
     "WaveKeepTime": 30
   },
-  "226": {
+  "262": {
     "PoolId": 1046,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -1661,14 +1925,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "227": {
+  "263": {
     "PoolId": 1046,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 104608,
     "WaveKeepTime": 30
   },
-  "228": {
+  "264": {
     "PoolId": 1046,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -1676,28 +1940,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "229": {
+  "265": {
     "PoolId": 1055,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 105501,
     "WaveKeepTime": 30
   },
-  "230": {
+  "266": {
     "PoolId": 1055,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 105502,
     "WaveKeepTime": 30
   },
-  "231": {
+  "267": {
     "PoolId": 1055,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 105511,
     "WaveKeepTime": 30
   },
-  "232": {
+  "268": {
     "PoolId": 1055,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -1705,21 +1969,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "233": {
+  "269": {
     "PoolId": 1055,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 105513,
     "WaveKeepTime": 30
   },
-  "234": {
+  "270": {
     "PoolId": 1055,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 105514,
     "WaveKeepTime": 30
   },
-  "235": {
+  "271": {
     "PoolId": 1055,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -1727,21 +1991,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "236": {
+  "272": {
     "PoolId": 1056,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 105601,
     "WaveKeepTime": 30
   },
-  "237": {
+  "273": {
     "PoolId": 1056,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 105602,
     "WaveKeepTime": 30
   },
-  "238": {
+  "274": {
     "PoolId": 1056,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -1749,14 +2013,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "239": {
+  "275": {
     "PoolId": 1056,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 105608,
     "WaveKeepTime": 30
   },
-  "240": {
+  "276": {
     "PoolId": 1056,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -1764,28 +2028,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "241": {
+  "277": {
     "PoolId": 1095,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 109501,
     "WaveKeepTime": 30
   },
-  "242": {
+  "278": {
     "PoolId": 1095,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 109502,
     "WaveKeepTime": 30
   },
-  "243": {
+  "279": {
     "PoolId": 1095,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 109511,
     "WaveKeepTime": 30
   },
-  "244": {
+  "280": {
     "PoolId": 1095,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -1793,21 +2057,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "245": {
+  "281": {
     "PoolId": 1095,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 109513,
     "WaveKeepTime": 30
   },
-  "246": {
+  "282": {
     "PoolId": 1095,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 109514,
     "WaveKeepTime": 30
   },
-  "247": {
+  "283": {
     "PoolId": 1095,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -1815,21 +2079,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "248": {
+  "284": {
     "PoolId": 1096,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 109601,
     "WaveKeepTime": 30
   },
-  "249": {
+  "285": {
     "PoolId": 1096,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 109602,
     "WaveKeepTime": 30
   },
-  "250": {
+  "286": {
     "PoolId": 1096,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -1837,14 +2101,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "251": {
+  "287": {
     "PoolId": 1096,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 109608,
     "WaveKeepTime": 30
   },
-  "252": {
+  "288": {
     "PoolId": 1096,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -1852,28 +2116,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "253": {
+  "289": {
     "PoolId": 1195,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 119501,
     "WaveKeepTime": 30
   },
-  "254": {
+  "290": {
     "PoolId": 1195,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 119502,
     "WaveKeepTime": 30
   },
-  "255": {
+  "291": {
     "PoolId": 1195,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 119511,
     "WaveKeepTime": 30
   },
-  "256": {
+  "292": {
     "PoolId": 1195,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -1881,21 +2145,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "257": {
+  "293": {
     "PoolId": 1195,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 119513,
     "WaveKeepTime": 30
   },
-  "258": {
+  "294": {
     "PoolId": 1195,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 119514,
     "WaveKeepTime": 30
   },
-  "259": {
+  "295": {
     "PoolId": 1195,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -1903,21 +2167,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "260": {
+  "296": {
     "PoolId": 1196,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 119601,
     "WaveKeepTime": 30
   },
-  "261": {
+  "297": {
     "PoolId": 1196,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 119602,
     "WaveKeepTime": 30
   },
-  "262": {
+  "298": {
     "PoolId": 1196,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -1925,14 +2189,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "263": {
+  "299": {
     "PoolId": 1196,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 119608,
     "WaveKeepTime": 30
   },
-  "264": {
+  "300": {
     "PoolId": 1196,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -1940,28 +2204,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "265": {
+  "301": {
     "PoolId": 1075,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 107501,
     "WaveKeepTime": 30
   },
-  "266": {
+  "302": {
     "PoolId": 1075,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 107502,
     "WaveKeepTime": 30
   },
-  "267": {
+  "303": {
     "PoolId": 1075,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 107511,
     "WaveKeepTime": 30
   },
-  "268": {
+  "304": {
     "PoolId": 1075,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -1969,21 +2233,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "269": {
+  "305": {
     "PoolId": 1075,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 107513,
     "WaveKeepTime": 30
   },
-  "270": {
+  "306": {
     "PoolId": 1075,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 107514,
     "WaveKeepTime": 30
   },
-  "271": {
+  "307": {
     "PoolId": 1075,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -1991,21 +2255,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "272": {
+  "308": {
     "PoolId": 1076,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 107601,
     "WaveKeepTime": 30
   },
-  "273": {
+  "309": {
     "PoolId": 1076,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 107602,
     "WaveKeepTime": 30
   },
-  "274": {
+  "310": {
     "PoolId": 1076,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2013,14 +2277,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "275": {
+  "311": {
     "PoolId": 1076,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 107608,
     "WaveKeepTime": 30
   },
-  "276": {
+  "312": {
     "PoolId": 1076,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2028,28 +2292,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "277": {
+  "313": {
     "PoolId": 1305,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 130501,
     "WaveKeepTime": 30
   },
-  "278": {
+  "314": {
     "PoolId": 1305,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 130502,
     "WaveKeepTime": 30
   },
-  "279": {
+  "315": {
     "PoolId": 1305,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 130511,
     "WaveKeepTime": 30
   },
-  "280": {
+  "316": {
     "PoolId": 1305,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -2057,21 +2321,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "281": {
+  "317": {
     "PoolId": 1305,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 130513,
     "WaveKeepTime": 30
   },
-  "282": {
+  "318": {
     "PoolId": 1305,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 130514,
     "WaveKeepTime": 30
   },
-  "283": {
+  "319": {
     "PoolId": 1305,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -2079,21 +2343,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "284": {
+  "320": {
     "PoolId": 1306,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 130601,
     "WaveKeepTime": 30
   },
-  "285": {
+  "321": {
     "PoolId": 1306,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 130602,
     "WaveKeepTime": 30
   },
-  "286": {
+  "322": {
     "PoolId": 1306,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -2101,14 +2365,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "287": {
+  "323": {
     "PoolId": 1306,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 130608,
     "WaveKeepTime": 30
   },
-  "288": {
+  "324": {
     "PoolId": 1306,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -2116,28 +2380,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "289": {
+  "325": {
     "PoolId": 1085,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 108501,
     "WaveKeepTime": 30
   },
-  "290": {
+  "326": {
     "PoolId": 1085,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 108502,
     "WaveKeepTime": 30
   },
-  "291": {
+  "327": {
     "PoolId": 1085,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 108511,
     "WaveKeepTime": 30
   },
-  "292": {
+  "328": {
     "PoolId": 1085,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -2145,21 +2409,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "293": {
+  "329": {
     "PoolId": 1085,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 108513,
     "WaveKeepTime": 30
   },
-  "294": {
+  "330": {
     "PoolId": 1085,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 108514,
     "WaveKeepTime": 30
   },
-  "295": {
+  "331": {
     "PoolId": 1085,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -2167,21 +2431,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "296": {
+  "332": {
     "PoolId": 1086,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 108601,
     "WaveKeepTime": 30
   },
-  "297": {
+  "333": {
     "PoolId": 1086,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 108602,
     "WaveKeepTime": 30
   },
-  "298": {
+  "334": {
     "PoolId": 1086,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -2189,14 +2453,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "299": {
+  "335": {
     "PoolId": 1086,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 108608,
     "WaveKeepTime": 30
   },
-  "300": {
+  "336": {
     "PoolId": 1086,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -2204,28 +2468,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "301": {
+  "337": {
     "PoolId": 1185,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 118501,
     "WaveKeepTime": 30
   },
-  "302": {
+  "338": {
     "PoolId": 1185,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 118502,
     "WaveKeepTime": 30
   },
-  "303": {
+  "339": {
     "PoolId": 1185,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 118511,
     "WaveKeepTime": 30
   },
-  "304": {
+  "340": {
     "PoolId": 1185,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -2233,21 +2497,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "305": {
+  "341": {
     "PoolId": 1185,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 118513,
     "WaveKeepTime": 30
   },
-  "306": {
+  "342": {
     "PoolId": 1185,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 118514,
     "WaveKeepTime": 30
   },
-  "307": {
+  "343": {
     "PoolId": 1185,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -2255,21 +2519,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "308": {
+  "344": {
     "PoolId": 1186,
     "WaveNum": 1,
     "MonsterLevel": 80,
     "EnemySetID": 118601,
     "WaveKeepTime": 30
   },
-  "309": {
+  "345": {
     "PoolId": 1186,
     "WaveNum": 2,
     "MonsterLevel": 81,
     "EnemySetID": 118602,
     "WaveKeepTime": 30
   },
-  "310": {
+  "346": {
     "PoolId": 1186,
     "WaveNum": 3,
     "MonsterLevel": 82,
@@ -2277,14 +2541,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "311": {
+  "347": {
     "PoolId": 1186,
     "WaveNum": 4,
     "MonsterLevel": 83,
     "EnemySetID": 118608,
     "WaveKeepTime": 30
   },
-  "312": {
+  "348": {
     "PoolId": 1186,
     "WaveNum": 5,
     "MonsterLevel": 84,
@@ -2292,28 +2556,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "313": {
+  "349": {
     "PoolId": 1105,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 110501,
     "WaveKeepTime": 30
   },
-  "314": {
+  "350": {
     "PoolId": 1105,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 110502,
     "WaveKeepTime": 30
   },
-  "315": {
+  "351": {
     "PoolId": 1105,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 110511,
     "WaveKeepTime": 30
   },
-  "316": {
+  "352": {
     "PoolId": 1105,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -2321,21 +2585,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "317": {
+  "353": {
     "PoolId": 1105,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 110513,
     "WaveKeepTime": 30
   },
-  "318": {
+  "354": {
     "PoolId": 1105,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 110514,
     "WaveKeepTime": 30
   },
-  "319": {
+  "355": {
     "PoolId": 1105,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -2343,21 +2607,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "320": {
+  "356": {
     "PoolId": 1106,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 110601,
     "WaveKeepTime": 30
   },
-  "321": {
+  "357": {
     "PoolId": 1106,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 110602,
     "WaveKeepTime": 30
   },
-  "322": {
+  "358": {
     "PoolId": 1106,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2365,14 +2629,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "323": {
+  "359": {
     "PoolId": 1106,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 110608,
     "WaveKeepTime": 30
   },
-  "324": {
+  "360": {
     "PoolId": 1106,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2380,28 +2644,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "325": {
+  "361": {
     "PoolId": 1115,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 111501,
     "WaveKeepTime": 30
   },
-  "326": {
+  "362": {
     "PoolId": 1115,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 111502,
     "WaveKeepTime": 30
   },
-  "327": {
+  "363": {
     "PoolId": 1115,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 111511,
     "WaveKeepTime": 30
   },
-  "328": {
+  "364": {
     "PoolId": 1115,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -2409,21 +2673,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "329": {
+  "365": {
     "PoolId": 1115,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 111513,
     "WaveKeepTime": 30
   },
-  "330": {
+  "366": {
     "PoolId": 1115,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 111514,
     "WaveKeepTime": 30
   },
-  "331": {
+  "367": {
     "PoolId": 1115,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -2431,21 +2695,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "332": {
+  "368": {
     "PoolId": 1116,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 111601,
     "WaveKeepTime": 30
   },
-  "333": {
+  "369": {
     "PoolId": 1116,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 111602,
     "WaveKeepTime": 30
   },
-  "334": {
+  "370": {
     "PoolId": 1116,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -2453,14 +2717,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "335": {
+  "371": {
     "PoolId": 1116,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 111608,
     "WaveKeepTime": 30
   },
-  "336": {
+  "372": {
     "PoolId": 1116,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -2468,28 +2732,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "337": {
+  "373": {
     "PoolId": 1125,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 112501,
     "WaveKeepTime": 30
   },
-  "338": {
+  "374": {
     "PoolId": 1125,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 112502,
     "WaveKeepTime": 30
   },
-  "339": {
+  "375": {
     "PoolId": 1125,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 112511,
     "WaveKeepTime": 30
   },
-  "340": {
+  "376": {
     "PoolId": 1125,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -2497,21 +2761,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "341": {
+  "377": {
     "PoolId": 1125,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 112513,
     "WaveKeepTime": 30
   },
-  "342": {
+  "378": {
     "PoolId": 1125,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 112514,
     "WaveKeepTime": 30
   },
-  "343": {
+  "379": {
     "PoolId": 1125,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -2519,21 +2783,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "344": {
+  "380": {
     "PoolId": 1126,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 112601,
     "WaveKeepTime": 30
   },
-  "345": {
+  "381": {
     "PoolId": 1126,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 112602,
     "WaveKeepTime": 30
   },
-  "346": {
+  "382": {
     "PoolId": 1126,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2541,14 +2805,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "347": {
+  "383": {
     "PoolId": 1126,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 112608,
     "WaveKeepTime": 30
   },
-  "348": {
+  "384": {
     "PoolId": 1126,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2556,28 +2820,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "349": {
+  "385": {
     "PoolId": 1135,
     "WaveNum": 1,
     "MonsterLevel": 73,
     "EnemySetID": 113501,
     "WaveKeepTime": 30
   },
-  "350": {
+  "386": {
     "PoolId": 1135,
     "WaveNum": 2,
     "MonsterLevel": 74,
     "EnemySetID": 113502,
     "WaveKeepTime": 30
   },
-  "351": {
+  "387": {
     "PoolId": 1135,
     "WaveNum": 3,
     "MonsterLevel": 75,
     "EnemySetID": 113511,
     "WaveKeepTime": 30
   },
-  "352": {
+  "388": {
     "PoolId": 1135,
     "WaveNum": 4,
     "MonsterLevel": 76,
@@ -2585,21 +2849,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "353": {
+  "389": {
     "PoolId": 1135,
     "WaveNum": 5,
     "MonsterLevel": 77,
     "EnemySetID": 113513,
     "WaveKeepTime": 30
   },
-  "354": {
+  "390": {
     "PoolId": 1135,
     "WaveNum": 6,
     "MonsterLevel": 78,
     "EnemySetID": 113514,
     "WaveKeepTime": 30
   },
-  "355": {
+  "391": {
     "PoolId": 1135,
     "WaveNum": 7,
     "MonsterLevel": 79,
@@ -2607,21 +2871,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "356": {
+  "392": {
     "PoolId": 1136,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 113601,
     "WaveKeepTime": 30
   },
-  "357": {
+  "393": {
     "PoolId": 1136,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 113602,
     "WaveKeepTime": 30
   },
-  "358": {
+  "394": {
     "PoolId": 1136,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -2629,14 +2893,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "359": {
+  "395": {
     "PoolId": 1136,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 113608,
     "WaveKeepTime": 30
   },
-  "360": {
+  "396": {
     "PoolId": 1136,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -2644,28 +2908,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "361": {
+  "397": {
     "PoolId": 1145,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 114501,
     "WaveKeepTime": 30
   },
-  "362": {
+  "398": {
     "PoolId": 1145,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 114502,
     "WaveKeepTime": 30
   },
-  "363": {
+  "399": {
     "PoolId": 1145,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 114511,
     "WaveKeepTime": 30
   },
-  "364": {
+  "400": {
     "PoolId": 1145,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -2673,21 +2937,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "365": {
+  "401": {
     "PoolId": 1145,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 114513,
     "WaveKeepTime": 30
   },
-  "366": {
+  "402": {
     "PoolId": 1145,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 114514,
     "WaveKeepTime": 30
   },
-  "367": {
+  "403": {
     "PoolId": 1145,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -2695,21 +2959,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "368": {
+  "404": {
     "PoolId": 1146,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 114601,
     "WaveKeepTime": 30
   },
-  "369": {
+  "405": {
     "PoolId": 1146,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 114602,
     "WaveKeepTime": 30
   },
-  "370": {
+  "406": {
     "PoolId": 1146,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2717,14 +2981,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "371": {
+  "407": {
     "PoolId": 1146,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 114608,
     "WaveKeepTime": 30
   },
-  "372": {
+  "408": {
     "PoolId": 1146,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2732,28 +2996,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "373": {
+  "409": {
     "PoolId": 1155,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 115501,
     "WaveKeepTime": 30
   },
-  "374": {
+  "410": {
     "PoolId": 1155,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 115502,
     "WaveKeepTime": 30
   },
-  "375": {
+  "411": {
     "PoolId": 1155,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 115511,
     "WaveKeepTime": 30
   },
-  "376": {
+  "412": {
     "PoolId": 1155,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -2761,21 +3025,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "377": {
+  "413": {
     "PoolId": 1155,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 115513,
     "WaveKeepTime": 30
   },
-  "378": {
+  "414": {
     "PoolId": 1155,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 115514,
     "WaveKeepTime": 30
   },
-  "379": {
+  "415": {
     "PoolId": 1155,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -2783,21 +3047,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "380": {
+  "416": {
     "PoolId": 1156,
     "WaveNum": 1,
     "MonsterLevel": 80,
     "EnemySetID": 115601,
     "WaveKeepTime": 30
   },
-  "381": {
+  "417": {
     "PoolId": 1156,
     "WaveNum": 2,
     "MonsterLevel": 81,
     "EnemySetID": 115602,
     "WaveKeepTime": 30
   },
-  "382": {
+  "418": {
     "PoolId": 1156,
     "WaveNum": 3,
     "MonsterLevel": 82,
@@ -2805,14 +3069,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "383": {
+  "419": {
     "PoolId": 1156,
     "WaveNum": 4,
     "MonsterLevel": 83,
     "EnemySetID": 115608,
     "WaveKeepTime": 30
   },
-  "384": {
+  "420": {
     "PoolId": 1156,
     "WaveNum": 5,
     "MonsterLevel": 84,
@@ -2820,28 +3084,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "385": {
+  "421": {
     "PoolId": 1165,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 116501,
     "WaveKeepTime": 30
   },
-  "386": {
+  "422": {
     "PoolId": 1165,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 116502,
     "WaveKeepTime": 30
   },
-  "387": {
+  "423": {
     "PoolId": 1165,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 116511,
     "WaveKeepTime": 30
   },
-  "388": {
+  "424": {
     "PoolId": 1165,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -2849,21 +3113,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "389": {
+  "425": {
     "PoolId": 1165,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 116513,
     "WaveKeepTime": 30
   },
-  "390": {
+  "426": {
     "PoolId": 1165,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 116514,
     "WaveKeepTime": 30
   },
-  "391": {
+  "427": {
     "PoolId": 1165,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -2871,21 +3135,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "392": {
+  "428": {
     "PoolId": 1166,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 116601,
     "WaveKeepTime": 30
   },
-  "393": {
+  "429": {
     "PoolId": 1166,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 116602,
     "WaveKeepTime": 30
   },
-  "394": {
+  "430": {
     "PoolId": 1166,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2893,14 +3157,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "395": {
+  "431": {
     "PoolId": 1166,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 116608,
     "WaveKeepTime": 30
   },
-  "396": {
+  "432": {
     "PoolId": 1166,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2908,28 +3172,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "397": {
+  "433": {
     "PoolId": 1175,
     "WaveNum": 1,
     "MonsterLevel": 73,
     "EnemySetID": 117501,
     "WaveKeepTime": 30
   },
-  "398": {
+  "434": {
     "PoolId": 1175,
     "WaveNum": 2,
     "MonsterLevel": 74,
     "EnemySetID": 117502,
     "WaveKeepTime": 30
   },
-  "399": {
+  "435": {
     "PoolId": 1175,
     "WaveNum": 3,
     "MonsterLevel": 75,
     "EnemySetID": 117511,
     "WaveKeepTime": 30
   },
-  "400": {
+  "436": {
     "PoolId": 1175,
     "WaveNum": 4,
     "MonsterLevel": 76,
@@ -2937,21 +3201,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "401": {
+  "437": {
     "PoolId": 1175,
     "WaveNum": 5,
     "MonsterLevel": 77,
     "EnemySetID": 117513,
     "WaveKeepTime": 30
   },
-  "402": {
+  "438": {
     "PoolId": 1175,
     "WaveNum": 6,
     "MonsterLevel": 78,
     "EnemySetID": 117514,
     "WaveKeepTime": 30
   },
-  "403": {
+  "439": {
     "PoolId": 1175,
     "WaveNum": 7,
     "MonsterLevel": 79,
@@ -2959,21 +3223,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "404": {
+  "440": {
     "PoolId": 1176,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 117601,
     "WaveKeepTime": 30
   },
-  "405": {
+  "441": {
     "PoolId": 1176,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 117602,
     "WaveKeepTime": 30
   },
-  "406": {
+  "442": {
     "PoolId": 1176,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -2981,14 +3245,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "407": {
+  "443": {
     "PoolId": 1176,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 117608,
     "WaveKeepTime": 30
   },
-  "408": {
+  "444": {
     "PoolId": 1176,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -2996,28 +3260,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "409": {
+  "445": {
     "PoolId": 1205,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 120501,
     "WaveKeepTime": 30
   },
-  "410": {
+  "446": {
     "PoolId": 1205,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 120502,
     "WaveKeepTime": 30
   },
-  "411": {
+  "447": {
     "PoolId": 1205,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 120511,
     "WaveKeepTime": 30
   },
-  "412": {
+  "448": {
     "PoolId": 1205,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3025,21 +3289,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "413": {
+  "449": {
     "PoolId": 1205,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 120513,
     "WaveKeepTime": 30
   },
-  "414": {
+  "450": {
     "PoolId": 1205,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 120514,
     "WaveKeepTime": 30
   },
-  "415": {
+  "451": {
     "PoolId": 1205,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3047,21 +3311,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "416": {
+  "452": {
     "PoolId": 1206,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 120601,
     "WaveKeepTime": 30
   },
-  "417": {
+  "453": {
     "PoolId": 1206,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 120602,
     "WaveKeepTime": 30
   },
-  "418": {
+  "454": {
     "PoolId": 1206,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -3069,14 +3333,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "419": {
+  "455": {
     "PoolId": 1206,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 120608,
     "WaveKeepTime": 30
   },
-  "420": {
+  "456": {
     "PoolId": 1206,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -3084,28 +3348,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "421": {
+  "457": {
     "PoolId": 1215,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 121501,
     "WaveKeepTime": 30
   },
-  "422": {
+  "458": {
     "PoolId": 1215,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 121502,
     "WaveKeepTime": 30
   },
-  "423": {
+  "459": {
     "PoolId": 1215,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 121511,
     "WaveKeepTime": 30
   },
-  "424": {
+  "460": {
     "PoolId": 1215,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3113,21 +3377,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "425": {
+  "461": {
     "PoolId": 1215,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 121513,
     "WaveKeepTime": 30
   },
-  "426": {
+  "462": {
     "PoolId": 1215,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 121514,
     "WaveKeepTime": 30
   },
-  "427": {
+  "463": {
     "PoolId": 1215,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3135,21 +3399,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "428": {
+  "464": {
     "PoolId": 1216,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 121601,
     "WaveKeepTime": 30
   },
-  "429": {
+  "465": {
     "PoolId": 1216,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 121602,
     "WaveKeepTime": 30
   },
-  "430": {
+  "466": {
     "PoolId": 1216,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3157,14 +3421,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "431": {
+  "467": {
     "PoolId": 1216,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 121608,
     "WaveKeepTime": 30
   },
-  "432": {
+  "468": {
     "PoolId": 1216,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3172,28 +3436,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "433": {
+  "469": {
     "PoolId": 1225,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 122501,
     "WaveKeepTime": 30
   },
-  "434": {
+  "470": {
     "PoolId": 1225,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 122502,
     "WaveKeepTime": 30
   },
-  "435": {
+  "471": {
     "PoolId": 1225,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 122511,
     "WaveKeepTime": 30
   },
-  "436": {
+  "472": {
     "PoolId": 1225,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3201,21 +3465,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "437": {
+  "473": {
     "PoolId": 1225,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 122513,
     "WaveKeepTime": 30
   },
-  "438": {
+  "474": {
     "PoolId": 1225,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 122514,
     "WaveKeepTime": 30
   },
-  "439": {
+  "475": {
     "PoolId": 1225,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3223,21 +3487,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "440": {
+  "476": {
     "PoolId": 1226,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 122601,
     "WaveKeepTime": 30
   },
-  "441": {
+  "477": {
     "PoolId": 1226,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 122602,
     "WaveKeepTime": 30
   },
-  "442": {
+  "478": {
     "PoolId": 1226,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -3245,14 +3509,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "443": {
+  "479": {
     "PoolId": 1226,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 122608,
     "WaveKeepTime": 30
   },
-  "444": {
+  "480": {
     "PoolId": 1226,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -3260,28 +3524,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "445": {
+  "481": {
     "PoolId": 1235,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 123501,
     "WaveKeepTime": 30
   },
-  "446": {
+  "482": {
     "PoolId": 1235,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 123502,
     "WaveKeepTime": 30
   },
-  "447": {
+  "483": {
     "PoolId": 1235,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 123511,
     "WaveKeepTime": 30
   },
-  "448": {
+  "484": {
     "PoolId": 1235,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -3289,21 +3553,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "449": {
+  "485": {
     "PoolId": 1235,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 123513,
     "WaveKeepTime": 30
   },
-  "450": {
+  "486": {
     "PoolId": 1235,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 123514,
     "WaveKeepTime": 30
   },
-  "451": {
+  "487": {
     "PoolId": 1235,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -3311,21 +3575,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "452": {
+  "488": {
     "PoolId": 1236,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 123601,
     "WaveKeepTime": 30
   },
-  "453": {
+  "489": {
     "PoolId": 1236,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 123602,
     "WaveKeepTime": 30
   },
-  "454": {
+  "490": {
     "PoolId": 1236,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3333,14 +3597,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "455": {
+  "491": {
     "PoolId": 1236,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 123608,
     "WaveKeepTime": 30
   },
-  "456": {
+  "492": {
     "PoolId": 1236,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3348,28 +3612,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "457": {
+  "493": {
     "PoolId": 1245,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 124501,
     "WaveKeepTime": 30
   },
-  "458": {
+  "494": {
     "PoolId": 1245,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 124502,
     "WaveKeepTime": 30
   },
-  "459": {
+  "495": {
     "PoolId": 1245,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 124511,
     "WaveKeepTime": 30
   },
-  "460": {
+  "496": {
     "PoolId": 1245,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -3377,21 +3641,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "461": {
+  "497": {
     "PoolId": 1245,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 124513,
     "WaveKeepTime": 30
   },
-  "462": {
+  "498": {
     "PoolId": 1245,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 124514,
     "WaveKeepTime": 30
   },
-  "463": {
+  "499": {
     "PoolId": 1245,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -3399,21 +3663,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "464": {
+  "500": {
     "PoolId": 1246,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 124601,
     "WaveKeepTime": 30
   },
-  "465": {
+  "501": {
     "PoolId": 1246,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 124602,
     "WaveKeepTime": 30
   },
-  "466": {
+  "502": {
     "PoolId": 1246,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3421,14 +3685,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "467": {
+  "503": {
     "PoolId": 1246,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 124608,
     "WaveKeepTime": 30
   },
-  "468": {
+  "504": {
     "PoolId": 1246,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3436,28 +3700,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "469": {
+  "505": {
     "PoolId": 1255,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 125501,
     "WaveKeepTime": 30
   },
-  "470": {
+  "506": {
     "PoolId": 1255,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 125502,
     "WaveKeepTime": 30
   },
-  "471": {
+  "507": {
     "PoolId": 1255,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 125511,
     "WaveKeepTime": 30
   },
-  "472": {
+  "508": {
     "PoolId": 1255,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3465,21 +3729,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "473": {
+  "509": {
     "PoolId": 1255,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 125513,
     "WaveKeepTime": 30
   },
-  "474": {
+  "510": {
     "PoolId": 1255,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 125514,
     "WaveKeepTime": 30
   },
-  "475": {
+  "511": {
     "PoolId": 1255,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3487,21 +3751,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "476": {
+  "512": {
     "PoolId": 1256,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 125601,
     "WaveKeepTime": 30
   },
-  "477": {
+  "513": {
     "PoolId": 1256,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 125602,
     "WaveKeepTime": 30
   },
-  "478": {
+  "514": {
     "PoolId": 1256,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3509,14 +3773,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "479": {
+  "515": {
     "PoolId": 1256,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 125608,
     "WaveKeepTime": 30
   },
-  "480": {
+  "516": {
     "PoolId": 1256,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3524,28 +3788,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "481": {
+  "517": {
     "PoolId": 1265,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 126501,
     "WaveKeepTime": 30
   },
-  "482": {
+  "518": {
     "PoolId": 1265,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 126502,
     "WaveKeepTime": 30
   },
-  "483": {
+  "519": {
     "PoolId": 1265,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 126511,
     "WaveKeepTime": 30
   },
-  "484": {
+  "520": {
     "PoolId": 1265,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3553,21 +3817,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "485": {
+  "521": {
     "PoolId": 1265,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 126513,
     "WaveKeepTime": 30
   },
-  "486": {
+  "522": {
     "PoolId": 1265,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 126514,
     "WaveKeepTime": 30
   },
-  "487": {
+  "523": {
     "PoolId": 1265,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3575,21 +3839,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "488": {
+  "524": {
     "PoolId": 1266,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 126601,
     "WaveKeepTime": 30
   },
-  "489": {
+  "525": {
     "PoolId": 1266,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 126602,
     "WaveKeepTime": 30
   },
-  "490": {
+  "526": {
     "PoolId": 1266,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -3597,14 +3861,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "491": {
+  "527": {
     "PoolId": 1266,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 126608,
     "WaveKeepTime": 30
   },
-  "492": {
+  "528": {
     "PoolId": 1266,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -3612,28 +3876,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "493": {
+  "529": {
     "PoolId": 1275,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 127501,
     "WaveKeepTime": 30
   },
-  "494": {
+  "530": {
     "PoolId": 1275,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 127502,
     "WaveKeepTime": 30
   },
-  "495": {
+  "531": {
     "PoolId": 1275,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 127511,
     "WaveKeepTime": 30
   },
-  "496": {
+  "532": {
     "PoolId": 1275,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3641,21 +3905,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "497": {
+  "533": {
     "PoolId": 1275,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 127513,
     "WaveKeepTime": 30
   },
-  "498": {
+  "534": {
     "PoolId": 1275,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 127514,
     "WaveKeepTime": 30
   },
-  "499": {
+  "535": {
     "PoolId": 1275,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3663,21 +3927,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "500": {
+  "536": {
     "PoolId": 1276,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 127601,
     "WaveKeepTime": 30
   },
-  "501": {
+  "537": {
     "PoolId": 1276,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 127602,
     "WaveKeepTime": 30
   },
-  "502": {
+  "538": {
     "PoolId": 1276,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3685,14 +3949,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "503": {
+  "539": {
     "PoolId": 1276,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 127608,
     "WaveKeepTime": 30
   },
-  "504": {
+  "540": {
     "PoolId": 1276,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3700,28 +3964,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "505": {
+  "541": {
     "PoolId": 1285,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 128501,
     "WaveKeepTime": 30
   },
-  "506": {
+  "542": {
     "PoolId": 1285,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 128502,
     "WaveKeepTime": 30
   },
-  "507": {
+  "543": {
     "PoolId": 1285,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 128511,
     "WaveKeepTime": 30
   },
-  "508": {
+  "544": {
     "PoolId": 1285,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -3729,21 +3993,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "509": {
+  "545": {
     "PoolId": 1285,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 128513,
     "WaveKeepTime": 30
   },
-  "510": {
+  "546": {
     "PoolId": 1285,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 128514,
     "WaveKeepTime": 30
   },
-  "511": {
+  "547": {
     "PoolId": 1285,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -3751,21 +4015,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "512": {
+  "548": {
     "PoolId": 1286,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 128601,
     "WaveKeepTime": 30
   },
-  "513": {
+  "549": {
     "PoolId": 1286,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 128602,
     "WaveKeepTime": 30
   },
-  "514": {
+  "550": {
     "PoolId": 1286,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -3773,14 +4037,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "515": {
+  "551": {
     "PoolId": 1286,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 128608,
     "WaveKeepTime": 30
   },
-  "516": {
+  "552": {
     "PoolId": 1286,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -3788,28 +4052,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "517": {
+  "553": {
     "PoolId": 1295,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 129501,
     "WaveKeepTime": 30
   },
-  "518": {
+  "554": {
     "PoolId": 1295,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 129502,
     "WaveKeepTime": 30
   },
-  "519": {
+  "555": {
     "PoolId": 1295,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 129511,
     "WaveKeepTime": 30
   },
-  "520": {
+  "556": {
     "PoolId": 1295,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -3817,21 +4081,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "521": {
+  "557": {
     "PoolId": 1295,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 129513,
     "WaveKeepTime": 30
   },
-  "522": {
+  "558": {
     "PoolId": 1295,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 129514,
     "WaveKeepTime": 30
   },
-  "523": {
+  "559": {
     "PoolId": 1295,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -3839,21 +4103,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "524": {
+  "560": {
     "PoolId": 1296,
     "WaveNum": 1,
     "MonsterLevel": 80,
     "EnemySetID": 129601,
     "WaveKeepTime": 30
   },
-  "525": {
+  "561": {
     "PoolId": 1296,
     "WaveNum": 2,
     "MonsterLevel": 81,
     "EnemySetID": 129602,
     "WaveKeepTime": 30
   },
-  "526": {
+  "562": {
     "PoolId": 1296,
     "WaveNum": 3,
     "MonsterLevel": 82,
@@ -3861,14 +4125,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "527": {
+  "563": {
     "PoolId": 1296,
     "WaveNum": 4,
     "MonsterLevel": 83,
     "EnemySetID": 129608,
     "WaveKeepTime": 30
   },
-  "528": {
+  "564": {
     "PoolId": 1296,
     "WaveNum": 5,
     "MonsterLevel": 84,
@@ -3876,28 +4140,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "529": {
+  "565": {
     "PoolId": 1315,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 131501,
     "WaveKeepTime": 30
   },
-  "530": {
+  "566": {
     "PoolId": 1315,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 131502,
     "WaveKeepTime": 30
   },
-  "531": {
+  "567": {
     "PoolId": 1315,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 131511,
     "WaveKeepTime": 30
   },
-  "532": {
+  "568": {
     "PoolId": 1315,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -3905,21 +4169,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "533": {
+  "569": {
     "PoolId": 1315,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 131513,
     "WaveKeepTime": 30
   },
-  "534": {
+  "570": {
     "PoolId": 1315,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 131514,
     "WaveKeepTime": 30
   },
-  "535": {
+  "571": {
     "PoolId": 1315,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -3927,21 +4191,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "536": {
+  "572": {
     "PoolId": 1316,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 131601,
     "WaveKeepTime": 30
   },
-  "537": {
+  "573": {
     "PoolId": 1316,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 131602,
     "WaveKeepTime": 30
   },
-  "538": {
+  "574": {
     "PoolId": 1316,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -3949,14 +4213,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "539": {
+  "575": {
     "PoolId": 1316,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 131608,
     "WaveKeepTime": 30
   },
-  "540": {
+  "576": {
     "PoolId": 1316,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -3964,28 +4228,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "541": {
+  "577": {
     "PoolId": 1325,
     "WaveNum": 1,
     "MonsterLevel": 85,
     "EnemySetID": 132501,
     "WaveKeepTime": 30
   },
-  "542": {
+  "578": {
     "PoolId": 1325,
     "WaveNum": 2,
     "MonsterLevel": 86,
     "EnemySetID": 132502,
     "WaveKeepTime": 30
   },
-  "543": {
+  "579": {
     "PoolId": 1325,
     "WaveNum": 3,
     "MonsterLevel": 87,
     "EnemySetID": 132511,
     "WaveKeepTime": 30
   },
-  "544": {
+  "580": {
     "PoolId": 1325,
     "WaveNum": 4,
     "MonsterLevel": 88,
@@ -3993,21 +4257,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "545": {
+  "581": {
     "PoolId": 1325,
     "WaveNum": 5,
     "MonsterLevel": 89,
     "EnemySetID": 132513,
     "WaveKeepTime": 30
   },
-  "546": {
+  "582": {
     "PoolId": 1325,
     "WaveNum": 6,
     "MonsterLevel": 90,
     "EnemySetID": 132514,
     "WaveKeepTime": 30
   },
-  "547": {
+  "583": {
     "PoolId": 1325,
     "WaveNum": 7,
     "MonsterLevel": 91,
@@ -4015,21 +4279,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "548": {
+  "584": {
     "PoolId": 1326,
     "WaveNum": 1,
     "MonsterLevel": 68,
     "EnemySetID": 132601,
     "WaveKeepTime": 30
   },
-  "549": {
+  "585": {
     "PoolId": 1326,
     "WaveNum": 2,
     "MonsterLevel": 69,
     "EnemySetID": 132602,
     "WaveKeepTime": 30
   },
-  "550": {
+  "586": {
     "PoolId": 1326,
     "WaveNum": 3,
     "MonsterLevel": 70,
@@ -4037,14 +4301,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "551": {
+  "587": {
     "PoolId": 1326,
     "WaveNum": 4,
     "MonsterLevel": 71,
     "EnemySetID": 132608,
     "WaveKeepTime": 30
   },
-  "552": {
+  "588": {
     "PoolId": 1326,
     "WaveNum": 5,
     "MonsterLevel": 72,
@@ -4052,28 +4316,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "553": {
+  "589": {
     "PoolId": 1335,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 133501,
     "WaveKeepTime": 30
   },
-  "554": {
+  "590": {
     "PoolId": 1335,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 133502,
     "WaveKeepTime": 30
   },
-  "555": {
+  "591": {
     "PoolId": 1335,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 133511,
     "WaveKeepTime": 30
   },
-  "556": {
+  "592": {
     "PoolId": 1335,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -4081,21 +4345,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "557": {
+  "593": {
     "PoolId": 1335,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 133513,
     "WaveKeepTime": 30
   },
-  "558": {
+  "594": {
     "PoolId": 1335,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 133514,
     "WaveKeepTime": 30
   },
-  "559": {
+  "595": {
     "PoolId": 1335,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -4103,21 +4367,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "560": {
+  "596": {
     "PoolId": 1336,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 133601,
     "WaveKeepTime": 30
   },
-  "561": {
+  "597": {
     "PoolId": 1336,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 133602,
     "WaveKeepTime": 30
   },
-  "562": {
+  "598": {
     "PoolId": 1336,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -4125,14 +4389,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "563": {
+  "599": {
     "PoolId": 1336,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 133608,
     "WaveKeepTime": 30
   },
-  "564": {
+  "600": {
     "PoolId": 1336,
     "WaveNum": 5,
     "MonsterLevel": 96,
@@ -4140,28 +4404,28 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "565": {
+  "601": {
     "PoolId": 1345,
     "WaveNum": 1,
     "MonsterLevel": 61,
     "EnemySetID": 134501,
     "WaveKeepTime": 30
   },
-  "566": {
+  "602": {
     "PoolId": 1345,
     "WaveNum": 2,
     "MonsterLevel": 62,
     "EnemySetID": 134502,
     "WaveKeepTime": 30
   },
-  "567": {
+  "603": {
     "PoolId": 1345,
     "WaveNum": 3,
     "MonsterLevel": 63,
     "EnemySetID": 134511,
     "WaveKeepTime": 30
   },
-  "568": {
+  "604": {
     "PoolId": 1345,
     "WaveNum": 4,
     "MonsterLevel": 64,
@@ -4169,21 +4433,21 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "569": {
+  "605": {
     "PoolId": 1345,
     "WaveNum": 5,
     "MonsterLevel": 65,
     "EnemySetID": 134513,
     "WaveKeepTime": 30
   },
-  "570": {
+  "606": {
     "PoolId": 1345,
     "WaveNum": 6,
     "MonsterLevel": 66,
     "EnemySetID": 134514,
     "WaveKeepTime": 30
   },
-  "571": {
+  "607": {
     "PoolId": 1345,
     "WaveNum": 7,
     "MonsterLevel": 67,
@@ -4191,21 +4455,21 @@
     "WaveKeepTime": 60,
     "PoolType": 2
   },
-  "572": {
+  "608": {
     "PoolId": 1346,
     "WaveNum": 1,
     "MonsterLevel": 92,
     "EnemySetID": 134601,
     "WaveKeepTime": 30
   },
-  "573": {
+  "609": {
     "PoolId": 1346,
     "WaveNum": 2,
     "MonsterLevel": 93,
     "EnemySetID": 134602,
     "WaveKeepTime": 30
   },
-  "574": {
+  "610": {
     "PoolId": 1346,
     "WaveNum": 3,
     "MonsterLevel": 94,
@@ -4213,14 +4477,14 @@
     "WaveKeepTime": 30,
     "PoolType": 1
   },
-  "575": {
+  "611": {
     "PoolId": 1346,
     "WaveNum": 4,
     "MonsterLevel": 95,
     "EnemySetID": 134608,
     "WaveKeepTime": 30
   },
-  "576": {
+  "612": {
     "PoolId": 1346,
     "WaveNum": 5,
     "MonsterLevel": 96,

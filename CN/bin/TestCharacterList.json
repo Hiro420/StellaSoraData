@@ -6,16 +6,29 @@
     "Id": 108
   },
   "126": {
-    "Id": 126
+    "Id": 126,
+    "assistant": true
   },
   "134": {
     "Id": 134
   },
   "141": {
-    "Id": 141
+    "Id": 141,
+    "assistant": true
   },
   "114": {
-    "Id": 114
+    "Id": 114,
+    "mainControl": true
+  },
+  "121": {
+    "Id": 121,
+    "mainControl": true,
+    "mustassistant": true,
+    "assistant": true
+  },
+  "158": {
+    "Id": 158,
+    "assistant": true
   },
   "111": {
     "Id": 111
@@ -34,6 +47,7 @@
   },
   "160": {
     "Id": 160,
+    "mainControl": true,
     "assistant": true
   },
   "130": {
@@ -52,8 +66,7 @@
     "Id": 120
   },
   "123": {
-    "Id": 123,
-    "assistant": true
+    "Id": 123
   },
   "133": {
     "Id": 133
@@ -62,8 +75,7 @@
     "Id": 143
   },
   "137": {
-    "Id": 137,
-    "assistant": true
+    "Id": 137
   },
   "107": {
     "Id": 107,
@@ -97,8 +109,7 @@
     "Id": 135
   },
   "142": {
-    "Id": 142,
-    "assistant": true
+    "Id": 142
   },
   "147": {
     "Id": 147
@@ -110,27 +121,22 @@
     "Id": 157
   },
   "116": {
-    "Id": 116,
-    "assistant": true
+    "Id": 116
   },
   "149": {
     "Id": 149
   },
   "156": {
     "Id": 156,
-    "assistant": true
+    "mainControl": true
   },
   "159": {
-    "Id": 159,
-    "assistant": true
+    "Id": 159
   },
   "161": {
-    "Id": 161,
-    "mustassistant": true,
-    "assistant": true
+    "Id": 161
   },
   "140": {
-    "Id": 140,
-    "mainControl": true
+    "Id": 140
   }
 }

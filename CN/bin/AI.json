@@ -563,6 +563,18 @@
     "FCGlobal": "AIScript.Character._13701.ParallelScript_Support",
     "FCComboGroup": "Character/13701/Combos/ComboGroup_Char_137"
   },
+  "16601": {
+    "Id": 16601,
+    "FCAction": "AIScript.Character._16601.Action",
+    "FCGlobal": "AIScript.Character._16601.ParallelScript_MainControl",
+    "FCComboGroup": "Character/16601/Combos/ComboGroup_Char_166"
+  },
+  "16602": {
+    "Id": 16602,
+    "FCAction": "AIScript.ActorActionBase",
+    "FCGlobal": "AIScript.Character._16601.ParallelScript_Support",
+    "FCComboGroup": "Character/16601/Combos/ComboGroup_Char_166"
+  },
   "10101": {
     "Id": 10101,
     "FCIdle": "AIScript.Character._10101.Idle",

@@ -225,6 +225,16 @@
     "Des": "SoldierStrategyCard.2010206.2",
     "Desc": "SoldierStrategyCard.2010206.3"
   },
+  "2010207": {
+    "Id": 2010207,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Chess_08",
+    "Name": "SoldierStrategyCard.2010207.1",
+    "CardEffectId": 2010207,
+    "Des": "SoldierStrategyCard.2010207.2",
+    "Desc": "SoldierStrategyCard.2010207.3"
+  },
   "2010208": {
     "Id": 2010208,
     "GroupId": 101,
@@ -244,6 +254,172 @@
     "CardEffectId": 2010209,
     "Des": "SoldierStrategyCard.2010209.2",
     "Desc": "SoldierStrategyCard.2010209.3"
+  },
+  "2010210": {
+    "Id": 2010210,
+    "GroupId": 101,
+    "Rarity": 5,
+    "Icon": "Soldier_00_BuffCard_Equip_01",
+    "Name": "SoldierStrategyCard.2010210.1",
+    "CardEffectId": 2010210,
+    "Des": "SoldierStrategyCard.2010210.2",
+    "Desc": "SoldierStrategyCard.2010210.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010211": {
+    "Id": 2010211,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_EquipBox_01",
+    "Name": "SoldierStrategyCard.2010211.1",
+    "CardEffectId": 2010211,
+    "Des": "SoldierStrategyCard.2010211.2",
+    "Desc": "SoldierStrategyCard.2010211.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010212": {
+    "Id": 2010212,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Equip_05",
+    "Name": "SoldierStrategyCard.2010212.1",
+    "CardEffectId": 2010212,
+    "Des": "SoldierStrategyCard.2010212.2",
+    "Desc": "SoldierStrategyCard.2010212.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010213": {
+    "Id": 2010213,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Equip_02",
+    "Name": "SoldierStrategyCard.2010213.1",
+    "CardEffectId": 2010213,
+    "Des": "SoldierStrategyCard.2010213.2",
+    "Desc": "SoldierStrategyCard.2010213.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010214": {
+    "Id": 2010214,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Coin_02",
+    "Name": "SoldierStrategyCard.2010214.1",
+    "CardEffectId": 2010214,
+    "Des": "SoldierStrategyCard.2010214.2",
+    "Desc": "SoldierStrategyCard.2010214.3",
+    "UnlockCond": 4,
+    "UnlockCondParams": [
+      2
+    ]
+  },
+  "2010215": {
+    "Id": 2010215,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Hp_01",
+    "Name": "SoldierStrategyCard.2010215.1",
+    "CardEffectId": 2010215,
+    "Des": "SoldierStrategyCard.2010215.2",
+    "Desc": "SoldierStrategyCard.2010215.3",
+    "UnlockCond": 4,
+    "UnlockCondParams": [
+      2
+    ]
+  },
+  "2010216": {
+    "Id": 2010216,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Shop_08",
+    "Name": "SoldierStrategyCard.2010216.1",
+    "CardEffectId": 2010216,
+    "Des": "SoldierStrategyCard.2010216.2",
+    "Desc": "SoldierStrategyCard.2010216.3"
+  },
+  "2010217": {
+    "Id": 2010217,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_11",
+    "Name": "SoldierStrategyCard.2010217.1",
+    "CardEffectId": 2010217,
+    "Des": "SoldierStrategyCard.2010217.2",
+    "Desc": "SoldierStrategyCard.2010217.3"
+  },
+  "2010218": {
+    "Id": 2010218,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Coin_02",
+    "Name": "SoldierStrategyCard.2010218.1",
+    "CardEffectId": 2010218,
+    "Des": "SoldierStrategyCard.2010218.2",
+    "Desc": "SoldierStrategyCard.2010218.3"
+  },
+  "2010219": {
+    "Id": 2010219,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Equip_02",
+    "Name": "SoldierStrategyCard.2010219.1",
+    "CardEffectId": 2010219,
+    "Des": "SoldierStrategyCard.2010219.2",
+    "Desc": "SoldierStrategyCard.2010219.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010220": {
+    "Id": 2010220,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Equip_05",
+    "Name": "SoldierStrategyCard.2010220.1",
+    "CardEffectId": 2010220,
+    "Des": "SoldierStrategyCard.2010220.2",
+    "Desc": "SoldierStrategyCard.2010220.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010221": {
+    "Id": 2010221,
+    "GroupId": 101,
+    "Rarity": 4,
+    "Icon": "Soldier_00_BuffCard_Shop_08",
+    "Name": "SoldierStrategyCard.2010221.1",
+    "CardEffectId": 2010221,
+    "Des": "SoldierStrategyCard.2010221.2",
+    "Desc": "SoldierStrategyCard.2010221.3"
+  },
+  "2010222": {
+    "Id": 2010222,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Equip_01",
+    "Name": "SoldierStrategyCard.2010222.1",
+    "CardEffectId": 2010222,
+    "Des": "SoldierStrategyCard.2010222.2",
+    "Desc": "SoldierStrategyCard.2010222.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
   },
   "2010301": {
     "Id": 2010301,
@@ -318,6 +494,16 @@
     "CardEffectId": 2010308,
     "Des": "SoldierStrategyCard.2010308.2",
     "Desc": "SoldierStrategyCard.2010308.3"
+  },
+  "2010309": {
+    "Id": 2010309,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Shop_07",
+    "Name": "SoldierStrategyCard.2010309.1",
+    "CardEffectId": 2010309,
+    "Des": "SoldierStrategyCard.2010309.2",
+    "Desc": "SoldierStrategyCard.2010309.3"
   },
   "2010310": {
     "Id": 2010310,
@@ -408,6 +594,72 @@
     "CardEffectId": 2010319,
     "Des": "SoldierStrategyCard.2010319.2",
     "Desc": "SoldierStrategyCard.2010319.3"
+  },
+  "2010320": {
+    "Id": 2010320,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_04",
+    "Name": "SoldierStrategyCard.2010320.1",
+    "CardEffectId": 2010320,
+    "Des": "SoldierStrategyCard.2010320.2",
+    "Desc": "SoldierStrategyCard.2010320.3",
+    "UnlockCond": 4,
+    "UnlockCondParams": [
+      2
+    ]
+  },
+  "2010321": {
+    "Id": 2010321,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Dice_01",
+    "Name": "SoldierStrategyCard.2010321.1",
+    "CardEffectId": 2010321,
+    "Des": "SoldierStrategyCard.2010321.2",
+    "Desc": "SoldierStrategyCard.2010321.3"
+  },
+  "2010322": {
+    "Id": 2010322,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_EquipBox_01",
+    "Name": "SoldierStrategyCard.2010322.1",
+    "CardEffectId": 2010322,
+    "Des": "SoldierStrategyCard.2010322.2",
+    "Desc": "SoldierStrategyCard.2010322.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2010323": {
+    "Id": 2010323,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_03",
+    "Name": "SoldierStrategyCard.2010323.1",
+    "CardEffectId": 2010323,
+    "Des": "SoldierStrategyCard.2010323.2",
+    "Desc": "SoldierStrategyCard.2010323.3",
+    "UnlockCond": 3,
+    "UnlockCondParams": [
+      2
+    ]
+  },
+  "2010325": {
+    "Id": 2010325,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Equip_05",
+    "Name": "SoldierStrategyCard.2010325.1",
+    "CardEffectId": 2010325,
+    "Des": "SoldierStrategyCard.2010325.2",
+    "Desc": "SoldierStrategyCard.2010325.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
   },
   "2011204": {
     "Id": 2011204,
@@ -518,7 +770,9 @@
     "Name": "SoldierStrategyCard.2011301.1",
     "CardEffectId": 2011301,
     "Des": "SoldierStrategyCard.2011301.2",
-    "Desc": "SoldierStrategyCard.2011301.3"
+    "Desc": "SoldierStrategyCard.2011301.3",
+    "UnlockCond": 5,
+    "IsBookHide": true
   },
   "2011302": {
     "Id": 2011302,
@@ -528,7 +782,9 @@
     "Name": "SoldierStrategyCard.2011302.1",
     "CardEffectId": 2011302,
     "Des": "SoldierStrategyCard.2011302.2",
-    "Desc": "SoldierStrategyCard.2011302.3"
+    "Desc": "SoldierStrategyCard.2011302.3",
+    "UnlockCond": 5,
+    "IsBookHide": true
   },
   "2011303": {
     "Id": 2011303,
@@ -548,7 +804,9 @@
     "Name": "SoldierStrategyCard.2011304.1",
     "CardEffectId": 2011304,
     "Des": "SoldierStrategyCard.2011304.2",
-    "Desc": "SoldierStrategyCard.2011304.3"
+    "Desc": "SoldierStrategyCard.2011304.3",
+    "UnlockCond": 5,
+    "IsBookHide": true
   },
   "2011305": {
     "Id": 2011305,
@@ -609,5 +867,103 @@
     "CardEffectId": 2011310,
     "Des": "SoldierStrategyCard.2011310.2",
     "Desc": "SoldierStrategyCard.2011310.3"
+  },
+  "2011404": {
+    "Id": 2011404,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_04",
+    "Name": "SoldierStrategyCard.2011404.1",
+    "CardEffectId": 2011404,
+    "Des": "SoldierStrategyCard.2011404.2",
+    "Desc": "SoldierStrategyCard.2011404.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011409": {
+    "Id": 2011409,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_09",
+    "Name": "SoldierStrategyCard.2011409.1",
+    "CardEffectId": 2011409,
+    "Des": "SoldierStrategyCard.2011409.2",
+    "Desc": "SoldierStrategyCard.2011409.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011410": {
+    "Id": 2011410,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_10",
+    "Name": "SoldierStrategyCard.2011410.1",
+    "CardEffectId": 2011410,
+    "Des": "SoldierStrategyCard.2011410.2",
+    "Desc": "SoldierStrategyCard.2011410.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011415": {
+    "Id": 2011415,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_15",
+    "Name": "SoldierStrategyCard.2011415.1",
+    "CardEffectId": 2011415,
+    "Des": "SoldierStrategyCard.2011415.2",
+    "Desc": "SoldierStrategyCard.2011415.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011416": {
+    "Id": 2011416,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_16",
+    "Name": "SoldierStrategyCard.2011416.1",
+    "CardEffectId": 2011416,
+    "Des": "SoldierStrategyCard.2011416.2",
+    "Desc": "SoldierStrategyCard.2011416.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011417": {
+    "Id": 2011417,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_17",
+    "Name": "SoldierStrategyCard.2011417.1",
+    "CardEffectId": 2011417,
+    "Des": "SoldierStrategyCard.2011417.2",
+    "Desc": "SoldierStrategyCard.2011417.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
+  },
+  "2011428": {
+    "Id": 2011428,
+    "GroupId": 101,
+    "Rarity": 3,
+    "Icon": "Soldier_00_BuffCard_Chess_01_28",
+    "Name": "SoldierStrategyCard.2011428.1",
+    "CardEffectId": 2011428,
+    "Des": "SoldierStrategyCard.2011428.2",
+    "Desc": "SoldierStrategyCard.2011428.3",
+    "UnlockCond": 6,
+    "UnlockCondParams": [
+      10024
+    ]
   }
 }

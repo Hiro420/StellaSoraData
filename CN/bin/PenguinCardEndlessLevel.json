@@ -167,5 +167,174 @@
     ],
     "AimScore": 2600000,
     "AidePool": 2
+  },
+  "201": {
+    "Id": 201,
+    "GroupId": 2,
+    "Level": 1,
+    "Desc": "PenguinCardEndlessLevel.201.1",
+    "BuffId": [
+      2121
+    ],
+    "AimScore": 500,
+    "AidePool": 3,
+    "InitialCard": [
+      13401,
+      14401
+    ]
+  },
+  "202": {
+    "Id": 202,
+    "GroupId": 2,
+    "Level": 2,
+    "Desc": "PenguinCardEndlessLevel.202.1",
+    "BuffId": [
+      2101
+    ],
+    "AimScore": 2000,
+    "AidePool": 3
+  },
+  "203": {
+    "Id": 203,
+    "GroupId": 2,
+    "Level": 3,
+    "Desc": "PenguinCardEndlessLevel.203.1",
+    "BuffId": [
+      2141
+    ],
+    "AimScore": 4000,
+    "AidePool": 3
+  },
+  "204": {
+    "Id": 204,
+    "GroupId": 2,
+    "Level": 4,
+    "Desc": "PenguinCardEndlessLevel.204.1",
+    "BuffId": [
+      2111
+    ],
+    "AimScore": 6000,
+    "AidePool": 4
+  },
+  "205": {
+    "Id": 205,
+    "GroupId": 2,
+    "Level": 5,
+    "Desc": "PenguinCardEndlessLevel.205.1",
+    "BuffId": [
+      2131
+    ],
+    "AimScore": 8000,
+    "AidePool": 4
+  },
+  "206": {
+    "Id": 206,
+    "GroupId": 2,
+    "Level": 6,
+    "Desc": "PenguinCardEndlessLevel.206.1",
+    "BuffId": [
+      2102
+    ],
+    "AimScore": 25000,
+    "AidePool": 4
+  },
+  "207": {
+    "Id": 207,
+    "GroupId": 2,
+    "Level": 7,
+    "Desc": "PenguinCardEndlessLevel.207.1",
+    "BuffId": [
+      2141
+    ],
+    "AimScore": 70000,
+    "AidePool": 4
+  },
+  "208": {
+    "Id": 208,
+    "GroupId": 2,
+    "Level": 8,
+    "Desc": "PenguinCardEndlessLevel.208.1",
+    "BuffId": [
+      2131
+    ],
+    "AimScore": 50000,
+    "AidePool": 4
+  },
+  "209": {
+    "Id": 209,
+    "GroupId": 2,
+    "Level": 9,
+    "Desc": "PenguinCardEndlessLevel.209.1",
+    "BuffId": [
+      2112
+    ],
+    "AimScore": 150000,
+    "AidePool": 4
+  },
+  "210": {
+    "Id": 210,
+    "GroupId": 2,
+    "Level": 10,
+    "Desc": "PenguinCardEndlessLevel.210.1",
+    "BuffId": [
+      2151
+    ],
+    "AimScore": 300000,
+    "AidePool": 4
+  },
+  "211": {
+    "Id": 211,
+    "GroupId": 2,
+    "Level": 11,
+    "Desc": "PenguinCardEndlessLevel.211.1",
+    "BuffId": [
+      2121
+    ],
+    "AimScore": 700000,
+    "AidePool": 4
+  },
+  "212": {
+    "Id": 212,
+    "GroupId": 2,
+    "Level": 12,
+    "Desc": "PenguinCardEndlessLevel.212.1",
+    "BuffId": [
+      2113
+    ],
+    "AimScore": 680000,
+    "AidePool": 4
+  },
+  "213": {
+    "Id": 213,
+    "GroupId": 2,
+    "Level": 13,
+    "Desc": "PenguinCardEndlessLevel.213.1",
+    "BuffId": [
+      2102
+    ],
+    "AimScore": 1000000,
+    "AidePool": 4
+  },
+  "214": {
+    "Id": 214,
+    "GroupId": 2,
+    "Level": 14,
+    "Desc": "PenguinCardEndlessLevel.214.1",
+    "BuffId": [
+      2131
+    ],
+    "AimScore": 900000,
+    "AidePool": 4
+  },
+  "215": {
+    "Id": 215,
+    "GroupId": 2,
+    "Level": 15,
+    "Desc": "PenguinCardEndlessLevel.215.1",
+    "BuffId": [
+      2151
+    ],
+    "AimScore": 2600000,
+    "AidePool": 4
   }
 }

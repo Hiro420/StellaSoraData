@@ -1015,5 +1015,281 @@
     "AwardItemNum1": 60,
     "AwardItemTid2": 1,
     "AwardItemNum2": 50000
+  },
+  "500100": {
+    "Id": 500100,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500100.1",
+    "AffixJumpTo": [
+      29030401,
+      29030301
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,29030401,29030301]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500101": {
+    "Id": 500101,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500101.1",
+    "AffixJumpTo": [
+      29030902,
+      29032203,
+      29032102
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,29030902,29032203,29032102]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500102": {
+    "Id": 500102,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500102.1",
+    "AffixJumpTo": [
+      200201,
+      29031403,
+      29030203
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,200201,29031403,29030203]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500103": {
+    "Id": 500103,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500103.1",
+    "AffixJumpTo": [
+      200202,
+      29031501,
+      29032501
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,200202,29031501,29032501]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500104": {
+    "Id": 500104,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500104.1",
+    "AffixJumpTo": [
+      200203,
+      29032302,
+      29030502
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,200203,29032302,29030502]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500105": {
+    "Id": 500105,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500105.1",
+    "AffixJumpTo": [
+      200204,
+      29032601,
+      29030203
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,200204,29032601,29030203]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500106": {
+    "Id": 500106,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500106.1",
+    "AffixJumpTo": [
+      200206,
+      29032203,
+      29031001
+    ],
+    "CompleteCond": 65,
+    "CompleteCondParams": "[600005,200206,29032203,29031001]",
+    "AwardItemTid1": 74201,
+    "AwardItemNum1": 600,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500107": {
+    "Id": 500107,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500107.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,0,600005]",
+    "AwardItemTid1": 2,
+    "AwardItemNum1": 50,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500108": {
+    "Id": 500108,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500108.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,10,600005]",
+    "AwardItemTid1": 2,
+    "AwardItemNum1": 50,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500109": {
+    "Id": 500109,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500109.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,20,600005]",
+    "AwardItemTid1": 2,
+    "AwardItemNum1": 50,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500110": {
+    "Id": 500110,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500110.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,30,600005]",
+    "AwardItemTid1": 2,
+    "AwardItemNum1": 50,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500111": {
+    "Id": 500111,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500111.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,40,600005]",
+    "AwardItemTid1": 2,
+    "AwardItemNum1": 50,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500112": {
+    "Id": 500112,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500112.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,50,600005]",
+    "AwardItemTid1": 1,
+    "AwardItemNum1": 22222,
+    "AwardItemTid2": 35001,
+    "AwardItemNum2": 100
+  },
+  "500113": {
+    "Id": 500113,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500113.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,60,600005]",
+    "AwardItemTid1": 1,
+    "AwardItemNum1": 66666,
+    "AwardItemTid2": 35002,
+    "AwardItemNum2": 100
+  },
+  "500114": {
+    "Id": 500114,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500114.1",
+    "CompleteCond": 66,
+    "CompleteCondParams": "[1,70,600005]",
+    "AwardItemTid1": 50003,
+    "AwardItemNum1": 10,
+    "AwardItemTid2": 35003,
+    "AwardItemNum2": 100
+  },
+  "500115": {
+    "Id": 500115,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500115.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,2]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500116": {
+    "Id": 500116,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500116.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,4]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500117": {
+    "Id": 500117,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500117.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,6]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500118": {
+    "Id": 500118,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500118.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,7]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
+  },
+  "500119": {
+    "Id": 500119,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500119.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,9]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 50004,
+    "AwardItemNum2": 10
+  },
+  "500120": {
+    "Id": 500120,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500120.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,12]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 82004,
+    "AwardItemNum2": 100
+  },
+  "500121": {
+    "Id": 500121,
+    "GroupId": 5001,
+    "Title": "TravelerDuelChallengeQuest.500121.1",
+    "CompleteCond": 67,
+    "CompleteCondParams": "[600005,13]",
+    "AwardItemTid1": 74202,
+    "AwardItemNum1": 60,
+    "AwardItemTid2": 1,
+    "AwardItemNum2": 50000
   }
 }

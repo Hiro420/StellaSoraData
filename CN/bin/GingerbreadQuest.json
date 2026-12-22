@@ -1,0 +1,65 @@
+{
+  "40002101": {
+    "Id": 40002101,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002101.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,500]",
+    "RewardId": 1,
+    "RewardQty": 50000
+  },
+  "40002102": {
+    "Id": 40002102,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002102.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,1000]",
+    "RewardId": 30003,
+    "RewardQty": 5
+  },
+  "40002103": {
+    "Id": 40002103,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002103.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,1500]",
+    "RewardId": 50003,
+    "RewardQty": 5
+  },
+  "40002104": {
+    "Id": 40002104,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002104.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,2000]",
+    "RewardId": 32000,
+    "RewardQty": 10
+  },
+  "40002105": {
+    "Id": 40002105,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002105.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,3000]",
+    "RewardId": 82001,
+    "RewardQty": 5
+  },
+  "40002106": {
+    "Id": 40002106,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002106.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,4000]",
+    "RewardId": 82004,
+    "RewardQty": 5
+  },
+  "40002107": {
+    "Id": 40002107,
+    "ActivityId": 400021,
+    "QuestDes": "GingerbreadQuest.40002107.1",
+    "CompleteCond": 183,
+    "CompleteCondParams": "[400021,5000]",
+    "RewardId": 82007,
+    "RewardQty": 5
+  }
+}

@@ -1762,5 +1762,29 @@
     "RewardQty5": 100,
     "Reward6": 1,
     "RewardQty6": 1000000
+  },
+  "2010501": {
+    "Id": 2010501,
+    "TaskTabType": 1,
+    "TabText": "ActivityTaskGroup.2010501.1",
+    "ActivityGroupName": "雪夜对决 · 梦幻舞台的嫌疑人X",
+    "ActivityId": 2010503,
+    "Order": 1
+  },
+  "2010502": {
+    "Id": 2010502,
+    "TaskTabType": 2,
+    "TabText": "ActivityTaskGroup.2010502.1",
+    "ActivityGroupName": "雪夜对决 · 梦幻舞台的嫌疑人X",
+    "ActivityId": 2010503,
+    "Order": 2
+  },
+  "2010503": {
+    "Id": 2010503,
+    "TaskTabType": 3,
+    "TabText": "ActivityTaskGroup.2010503.1",
+    "ActivityGroupName": "雪夜对决 · 梦幻舞台的嫌疑人X",
+    "ActivityId": 2010503,
+    "Order": 3
   }
 }

@@ -126,5 +126,29 @@
     "DesText": "LoginRewardControl.302001.1",
     "UIAssets": "_302001/MallCheckInAct",
     "CtrlName": "_302001/MallCheckInCtrl"
+  },
+  "301061": {
+    "Id": 301061,
+    "RewardsGroup": 301061,
+    "DesText": "LoginRewardControl.301061.1",
+    "UIAssets": "_301061/loginSpReward_act_01",
+    "CtrlName": "_301061/LoginSpRewardCtrl_01",
+    "PopUpUIAssets": "_301061/LoginSpReward_01"
+  },
+  "301062": {
+    "Id": 301062,
+    "RewardsGroup": 301062,
+    "DesText": "LoginRewardControl.301062.1",
+    "UIAssets": "_301062/loginReward_act_01",
+    "CtrlName": "_301062/LoginRewardCtrl_01",
+    "PopUpUIAssets": "_301062/LoginReward_01"
+  },
+  "301064": {
+    "Id": 301064,
+    "RewardsGroup": 301064,
+    "DesText": "LoginRewardControl.301064.1",
+    "UIAssets": "_301064/loginSpReward_act_01",
+    "CtrlName": "_301064/LoginSpRewardCtrl_01",
+    "PopUpUIAssets": "_301064/LoginSpReward_01"
   }
 }

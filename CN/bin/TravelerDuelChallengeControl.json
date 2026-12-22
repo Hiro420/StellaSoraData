@@ -46,5 +46,18 @@
     "TargetGroupId": 600004,
     "FansLevelGroupId": 600004,
     "HonorId": 119903
+  },
+  "600005": {
+    "Id": 600005,
+    "BossLevelId": 500100,
+    "AffixGroupIds": "[200201,200202,200203,200204,200205,314,317,321,0,311,303,323,309,304,312,322,302,315,325,320,305,324,308,326,318,310]",
+    "QuestGroupId": 5001,
+    "BackGroundSource": "duelquest_1001",
+    "OpenTime": "2026-12-22T12:00:00+08:00",
+    "EndTime": "2027-01-05T03:59:59+08:00",
+    "HotValueRewardsGroupId": 600005,
+    "TargetGroupId": 600005,
+    "FansLevelGroupId": 600005,
+    "HonorId": 119904
   }
 }

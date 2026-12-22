@@ -698,6 +698,16 @@
     "Desc": "JumpTo.84.1",
     "Icon": "Icon/JumpTo/btn_icon_system_MallGem"
   },
+  "85": {
+    "Id": 85,
+    "Type": 11,
+    "Param": [
+      2,
+      4
+    ],
+    "Desc": "JumpTo.85.1",
+    "Icon": "Icon/JumpTo/btn_icon_system_MallGem"
+  },
   "5005": {
     "Id": 5005,
     "Type": 40,
@@ -1031,6 +1041,15 @@
       62061
     ],
     "Desc": "JumpTo.62061.1",
+    "Icon": "Icon/JumpTo/btn_icon_system_WeekBoss"
+  },
+  "62071": {
+    "Id": 62071,
+    "Type": 36,
+    "Param": [
+      62071
+    ],
+    "Desc": "JumpTo.62071.1",
     "Icon": "Icon/JumpTo/btn_icon_system_WeekBoss"
   },
   "400000": {
@@ -1576,6 +1595,15 @@
     "Desc": "JumpTo.20063001.1",
     "Icon": "Icon/JumpTo/btn_icon_system_Production"
   },
+  "20103001": {
+    "Id": 20103001,
+    "Type": 17,
+    "Param": [
+      20103001
+    ],
+    "Desc": "JumpTo.20103001.1",
+    "Icon": "Icon/JumpTo/btn_icon_system_Production"
+  },
   "21003001": {
     "Id": 21003001,
     "Type": 17,
@@ -1628,6 +1656,15 @@
       21063001
     ],
     "Desc": "JumpTo.21063001.1",
+    "Icon": "Icon/JumpTo/btn_icon_system_Production"
+  },
+  "21103001": {
+    "Id": 21103001,
+    "Type": 17,
+    "Param": [
+      21103001
+    ],
+    "Desc": "JumpTo.21103001.1",
     "Icon": "Icon/JumpTo/btn_icon_system_Production"
   },
   "35010001": {

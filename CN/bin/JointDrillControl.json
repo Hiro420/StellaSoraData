@@ -118,5 +118,20 @@
     "CtrlName": "JointDrillActCtrl",
     "DescText": "JointDrillControl.510008.2",
     "DetailDesc": "JointDrillControl.510008.3"
+  },
+  "510009": {
+    "Id": 510009,
+    "Type": 2,
+    "DrillStartTime": 86400,
+    "DrillDurationTime": 557999,
+    "DrillLevelGroupId": 51009,
+    "DrillQuestGroupId": 1009,
+    "PlotTitle": "JointDrillControl.510009.4",
+    "PlotDesc": "JointDrillControl.510009.5",
+    "BG": "UI_Activity/_510009/SpriteAtlas/bg_jointdrill",
+    "DrillPrefab": "_510009/jointDrill_act_01",
+    "CtrlName": "JointDrillActCtrl",
+    "DescText": "JointDrillControl.510009.2",
+    "DetailDesc": "JointDrillControl.510009.3"
   }
 }

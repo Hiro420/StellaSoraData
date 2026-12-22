@@ -11,7 +11,11 @@
     "PutType": 4,
     "Fixed": 1,
     "Tab": 5,
-    "CollectionValue": 10
+    "CollectionValue": 10,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720002": {
     "Id": 720002,
@@ -25,7 +29,11 @@
     "PutType": 5,
     "Fixed": 2,
     "Tab": 6,
-    "CollectionValue": 10
+    "CollectionValue": 10,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720003": {
     "Id": 720003,
@@ -39,7 +47,11 @@
     "PutType": 7,
     "Fixed": 5,
     "Tab": 7,
-    "CollectionValue": 10
+    "CollectionValue": 10,
+    "BuildPrice": 30,
+    "DisPrice": 28,
+    "TransformTid": 701,
+    "TransformQty": 30
   },
   "720000": {
     "Id": 720000,
@@ -67,7 +79,11 @@
     "PutType": 7,
     "Fixed": 5,
     "Tab": 7,
-    "CollectionValue": 10
+    "CollectionValue": 10,
+    "BuildPrice": 130,
+    "DisPrice": 118,
+    "TransformTid": 701,
+    "TransformQty": 130
   },
   "700001": {
     "Id": 700001,
@@ -81,7 +97,10 @@
     "Tab": 8,
     "Function": 1,
     "BubbleIcon": "Icon/ZZZOther/dorminter_phone",
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "700002": {
     "Id": 700002,
@@ -96,7 +115,10 @@
     "Tab": 8,
     "Function": 2,
     "BubbleIcon": "Icon/ZZZOther/dorminter_composite",
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "700003": {
     "Id": 700003,
@@ -113,7 +135,10 @@
     ],
     "Tab": 8,
     "BubbleIcon": "Icon/ZZZOther/dorminter_get",
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "700004": {
     "Id": 700004,
@@ -128,7 +153,10 @@
     "Tab": 8,
     "Function": 3,
     "BubbleIcon": "Icon/ZZZOther/dorminter_music",
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "700005": {
     "Id": 700005,
@@ -142,7 +170,10 @@
     "Tab": 8,
     "Function": 1,
     "BubbleIcon": "Icon/ZZZOther/dorminter_phone",
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710001": {
     "Id": 710001,
@@ -156,7 +187,10 @@
     ],
     "ActorSD_Id": 1,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710003": {
     "Id": 710003,
@@ -170,7 +204,10 @@
     ],
     "ActorSD_Id": 103,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710004": {
     "Id": 710004,
@@ -184,7 +221,10 @@
     ],
     "ActorSD_Id": 112,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710005": {
     "Id": 710005,
@@ -198,7 +238,10 @@
     ],
     "ActorSD_Id": 111,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710007": {
     "Id": 710007,
@@ -212,7 +255,10 @@
     ],
     "ActorSD_Id": 133,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710008": {
     "Id": 710008,
@@ -226,7 +272,10 @@
     ],
     "ActorSD_Id": 144,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710010": {
     "Id": 710010,
@@ -240,7 +289,10 @@
     ],
     "ActorSD_Id": 134,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710011": {
     "Id": 710011,
@@ -254,7 +306,10 @@
     ],
     "ActorSD_Id": 156,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710012": {
     "Id": 710012,
@@ -268,7 +323,10 @@
     ],
     "ActorSD_Id": 135,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710013": {
     "Id": 710013,
@@ -282,7 +340,10 @@
     ],
     "ActorSD_Id": 110,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710014": {
     "Id": 710014,
@@ -296,7 +357,10 @@
     ],
     "ActorSD_Id": 162,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710016": {
     "Id": 710016,
@@ -310,7 +374,10 @@
     ],
     "ActorSD_Id": 161,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "710017": {
     "Id": 710017,
@@ -324,7 +391,44 @@
     ],
     "ActorSD_Id": 121,
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
+  },
+  "710018": {
+    "Id": 710018,
+    "ModelPrefab": "DormFurniture/Exclusive/710018_166_kaoxiang/710018.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "ActorSD_Id": 166,
+    "Tab": 1,
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
+  },
+  "710019": {
+    "Id": 710019,
+    "ModelPrefab": "DormFurniture/Exclusive/710019_158_shengdanshu/710019.prefab",
+    "L": 4,
+    "W": 4,
+    "H": 4,
+    "CanIn": [
+      0,
+      1
+    ],
+    "ActorSD_Id": 158,
+    "Tab": 1,
+    "CollectionValue": 500,
+    "TransformTid": 1,
+    "TransformQty": 10000,
+    "IsUnique": true
   },
   "720039": {
     "Id": 720039,
@@ -338,7 +442,11 @@
     "PutType": 4,
     "Fixed": 1,
     "Tab": 5,
-    "CollectionValue": 190
+    "CollectionValue": 190,
+    "BuildPrice": 180,
+    "DisPrice": 162,
+    "TransformTid": 701,
+    "TransformQty": 180
   },
   "720040": {
     "Id": 720040,
@@ -352,7 +460,11 @@
     "PutType": 5,
     "Fixed": 2,
     "Tab": 6,
-    "CollectionValue": 190
+    "CollectionValue": 190,
+    "BuildPrice": 180,
+    "DisPrice": 162,
+    "TransformTid": 701,
+    "TransformQty": 180
   },
   "720004": {
     "Id": 720004,
@@ -365,7 +477,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 100,
+    "DisPrice": 90,
+    "TransformTid": 701,
+    "TransformQty": 100
   },
   "720005": {
     "Id": 720005,
@@ -378,7 +494,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720006": {
     "Id": 720006,
@@ -391,7 +511,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720007": {
     "Id": 720007,
@@ -404,7 +528,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720008": {
     "Id": 720008,
@@ -418,7 +546,11 @@
     ],
     "PutType": 2,
     "Tab": 3,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720009": {
     "Id": 720009,
@@ -431,7 +563,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720010": {
     "Id": 720010,
@@ -444,7 +580,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720071": {
     "Id": 720071,
@@ -457,7 +597,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720072": {
     "Id": 720072,
@@ -470,7 +614,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720073": {
     "Id": 720073,
@@ -483,7 +631,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720074": {
     "Id": 720074,
@@ -496,7 +648,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720075": {
     "Id": 720075,
@@ -509,7 +665,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720076": {
     "Id": 720076,
@@ -522,7 +682,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720077": {
     "Id": 720077,
@@ -535,7 +699,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720078": {
     "Id": 720078,
@@ -548,7 +716,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720079": {
     "Id": 720079,
@@ -561,7 +733,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720080": {
     "Id": 720080,
@@ -574,7 +750,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720081": {
     "Id": 720081,
@@ -587,7 +767,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720082": {
     "Id": 720082,
@@ -600,7 +784,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720083": {
     "Id": 720083,
@@ -614,7 +802,11 @@
     ],
     "PutType": 2,
     "Tab": 3,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 30,
+    "DisPrice": 28,
+    "TransformTid": 701,
+    "TransformQty": 30
   },
   "720084": {
     "Id": 720084,
@@ -627,7 +819,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720085": {
     "Id": 720085,
@@ -640,7 +836,11 @@
     ],
     "PutType": 1,
     "Tab": 4,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 100,
+    "DisPrice": 90,
+    "TransformTid": 701,
+    "TransformQty": 100
   },
   "720086": {
     "Id": 720086,
@@ -653,7 +853,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 70
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720087": {
     "Id": 720087,
@@ -666,7 +870,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 70
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720088": {
     "Id": 720088,
@@ -679,7 +887,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 70
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720089": {
     "Id": 720089,
@@ -692,7 +904,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 70
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720090": {
     "Id": 720090,
@@ -705,7 +921,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720091": {
     "Id": 720091,
@@ -718,7 +938,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720092": {
     "Id": 720092,
@@ -732,7 +956,11 @@
     ],
     "PutType": 2,
     "Tab": 3,
-    "CollectionValue": 210
+    "CollectionValue": 210,
+    "BuildPrice": 100,
+    "DisPrice": 90,
+    "TransformTid": 701,
+    "TransformQty": 100
   },
   "720012": {
     "Id": 720012,
@@ -745,7 +973,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "BuildPrice": 150,
+    "DisPrice": 136,
+    "TransformTid": 701,
+    "TransformQty": 150
   },
   "720013": {
     "Id": 720013,
@@ -757,7 +989,11 @@
       0
     ],
     "Tab": 2,
-    "CollectionValue": 70
+    "CollectionValue": 70,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720014": {
     "Id": 720014,
@@ -770,7 +1006,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720015": {
     "Id": 720015,
@@ -783,7 +1023,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720016": {
     "Id": 720016,
@@ -796,7 +1040,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720017": {
     "Id": 720017,
@@ -809,7 +1057,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720018": {
     "Id": 720018,
@@ -822,7 +1074,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720019": {
     "Id": 720019,
@@ -836,7 +1092,11 @@
     ],
     "PutType": 2,
     "Tab": 3,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 20,
+    "DisPrice": 18,
+    "TransformTid": 701,
+    "TransformQty": 20
   },
   "720041": {
     "Id": 720041,
@@ -849,7 +1109,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720042": {
     "Id": 720042,
@@ -862,7 +1126,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720043": {
     "Id": 720043,
@@ -875,7 +1143,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720044": {
     "Id": 720044,
@@ -888,7 +1160,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720045": {
     "Id": 720045,
@@ -901,7 +1177,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720046": {
     "Id": 720046,
@@ -914,7 +1194,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720047": {
     "Id": 720047,
@@ -927,7 +1211,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 100,
+    "DisPrice": 90,
+    "TransformTid": 701,
+    "TransformQty": 100
   },
   "720048": {
     "Id": 720048,
@@ -940,7 +1228,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "BuildPrice": 150,
+    "DisPrice": 136,
+    "TransformTid": 701,
+    "TransformQty": 150
   },
   "720049": {
     "Id": 720049,
@@ -953,7 +1245,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720050": {
     "Id": 720050,
@@ -966,7 +1262,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 90,
+    "DisPrice": 82,
+    "TransformTid": 701,
+    "TransformQty": 90
   },
   "720051": {
     "Id": 720051,
@@ -978,7 +1278,11 @@
       0
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720052": {
     "Id": 720052,
@@ -991,7 +1295,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720053": {
     "Id": 720053,
@@ -1004,7 +1312,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720054": {
     "Id": 720054,
@@ -1017,7 +1329,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720055": {
     "Id": 720055,
@@ -1030,7 +1346,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720056": {
     "Id": 720056,
@@ -1043,7 +1363,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720057": {
     "Id": 720057,
@@ -1056,7 +1380,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720058": {
     "Id": 720058,
@@ -1069,7 +1397,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720059": {
     "Id": 720059,
@@ -1082,7 +1414,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720060": {
     "Id": 720060,
@@ -1095,7 +1431,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720061": {
     "Id": 720061,
@@ -1108,7 +1448,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 60
+    "CollectionValue": 60,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   },
   "720062": {
     "Id": 720062,
@@ -1121,7 +1465,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720063": {
     "Id": 720063,
@@ -1134,7 +1482,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720064": {
     "Id": 720064,
@@ -1147,7 +1499,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720065": {
     "Id": 720065,
@@ -1160,7 +1516,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720066": {
     "Id": 720066,
@@ -1173,7 +1533,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720067": {
     "Id": 720067,
@@ -1186,7 +1550,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720068": {
     "Id": 720068,
@@ -1199,7 +1567,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720069": {
     "Id": 720069,
@@ -1212,7 +1584,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720070": {
     "Id": 720070,
@@ -1225,7 +1601,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 50
+    "CollectionValue": 50,
+    "BuildPrice": 40,
+    "DisPrice": 36,
+    "TransformTid": 701,
+    "TransformQty": 40
   },
   "720020": {
     "Id": 720020,
@@ -1239,7 +1619,11 @@
     "PutType": 7,
     "Fixed": 5,
     "Tab": 7,
-    "CollectionValue": 270
+    "CollectionValue": 270,
+    "BuildPrice": 30,
+    "DisPrice": 28,
+    "TransformTid": 701,
+    "TransformQty": 30
   },
   "720021": {
     "Id": 720021,
@@ -1252,7 +1636,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 500
+    "CollectionValue": 500,
+    "BuildPrice": 180,
+    "DisPrice": 162,
+    "TransformTid": 701,
+    "TransformQty": 180
   },
   "720022": {
     "Id": 720022,
@@ -1265,7 +1653,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 270
+    "CollectionValue": 270,
+    "BuildPrice": 120,
+    "DisPrice": 108,
+    "TransformTid": 701,
+    "TransformQty": 120
   },
   "720023": {
     "Id": 720023,
@@ -1278,7 +1670,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720024": {
     "Id": 720024,
@@ -1291,7 +1687,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720025": {
     "Id": 720025,
@@ -1304,7 +1704,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720026": {
     "Id": 720026,
@@ -1317,7 +1721,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
   },
   "720027": {
     "Id": 720027,
@@ -1330,7 +1738,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720028": {
     "Id": 720028,
@@ -1344,7 +1756,11 @@
     ],
     "PutType": 2,
     "Tab": 3,
-    "CollectionValue": 220
+    "CollectionValue": 220,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720093": {
     "Id": 720093,
@@ -1357,7 +1773,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720094": {
     "Id": 720094,
@@ -1370,7 +1790,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720095": {
     "Id": 720095,
@@ -1383,7 +1807,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720096": {
     "Id": 720096,
@@ -1396,7 +1824,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720097": {
     "Id": 720097,
@@ -1409,7 +1841,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "BuildPrice": 90,
+    "DisPrice": 82,
+    "TransformTid": 701,
+    "TransformQty": 90
   },
   "720098": {
     "Id": 720098,
@@ -1422,7 +1858,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 130
+    "CollectionValue": 130,
+    "BuildPrice": 90,
+    "DisPrice": 82,
+    "TransformTid": 701,
+    "TransformQty": 90
   },
   "720099": {
     "Id": 720099,
@@ -1435,7 +1875,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720100": {
     "Id": 720100,
@@ -1448,7 +1892,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720101": {
     "Id": 720101,
@@ -1461,7 +1909,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720102": {
     "Id": 720102,
@@ -1474,7 +1926,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720103": {
     "Id": 720103,
@@ -1487,7 +1943,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720104": {
     "Id": 720104,
@@ -1500,7 +1960,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720105": {
     "Id": 720105,
@@ -1513,7 +1977,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 220
+    "CollectionValue": 220,
+    "BuildPrice": 150,
+    "DisPrice": 136,
+    "TransformTid": 701,
+    "TransformQty": 150
   },
   "720106": {
     "Id": 720106,
@@ -1526,7 +1994,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 100
+    "CollectionValue": 100,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
   },
   "720107": {
     "Id": 720107,
@@ -1539,7 +2011,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 200
+    "CollectionValue": 200,
+    "BuildPrice": 120,
+    "DisPrice": 108,
+    "TransformTid": 701,
+    "TransformQty": 120
   },
   "720108": {
     "Id": 720108,
@@ -1552,7 +2028,11 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720109": {
     "Id": 720109,
@@ -1565,7 +2045,11 @@
       1
     ],
     "Tab": 1,
-    "CollectionValue": 110
+    "CollectionValue": 110,
+    "BuildPrice": 80,
+    "DisPrice": 72,
+    "TransformTid": 701,
+    "TransformQty": 80
   },
   "720110": {
     "Id": 720110,
@@ -1578,6 +2062,1218 @@
       1
     ],
     "Tab": 2,
-    "CollectionValue": 200
+    "CollectionValue": 200,
+    "BuildPrice": 140,
+    "DisPrice": 126,
+    "TransformTid": 701,
+    "TransformQty": 140
+  },
+  "720111": {
+    "Id": 720111,
+    "ModelPrefab": "DormFurniture/1004/720111_1004_qiangzhi/720111_1004.prefab",
+    "L": 16,
+    "W": 16,
+    "H": 5,
+    "CanIn": [
+      1
+    ],
+    "PutType": 4,
+    "Fixed": 1,
+    "Tab": 5,
+    "CollectionValue": 270,
+    "BuildPrice": 270,
+    "DisPrice": 244,
+    "TransformTid": 701,
+    "TransformQty": 270
+  },
+  "720112": {
+    "Id": 720112,
+    "ModelPrefab": "DormFurniture/1004/720112_1004_diban/720112_1004.prefab",
+    "L": 16,
+    "W": 16,
+    "H": 1,
+    "CanIn": [
+      1
+    ],
+    "PutType": 5,
+    "Fixed": 2,
+    "Tab": 6,
+    "CollectionValue": 270,
+    "BuildPrice": 270,
+    "DisPrice": 244,
+    "TransformTid": 701,
+    "TransformQty": 270
+  },
+  "720113": {
+    "Id": 720113,
+    "ModelPrefab": "DormFurniture/1004/720113_1004_dianti/720113_1004.prefab",
+    "L": 1,
+    "W": 4,
+    "H": 4,
+    "CanIn": [
+      1
+    ],
+    "PutType": 7,
+    "Fixed": 5,
+    "Tab": 7,
+    "CollectionValue": 170,
+    "BuildPrice": 170,
+    "DisPrice": 154,
+    "TransformTid": 701,
+    "TransformQty": 170
+  },
+  "720114": {
+    "Id": 720114,
+    "ModelPrefab": "DormFurniture/1004/720114_1004_bilu/720114_1004.prefab",
+    "L": 5,
+    "W": 2,
+    "H": 5,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 320,
+    "BuildPrice": 320,
+    "DisPrice": 288,
+    "TransformTid": 701,
+    "TransformQty": 320
+  },
+  "720115": {
+    "Id": 720115,
+    "ModelPrefab": "DormFurniture/1004/720115_1004_guizi1/720115_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720116": {
+    "Id": 720116,
+    "ModelPrefab": "DormFurniture/1004/720116_1004_guizi2/720116_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720117": {
+    "Id": 720117,
+    "ModelPrefab": "DormFurniture/1004/720117_1004_aigui1/720117_1004.prefab",
+    "L": 3,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720118": {
+    "Id": 720118,
+    "ModelPrefab": "DormFurniture/1004/720118_1004_aigui2/720118_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720119": {
+    "Id": 720119,
+    "ModelPrefab": "DormFurniture/1004/720119_1004_zhutai/720119_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720120": {
+    "Id": 720120,
+    "ModelPrefab": "DormFurniture/1004/720120_1004_canzhuo/720120_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720121": {
+    "Id": 720121,
+    "ModelPrefab": "DormFurniture/1004/720121_1004_canzhuoyi/720121_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720122": {
+    "Id": 720122,
+    "ModelPrefab": "DormFurniture/1004/720122_1004_shafa1/720122_1004.prefab",
+    "L": 3,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 140,
+    "BuildPrice": 140,
+    "DisPrice": 126,
+    "TransformTid": 701,
+    "TransformQty": 140
+  },
+  "720123": {
+    "Id": 720123,
+    "ModelPrefab": "DormFurniture/1004/720123_1004_shafa2/720123_1004.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720125": {
+    "Id": 720125,
+    "ModelPrefab": "DormFurniture/1004/720125_1004_chaji/720125_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720126": {
+    "Id": 720126,
+    "ModelPrefab": "DormFurniture/1004/720126_1004_guizi3/720126_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 1,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720127": {
+    "Id": 720127,
+    "ModelPrefab": "DormFurniture/1004/720127_1004_xiaogui/720127_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720128": {
+    "Id": 720128,
+    "ModelPrefab": "DormFurniture/1004/720128_1004_shengdanshu1/720128_1004.prefab",
+    "L": 3,
+    "W": 3,
+    "H": 4,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 320,
+    "BuildPrice": 320,
+    "DisPrice": 288,
+    "TransformTid": 701,
+    "TransformQty": 320
+  },
+  "720129": {
+    "Id": 720129,
+    "ModelPrefab": "DormFurniture/1004/720129_1004_liwudai/720129_1004.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 3,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 170,
+    "BuildPrice": 170,
+    "DisPrice": 154,
+    "TransformTid": 701,
+    "TransformQty": 170
+  },
+  "720130": {
+    "Id": 720130,
+    "ModelPrefab": "DormFurniture/1004/720130_1004_mudiao/720130_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720131": {
+    "Id": 720131,
+    "ModelPrefab": "DormFurniture/1004/720131_1004_liwuhe1/720131_1004.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720132": {
+    "Id": 720132,
+    "ModelPrefab": "DormFurniture/1004/720132_1004_buou/720132_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720133": {
+    "Id": 720133,
+    "ModelPrefab": "DormFurniture/1004/720133_1004_shengdanshu2/720133_1004.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720134": {
+    "Id": 720134,
+    "ModelPrefab": "DormFurniture/1004/720134_1004_yijia/720134_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720135": {
+    "Id": 720135,
+    "ModelPrefab": "DormFurniture/1004/720135_1004_deng/720135_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720136": {
+    "Id": 720136,
+    "ModelPrefab": "DormFurniture/1004/720136_1004_liwuhe2/720136_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720137": {
+    "Id": 720137,
+    "ModelPrefab": "DormFurniture/1004/720137_1004_zhiwu/720137_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720138": {
+    "Id": 720138,
+    "ModelPrefab": "DormFurniture/1004/720138_1004_maotanjia/720138_1004.prefab",
+    "L": 1,
+    "W": 2,
+    "H": 2,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720139": {
+    "Id": 720139,
+    "ModelPrefab": "DormFurniture/1004/720139_1004_chuanghu/720139_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720140": {
+    "Id": 720140,
+    "ModelPrefab": "DormFurniture/1004/720140_1004_liangpian/720140_1004.prefab",
+    "L": 4,
+    "W": 1,
+    "H": 4,
+    "CanIn": [
+      1
+    ],
+    "PutType": 3,
+    "Tab": 4,
+    "CollectionValue": 140,
+    "BuildPrice": 140,
+    "DisPrice": 126,
+    "TransformTid": 701,
+    "TransformQty": 140
+  },
+  "720141": {
+    "Id": 720141,
+    "ModelPrefab": "DormFurniture/1004/720141_1004_xiangkuang1/720141_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720142": {
+    "Id": 720142,
+    "ModelPrefab": "DormFurniture/1004/720142_1004_xiangkuang2/720142_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720143": {
+    "Id": 720143,
+    "ModelPrefab": "DormFurniture/1004/720143_1004_guajian1/720143_1004.prefab",
+    "L": 5,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 130,
+    "BuildPrice": 130,
+    "DisPrice": 118,
+    "TransformTid": 701,
+    "TransformQty": 130
+  },
+  "720144": {
+    "Id": 720144,
+    "ModelPrefab": "DormFurniture/1004/720144_1004_wazi/720144_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720145": {
+    "Id": 720145,
+    "ModelPrefab": "DormFurniture/1004/720145_1004_guajian2/720145_1004.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720146": {
+    "Id": 720146,
+    "ModelPrefab": "DormFurniture/1004/720146_1004_guajian4/720146_1004.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      1
+    ],
+    "PutType": 1,
+    "Tab": 4,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720147": {
+    "Id": 720147,
+    "ModelPrefab": "DormFurniture/1004/720147_1004_ditan1/720147_1004.prefab",
+    "L": 7,
+    "W": 6,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 130,
+    "BuildPrice": 130,
+    "DisPrice": 118,
+    "TransformTid": 701,
+    "TransformQty": 130
+  },
+  "720148": {
+    "Id": 720148,
+    "ModelPrefab": "DormFurniture/1004/720148_1004_ditan2/720148_1004.prefab",
+    "L": 4,
+    "W": 4,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 70,
+    "BuildPrice": 70,
+    "DisPrice": 64,
+    "TransformTid": 701,
+    "TransformQty": 70
+  },
+  "720149": {
+    "Id": 720149,
+    "ModelPrefab": "DormFurniture/1004/720149_1004_ditan3/720149_1004.prefab",
+    "L": 5,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720150": {
+    "Id": 720150,
+    "ModelPrefab": "DormFurniture/1004/720150_1004_ditan4/720150_1004.prefab",
+    "L": 3,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 60,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720151": {
+    "Id": 720151,
+    "ModelPrefab": "DormFurniture/1005/720151_1005_dianti/720151_1005.prefab",
+    "L": 1,
+    "W": 4,
+    "H": 4,
+    "CanIn": [
+      0
+    ],
+    "PutType": 7,
+    "Fixed": 5,
+    "Tab": 7,
+    "CollectionValue": 260,
+    "BuildPrice": 130,
+    "DisPrice": 118,
+    "TransformTid": 701,
+    "TransformQty": 130
+  },
+  "720152": {
+    "Id": 720152,
+    "ModelPrefab": "DormFurniture/1005/720152_1005_xuewu/720152_1005.prefab",
+    "L": 3,
+    "W": 3,
+    "H": 3,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 480,
+    "BuildPrice": 240,
+    "DisPrice": 216,
+    "TransformTid": 701,
+    "TransformQty": 240
+  },
+  "720153": {
+    "Id": 720153,
+    "ModelPrefab": "DormFurniture/1005/720153_1005_shu1/720153_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720154": {
+    "Id": 720154,
+    "ModelPrefab": "DormFurniture/1005/720154_1005_shu2/720154_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720155": {
+    "Id": 720155,
+    "ModelPrefab": "DormFurniture/1005/720155_1005_shu3/720155_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720156": {
+    "Id": 720156,
+    "ModelPrefab": "DormFurniture/1005/720156_1005_deng/720156_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720157": {
+    "Id": 720157,
+    "ModelPrefab": "DormFurniture/1005/720157_1005_lupai/720157_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720158": {
+    "Id": 720158,
+    "ModelPrefab": "DormFurniture/1005/720158_1005_weilan/720158_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720159": {
+    "Id": 720159,
+    "ModelPrefab": "DormFurniture/1005/720159_1005_weilan02/720159_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720160": {
+    "Id": 720160,
+    "ModelPrefab": "DormFurniture/1005/720160_1005_xue1/720160_1005.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 40,
+    "BuildPrice": 20,
+    "DisPrice": 18,
+    "TransformTid": 701,
+    "TransformQty": 20
+  },
+  "720161": {
+    "Id": 720161,
+    "ModelPrefab": "DormFurniture/1005/720161_1005_xue2/720161_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 40,
+    "BuildPrice": 20,
+    "DisPrice": 18,
+    "TransformTid": 701,
+    "TransformQty": 20
+  },
+  "720162": {
+    "Id": 720162,
+    "ModelPrefab": "DormFurniture/1005/720162_1005_xue3/720162_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 40,
+    "BuildPrice": 20,
+    "DisPrice": 18,
+    "TransformTid": 701,
+    "TransformQty": 20
+  },
+  "720163": {
+    "Id": 720163,
+    "ModelPrefab": "DormFurniture/1005/720163_1005_zhuzi/720163_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720164": {
+    "Id": 720164,
+    "ModelPrefab": "DormFurniture/1005/720164_1005_men1/720164_1005.prefab",
+    "L": 3,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720165": {
+    "Id": 720165,
+    "ModelPrefab": "DormFurniture/1005/720165_1005_guai/720165_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720166": {
+    "Id": 720166,
+    "ModelPrefab": "DormFurniture/1005/720166_1005_guai2/720166_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720167": {
+    "Id": 720167,
+    "ModelPrefab": "DormFurniture/1005/720167_1005_deng/720167_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 3,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720168": {
+    "Id": 720168,
+    "ModelPrefab": "DormFurniture/1005/720168_1005_xueche/720168_1005.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 120,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720169": {
+    "Id": 720169,
+    "ModelPrefab": "DormFurniture/1005/720169_1005_liwu/720169_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720170": {
+    "Id": 720170,
+    "ModelPrefab": "DormFurniture/1005/720170_1005_xinxiang/720170_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0,
+      1
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720171": {
+    "Id": 720171,
+    "ModelPrefab": "DormFurniture/1005/720171_1005_changyi/720171_1005.prefab",
+    "L": 2,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720172": {
+    "Id": 720172,
+    "ModelPrefab": "DormFurniture/1005/720172_1005_deng/720172_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720173": {
+    "Id": 720173,
+    "ModelPrefab": "DormFurniture/1005/720173_1005_zhuo/720173_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 1,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720174": {
+    "Id": 720174,
+    "ModelPrefab": "DormFurniture/1005/720174_1005_shuijingqiu/720174_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 120,
+    "BuildPrice": 60,
+    "DisPrice": 54,
+    "TransformTid": 701,
+    "TransformQty": 60
+  },
+  "720175": {
+    "Id": 720175,
+    "ModelPrefab": "DormFurniture/1005/720175_1005_xueren/720175_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720176": {
+    "Id": 720176,
+    "ModelPrefab": "DormFurniture/1005/720176_1005_cao1/720176_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720177": {
+    "Id": 720177,
+    "ModelPrefab": "DormFurniture/1005/720177_1005_shu/720177_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720178": {
+    "Id": 720178,
+    "ModelPrefab": "DormFurniture/1005/720178_1005_cao2/720178_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720179": {
+    "Id": 720179,
+    "ModelPrefab": "DormFurniture/1005/720179_1005_cao2/720179_1005.prefab",
+    "L": 2,
+    "W": 1,
+    "H": 2,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720180": {
+    "Id": 720180,
+    "ModelPrefab": "DormFurniture/1005/720180_1005_xue4/720180_1005.prefab",
+    "L": 3,
+    "W": 2,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720181": {
+    "Id": 720181,
+    "ModelPrefab": "DormFurniture/1005/720181_1005_xue5/720181_1005.prefab",
+    "L": 3,
+    "W": 3,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
+  },
+  "720182": {
+    "Id": 720182,
+    "ModelPrefab": "DormFurniture/1005/720182_1005_xue6/720182_1005.prefab",
+    "L": 5,
+    "W": 4,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "PutType": 2,
+    "Tab": 3,
+    "CollectionValue": 200,
+    "BuildPrice": 100,
+    "DisPrice": 90,
+    "TransformTid": 701,
+    "TransformQty": 100
+  },
+  "720183": {
+    "Id": 720183,
+    "ModelPrefab": "DormFurniture/1005/720183_1005_xueren2/720183_1005.prefab",
+    "L": 1,
+    "W": 1,
+    "H": 1,
+    "CanIn": [
+      0
+    ],
+    "Tab": 2,
+    "CollectionValue": 100,
+    "BuildPrice": 50,
+    "DisPrice": 46,
+    "TransformTid": 701,
+    "TransformQty": 50
   }
 }

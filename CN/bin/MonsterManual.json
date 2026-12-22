@@ -4544,6 +4544,23 @@
     "ATK": 1,
     "DEF": 2
   },
+  "5025136": {
+    "Id": 5025136,
+    "Icon": "Icon/Monster/monsterhead_50251ShanDianLieQuan_Fire_L",
+    "Name": "MonsterManual.5025136.1",
+    "EET": [
+      2
+    ],
+    "WeakEET": [
+      1
+    ],
+    "Desc": "MonsterManual.5025136.2",
+    "SkillDesc": "MonsterManual.5025136.3",
+    "EpicLv": 3,
+    "HP": 2,
+    "ATK": 1,
+    "DEF": 2
+  },
   "5025121": {
     "Id": 5025121,
     "Icon": "Icon/Monster/monsterhead_50251ShanDianLieQuan_Water_L",
@@ -6010,6 +6027,17 @@
     "SkillDesc": "MonsterManual.1101100.3",
     "EpicLv": 4,
     "HP": 2,
+    "ATK": 2,
+    "DEF": 1
+  },
+  "3200105": {
+    "Id": 3200105,
+    "Icon": "Icon/Monster/monsterhead_32001DuoBiTaiDeng_Com_L",
+    "Name": "MonsterManual.3200105.1",
+    "Desc": "MonsterManual.3200105.2",
+    "SkillDesc": "MonsterManual.3200105.3",
+    "EpicLv": 2,
+    "HP": 1,
     "ATK": 2,
     "DEF": 2
   }

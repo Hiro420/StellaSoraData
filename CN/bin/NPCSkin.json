@@ -810,5 +810,61 @@
     "L2D": "Actor2D/Character/12101/12101_L.prefab",
     "InteractiveAction": true,
     "InteractiveActionId": 10003
+  },
+  "816601": {
+    "Id": 816601,
+    "IsShow": true,
+    "CharId": 8166,
+    "Type": 1,
+    "SourceDesc": 1,
+    "ModelScale": 10000,
+    "Model": "Actor/Character/16601/16601_Actor",
+    "Portrait": "Actor2D/Character/16601/16601_a.spriteatlas",
+    "Offset": "Actor2D/Character/16601/16601.asset",
+    "L2D": "Actor2D/Character/16601/16601_L.prefab",
+    "InteractiveAction": true,
+    "InteractiveActionId": 10003
+  },
+  "716601": {
+    "Id": 716601,
+    "IsShow": true,
+    "CharId": 7166,
+    "Type": 1,
+    "SourceDesc": 1,
+    "ModelScale": 10000,
+    "Model": "Actor/Character/16601/16601_Actor",
+    "Portrait": "Actor2D/Character/16601/16601_a.spriteatlas",
+    "Offset": "Actor2D/Character/16601/16601.asset",
+    "L2D": "Actor2D/Character/16601/16601_L.prefab",
+    "InteractiveAction": true,
+    "InteractiveActionId": 10003
+  },
+  "910001": {
+    "Id": 910001,
+    "IsShow": true,
+    "CharId": 910001,
+    "Type": 1,
+    "SourceDesc": 1,
+    "ModelScale": 10000,
+    "Model": "Actor/NPC/NPC_333/NPC_333",
+    "Portrait": "Actor2D/NPC/910001/910001_a.spriteatlas",
+    "Offset": "Actor2D/NPC/910001/910001.asset",
+    "L2D": "Actor2D/NPC/910001/910001_L.prefab",
+    "InteractiveAction": true,
+    "InteractiveActionId": 10003
+  },
+  "910101": {
+    "Id": 910101,
+    "IsShow": true,
+    "CharId": 910101,
+    "Type": 1,
+    "SourceDesc": 1,
+    "ModelScale": 10000,
+    "Model": "Actor/NPC/NPC_333/NPC_333",
+    "Portrait": "Actor2D/NPC/910101/910101_a.spriteatlas",
+    "Offset": "Actor2D/NPC/910101/910101.asset",
+    "L2D": "Actor2D/NPC/910101/910101_L.prefab",
+    "InteractiveAction": true,
+    "InteractiveActionId": 10003
   }
 }

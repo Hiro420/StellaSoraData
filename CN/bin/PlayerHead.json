@@ -172,6 +172,27 @@
     "TrQty": 20000,
     "Icon": "Icon/PlayerHead/playerhead_130014_MP_XXL"
   },
+  "1310021": {
+    "Id": 1310021,
+    "HeadType": 4,
+    "Desc": "PlayerHead.1310021.1",
+    "IsShow": true,
+    "GenderGroup": 131002,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/PlayerHead/playerhead_131002_FP_XXL"
+  },
+  "1310022": {
+    "Id": 1310022,
+    "HeadType": 4,
+    "Desc": "PlayerHead.1310022.1",
+    "IsShow": true,
+    "Gender": true,
+    "GenderGroup": 131002,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/PlayerHead/playerhead_131002_MP_XXL"
+  },
   "10301": {
     "Id": 10301,
     "HeadType": 3,
@@ -748,6 +769,15 @@
     "UnlockSkin": 13303,
     "Icon": "Icon/Head/head_13303_XXL"
   },
+  "13304": {
+    "Id": 13304,
+    "HeadType": 3,
+    "Desc": "PlayerHead.13304.1",
+    "IsShow": true,
+    "UnlockChar": 133,
+    "UnlockSkin": 13304,
+    "Icon": "Icon/Head/head_13304_XXL"
+  },
   "13401": {
     "Id": 13401,
     "HeadType": 3,
@@ -774,6 +804,15 @@
     "UnlockChar": 134,
     "UnlockSkin": 13403,
     "Icon": "Icon/Head/head_13403_XXL"
+  },
+  "13404": {
+    "Id": 13404,
+    "HeadType": 3,
+    "Desc": "PlayerHead.13404.1",
+    "IsShow": true,
+    "UnlockChar": 134,
+    "UnlockSkin": 13404,
+    "Icon": "Icon/Head/head_13404_XXL"
   },
   "13501": {
     "Id": 13501,
@@ -1251,5 +1290,32 @@
     "UnlockChar": 161,
     "UnlockSkin": 16102,
     "Icon": "Icon/Head/head_16102_XXL"
+  },
+  "16601": {
+    "Id": 16601,
+    "HeadType": 3,
+    "Desc": "PlayerHead.16601.1",
+    "IsShow": true,
+    "UnlockChar": 166,
+    "UnlockSkin": 16601,
+    "Icon": "Icon/Head/head_16601_XXL"
+  },
+  "16602": {
+    "Id": 16602,
+    "HeadType": 3,
+    "Desc": "PlayerHead.16602.1",
+    "IsShow": true,
+    "UnlockChar": 166,
+    "UnlockSkin": 16602,
+    "Icon": "Icon/Head/head_16602_XXL"
+  },
+  "130015": {
+    "Id": 130015,
+    "HeadType": 4,
+    "Desc": "PlayerHead.130015.1",
+    "IsShow": true,
+    "TrId": 1,
+    "TrQty": 20000,
+    "Icon": "Icon/PlayerHead/playerhead_130015_XXL"
   }
 }
