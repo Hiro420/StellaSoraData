@@ -773,6 +773,24 @@
     "Avg": "DP_single121",
     "AVGGroupId": "12102"
   },
+  "16601": {
+    "Id": 16601,
+    "CharId": [
+      166
+    ],
+    "Weight": 50,
+    "Avg": "DP_single166",
+    "AVGGroupId": "16601"
+  },
+  "16602": {
+    "Id": 16602,
+    "CharId": [
+      166
+    ],
+    "Weight": 50,
+    "Avg": "DP_single166",
+    "AVGGroupId": "16602"
+  },
   "90101": {
     "Id": 90101,
     "CharId": [
@@ -1114,5 +1132,15 @@
     "Weight": 150,
     "Avg": "DP_single121",
     "AVGGroupId": "2"
+  },
+  "90135": {
+    "Id": 90135,
+    "CharId": [
+      133,
+      166
+    ],
+    "Weight": 150,
+    "Avg": "DP_single166",
+    "AVGGroupId": "1"
   }
 }

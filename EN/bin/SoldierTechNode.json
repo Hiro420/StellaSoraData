@@ -491,5 +491,307 @@
     "Icon": "Icon/SoldierTech/SoldierTechSp_108",
     "ItemId1": 2701003,
     "ItemQty1": 40
+  },
+  "10024": {
+    "Id": 10024,
+    "NodeId": 24,
+    "Season": 1,
+    "Name": "SoldierTechNode.10024.1",
+    "Desc": "SoldierTechNode.10024.2",
+    "Position": [
+      14,
+      2
+    ],
+    "Type": 1,
+    "PreNodes": [
+      10023
+    ],
+    "PreNodesLogic": true,
+    "Priority": 14,
+    "Icon": "Icon/SoldierTech/SoldierTechSp_109",
+    "ItemId1": 2701003,
+    "ItemQty1": 1
+  },
+  "10025": {
+    "Id": 10025,
+    "NodeId": 25,
+    "Season": 1,
+    "Name": "SoldierTechNode.10025.1",
+    "Desc": "SoldierTechNode.10025.2",
+    "Position": [
+      15,
+      1
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10024
+    ],
+    "PreNodesLogic": true,
+    "EffectBattle": 10025,
+    "BattleType": 4,
+    "BattleTypeParam": 800,
+    "Priority": 15,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10026": {
+    "Id": 10026,
+    "NodeId": 26,
+    "Season": 1,
+    "Name": "SoldierTechNode.10026.1",
+    "Desc": "SoldierTechNode.10026.2",
+    "Position": [
+      15,
+      3
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10024
+    ],
+    "PreNodesLogic": true,
+    "EffectBattle": 10026,
+    "BattleType": 5,
+    "BattleTypeParam": 800,
+    "Priority": 15,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10027": {
+    "Id": 10027,
+    "NodeId": 27,
+    "Season": 1,
+    "Name": "SoldierTechNode.10027.1",
+    "Desc": "SoldierTechNode.10027.2",
+    "Position": [
+      16,
+      2
+    ],
+    "Type": 1,
+    "PreNodes": [
+      10025,
+      10026
+    ],
+    "Priority": 16,
+    "Icon": "Icon/SoldierTech/SoldierTechSp_110",
+    "ItemId1": 2701003,
+    "ItemQty1": 60
+  },
+  "10028": {
+    "Id": 10028,
+    "NodeId": 28,
+    "Season": 1,
+    "Name": "SoldierTechNode.10028.1",
+    "Desc": "SoldierTechNode.10028.2",
+    "Position": [
+      17,
+      1
+    ],
+    "Type": 3,
+    "Param": 105,
+    "PreNodes": [
+      10027
+    ],
+    "PreNodesLogic": true,
+    "Priority": 17,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 100
+  },
+  "10029": {
+    "Id": 10029,
+    "NodeId": 29,
+    "Season": 1,
+    "Name": "SoldierTechNode.10029.1",
+    "Desc": "SoldierTechNode.10029.2",
+    "Position": [
+      17,
+      2
+    ],
+    "Type": 3,
+    "Param": 106,
+    "PreNodes": [
+      10027
+    ],
+    "PreNodesLogic": true,
+    "Priority": 17,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 100
+  },
+  "10030": {
+    "Id": 10030,
+    "NodeId": 30,
+    "Season": 1,
+    "Name": "SoldierTechNode.10030.1",
+    "Desc": "SoldierTechNode.10030.2",
+    "Position": [
+      17,
+      3
+    ],
+    "Type": 3,
+    "Param": 107,
+    "PreNodes": [
+      10027
+    ],
+    "PreNodesLogic": true,
+    "Priority": 17,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 100
+  },
+  "10031": {
+    "Id": 10031,
+    "NodeId": 31,
+    "Season": 1,
+    "Name": "SoldierTechNode.10031.1",
+    "Desc": "SoldierTechNode.10031.2",
+    "Position": [
+      18,
+      2
+    ],
+    "Type": 1,
+    "PreNodes": [
+      10028,
+      10029,
+      10030
+    ],
+    "Priority": 18,
+    "Icon": "Icon/SoldierTech/SoldierTechSp_111",
+    "ItemId1": 2701003,
+    "ItemQty1": 60
+  },
+  "10032": {
+    "Id": 10032,
+    "NodeId": 32,
+    "Season": 1,
+    "Name": "SoldierTechNode.10032.1",
+    "Desc": "SoldierTechNode.10032.2",
+    "Position": [
+      19,
+      1
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10031
+    ],
+    "PreNodesLogic": true,
+    "EffectClient": [
+      10032
+    ],
+    "Priority": 19,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10033": {
+    "Id": 10033,
+    "NodeId": 33,
+    "Season": 1,
+    "Name": "SoldierTechNode.10033.1",
+    "Desc": "SoldierTechNode.10033.2",
+    "Position": [
+      19,
+      3
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10031
+    ],
+    "PreNodesLogic": true,
+    "EffectClient": [
+      10033
+    ],
+    "Priority": 19,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10034": {
+    "Id": 10034,
+    "NodeId": 34,
+    "Season": 1,
+    "Name": "SoldierTechNode.10034.1",
+    "Desc": "SoldierTechNode.10034.2",
+    "Position": [
+      20,
+      2
+    ],
+    "Type": 1,
+    "PreNodes": [
+      10032,
+      10033
+    ],
+    "Priority": 20,
+    "Icon": "Icon/SoldierTech/SoldierTechSp_112",
+    "ItemId1": 2701003,
+    "ItemQty1": 100
+  },
+  "10035": {
+    "Id": 10035,
+    "NodeId": 35,
+    "Season": 1,
+    "Name": "SoldierTechNode.10035.1",
+    "Desc": "SoldierTechNode.10035.2",
+    "Position": [
+      21,
+      1
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10034
+    ],
+    "PreNodesLogic": true,
+    "EffectBattle": 10035,
+    "BattleType": 1,
+    "BattleTypeParam": 600,
+    "Priority": 21,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10036": {
+    "Id": 10036,
+    "NodeId": 36,
+    "Season": 1,
+    "Name": "SoldierTechNode.10036.1",
+    "Desc": "SoldierTechNode.10036.2",
+    "Position": [
+      21,
+      3
+    ],
+    "Type": 2,
+    "PreNodes": [
+      10034
+    ],
+    "PreNodesLogic": true,
+    "EffectBattle": 10036,
+    "BattleType": 2,
+    "BattleTypeParam": 600,
+    "Priority": 21,
+    "Icon": "Icon/SoldierTech/SoldierTech_Attr",
+    "ItemId1": 2701003,
+    "ItemQty1": 20
+  },
+  "10037": {
+    "Id": 10037,
+    "NodeId": 37,
+    "Season": 1,
+    "Name": "SoldierTechNode.10037.1",
+    "Desc": "SoldierTechNode.10037.2",
+    "Position": [
+      22,
+      2
+    ],
+    "Type": 1,
+    "PreNodes": [
+      10035,
+      10036
+    ],
+    "Priority": 22,
+    "Icon": "Icon/SoldierTech/SoldierTechSp_113",
+    "ItemId1": 2701003,
+    "ItemQty1": 100
   }
 }

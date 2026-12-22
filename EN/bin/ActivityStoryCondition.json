@@ -951,5 +951,144 @@
     "ActivityStoryId_a": [
       101140210
     ]
+  },
+  "201050201": {
+    "Id": 201050201,
+    "ActivityId": 2010502,
+    "Comment": "缺席的偶像"
+  },
+  "201050202": {
+    "Id": 201050202,
+    "ActivityId": 2010502,
+    "Comment": "剧场骚乱",
+    "ActivityStoryId_a": [
+      201050201
+    ]
+  },
+  "201050203": {
+    "Id": 201050203,
+    "ActivityId": 2010502,
+    "Comment": "欢迎来到星塔剧场",
+    "ActivityStoryId_a": [
+      201050202
+    ]
+  },
+  "201050204": {
+    "Id": 201050204,
+    "ActivityId": 2010502,
+    "Comment": "下意识的反应",
+    "ActivityStoryId_a": [
+      201050203
+    ]
+  },
+  "201050205": {
+    "Id": 201050205,
+    "ActivityId": 2010502,
+    "Comment": "搜证！舞台之上",
+    "ActivityStoryId_a": [
+      201050204
+    ]
+  },
+  "201050206": {
+    "Id": 201050206,
+    "ActivityId": 2010502,
+    "Comment": "搜证！休息室中",
+    "ActivityStoryId_a": [
+      201050204
+    ]
+  },
+  "201050207": {
+    "Id": 201050207,
+    "ActivityId": 2010502,
+    "Comment": "搜证！观众席间",
+    "ActivityStoryId_a": [
+      201050204
+    ]
+  },
+  "201050208": {
+    "Id": 201050208,
+    "ActivityId": 2010502,
+    "Comment": "罪证显现",
+    "ActivityStoryId_a": [
+      201050205,
+      201050206,
+      201050207
+    ]
+  },
+  "201050209": {
+    "Id": 201050209,
+    "ActivityId": 2010502,
+    "Comment": "左脚？右脚！",
+    "ActivityStoryId_a": [
+      201050208
+    ],
+    "EvIds_a": [
+      201050232
+    ]
+  },
+  "201050210": {
+    "Id": 201050210,
+    "ActivityId": 2010502,
+    "Comment": "狡猾的凶手",
+    "ActivityStoryId_a": [
+      201050208
+    ],
+    "EvIds_a": [
+      201050233
+    ]
+  },
+  "201050211": {
+    "Id": 201050211,
+    "ActivityId": 2010502,
+    "Comment": "隐藏的规则",
+    "ActivityStoryId_a": [
+      201050210
+    ]
+  },
+  "201050212": {
+    "Id": 201050212,
+    "ActivityId": 2010502,
+    "Comment": "五花大绑",
+    "ActivityStoryId_a": [
+      201050211
+    ],
+    "EvIds_a": [
+      201050234
+    ]
+  },
+  "201050213": {
+    "Id": 201050213,
+    "ActivityId": 2010502,
+    "Comment": "玩偶服之下的秘密",
+    "ActivityStoryId_a": [
+      201050211
+    ],
+    "EvIds_a": [
+      201050235
+    ]
+  },
+  "201050214": {
+    "Id": 201050214,
+    "ActivityId": 2010502,
+    "Comment": "于舞台中心摇曳的灯火",
+    "ActivityStoryId_a": [
+      201050213
+    ]
+  },
+  "201050215": {
+    "Id": 201050215,
+    "ActivityId": 2010502,
+    "Comment": "真相只有一个",
+    "ActivityStoryId_a": [
+      201050214
+    ]
+  },
+  "201050216": {
+    "Id": 201050216,
+    "ActivityId": 2010502,
+    "Comment": "谢幕时刻",
+    "ActivityStoryId_a": [
+      201050215
+    ]
   }
 }

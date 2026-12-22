@@ -103,7 +103,7 @@
     "Id": 10501,
     "PartnerType": 5,
     "Name": "SoldierPartner.10501.1",
-    "PartnerLevelQuality": 2,
+    "PartnerLevelQuality": 1,
     "Desc": "SoldierPartner.10501.2",
     "Level": 1,
     "Num": 2,
@@ -116,13 +116,26 @@
     "Id": 10502,
     "PartnerType": 5,
     "Name": "SoldierPartner.10502.1",
-    "PartnerLevelQuality": 3,
+    "PartnerLevelQuality": 2,
     "Desc": "SoldierPartner.10502.2",
     "Level": 2,
-    "Num": 4,
+    "Num": 3,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1050201
+    ]
+  },
+  "10503": {
+    "Id": 10503,
+    "PartnerType": 5,
+    "Name": "SoldierPartner.10503.1",
+    "PartnerLevelQuality": 3,
+    "Desc": "SoldierPartner.10503.2",
+    "Level": 3,
+    "Num": 4,
+    "SoldierPartnerNumType": 1,
+    "ClientEffect": [
+      1050301
     ]
   },
   "10601": {
@@ -152,7 +165,7 @@
     "PartnerLevelQuality": 3,
     "Desc": "SoldierPartner.10603.2",
     "Level": 3,
-    "Num": 6,
+    "Num": 5,
     "SoldierPartnerNumType": 1
   },
   "10604": {
@@ -162,14 +175,14 @@
     "PartnerLevelQuality": 4,
     "Desc": "SoldierPartner.10604.2",
     "Level": 4,
-    "Num": 7,
+    "Num": 6,
     "SoldierPartnerNumType": 1
   },
   "10701": {
     "Id": 10701,
     "PartnerType": 7,
     "Name": "SoldierPartner.10701.1",
-    "PartnerLevelQuality": 4,
+    "PartnerLevelQuality": 5,
     "Desc": "SoldierPartner.10701.2",
     "Level": 1,
     "Num": 1,
@@ -212,7 +225,7 @@
     "PartnerLevelQuality": 2,
     "Desc": "SoldierPartner.10902.2",
     "Level": 2,
-    "Num": 4,
+    "Num": 3,
     "SoldierPartnerNumType": 1
   },
   "10903": {
@@ -222,7 +235,7 @@
     "PartnerLevelQuality": 3,
     "Desc": "SoldierPartner.10903.2",
     "Level": 3,
-    "Num": 5,
+    "Num": 4,
     "SoldierPartnerNumType": 1
   },
   "10904": {
@@ -232,7 +245,7 @@
     "PartnerLevelQuality": 4,
     "Desc": "SoldierPartner.10904.2",
     "Level": 4,
-    "Num": 6,
+    "Num": 5,
     "SoldierPartnerNumType": 1
   },
   "11001": {
@@ -324,7 +337,7 @@
     "Id": 11201,
     "PartnerType": 12,
     "Name": "SoldierPartner.11201.1",
-    "PartnerLevelQuality": 4,
+    "PartnerLevelQuality": 5,
     "Desc": "SoldierPartner.11201.2",
     "Level": 1,
     "Num": 1,
@@ -408,7 +421,7 @@
     "PartnerLevelQuality": 4,
     "Desc": "SoldierPartner.11403.2",
     "Level": 3,
-    "Num": 6,
+    "Num": 5,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1140301,
@@ -437,7 +450,7 @@
     "PartnerLevelQuality": 2,
     "Desc": "SoldierPartner.11502.2",
     "Level": 2,
-    "Num": 4,
+    "Num": 3,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1150201,
@@ -451,7 +464,7 @@
     "PartnerLevelQuality": 3,
     "Desc": "SoldierPartner.11503.2",
     "Level": 3,
-    "Num": 6,
+    "Num": 5,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1150301,
@@ -465,7 +478,7 @@
     "PartnerLevelQuality": 4,
     "Desc": "SoldierPartner.11504.2",
     "Level": 4,
-    "Num": 8,
+    "Num": 7,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1150401,
@@ -486,7 +499,7 @@
     "Id": 11602,
     "PartnerType": 16,
     "Name": "SoldierPartner.11602.1",
-    "PartnerLevelQuality": 3,
+    "PartnerLevelQuality": 2,
     "Desc": "SoldierPartner.11602.2",
     "Level": 2,
     "Num": 4,
@@ -496,10 +509,20 @@
     "Id": 11603,
     "PartnerType": 16,
     "Name": "SoldierPartner.11603.1",
-    "PartnerLevelQuality": 4,
+    "PartnerLevelQuality": 3,
     "Desc": "SoldierPartner.11603.2",
     "Level": 3,
     "Num": 6,
+    "SoldierPartnerNumType": 1
+  },
+  "11604": {
+    "Id": 11604,
+    "PartnerType": 16,
+    "Name": "SoldierPartner.11604.1",
+    "PartnerLevelQuality": 4,
+    "Desc": "SoldierPartner.11604.2",
+    "Level": 4,
+    "Num": 7,
     "SoldierPartnerNumType": 1
   },
   "11701": {
@@ -530,6 +553,16 @@
     "Desc": "SoldierPartner.11703.2",
     "Level": 3,
     "Num": 4,
+    "SoldierPartnerNumType": 1
+  },
+  "11704": {
+    "Id": 11704,
+    "PartnerType": 17,
+    "Name": "SoldierPartner.11704.1",
+    "PartnerLevelQuality": 4,
+    "Desc": "SoldierPartner.11704.2",
+    "Level": 4,
+    "Num": 5,
     "SoldierPartnerNumType": 1
   },
   "11801": {
@@ -792,7 +825,7 @@
     "PartnerLevelQuality": 4,
     "Desc": "SoldierPartner.12703.2",
     "Level": 3,
-    "Num": 6,
+    "Num": 5,
     "SoldierPartnerNumType": 1,
     "ClientEffect": [
       1270101

@@ -1831,5 +1831,44 @@
     "CompleteCondParams": "[161,3]",
     "ItemId": 2,
     "ItemQty": 10
+  },
+  "16601": {
+    "Id": 16601,
+    "Name": "StarTowerBookEventReward.16601.1",
+    "Story": "StarTowerBookEventReward.16601.2",
+    "Type": 1,
+    "NPCId": 166,
+    "Sort": 142,
+    "Source": "StarTowerBookEventReward.16601.3",
+    "CompleteCond": 94,
+    "CompleteCondParams": "[166,1]",
+    "ItemId": 2,
+    "ItemQty": 10
+  },
+  "16602": {
+    "Id": 16602,
+    "Name": "StarTowerBookEventReward.16602.1",
+    "Story": "StarTowerBookEventReward.16602.2",
+    "Type": 1,
+    "NPCId": 166,
+    "Sort": 143,
+    "Source": "StarTowerBookEventReward.16602.3",
+    "CompleteCond": 94,
+    "CompleteCondParams": "[166,2]",
+    "ItemId": 2,
+    "ItemQty": 10
+  },
+  "16603": {
+    "Id": 16603,
+    "Name": "StarTowerBookEventReward.16603.1",
+    "Story": "StarTowerBookEventReward.16603.2",
+    "Type": 1,
+    "NPCId": 166,
+    "Sort": 144,
+    "Source": "StarTowerBookEventReward.16603.3",
+    "CompleteCond": 94,
+    "CompleteCondParams": "[166,3]",
+    "ItemId": 2,
+    "ItemQty": 10
   }
 }

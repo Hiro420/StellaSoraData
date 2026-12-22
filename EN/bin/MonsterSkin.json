@@ -1792,9 +1792,9 @@
     "Id": 3020101,
     "MonsterManual": 3020100,
     "Model": "Actor/Monster/30201ShengDanJianDun/30201ShengDanJianDun_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 30000,
+    "WalkAnimationSpd": 30000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -1802,9 +1802,9 @@
     "Id": 3021101,
     "MonsterManual": 3021100,
     "Model": "Actor/Monster/30211ShengDanXiaoFa/30211ShengDanXiaoFa_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 20000,
+    "WalkAnimationSpd": 20000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -1812,9 +1812,9 @@
     "Id": 3022101,
     "MonsterManual": 3022100,
     "Model": "Actor/Monster/30221ShengDanTouShou/30221ShengDanTouShou_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 20000,
+    "WalkAnimationSpd": 20000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -1822,9 +1822,9 @@
     "Id": 3023101,
     "MonsterManual": 3023100,
     "Model": "Actor/Monster/30231ShengDanXiaoGuanzi/30231ShengDanXiaoGuanZi_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 20000,
+    "WalkAnimationSpd": 20000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -1832,9 +1832,9 @@
     "Id": 3024101,
     "MonsterManual": 3024100,
     "Model": "Actor/Monster/30241ShengDanPangPang/30241ShengDanPangPang_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 40000,
+    "WalkAnimationSpd": 40000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -1842,9 +1842,9 @@
     "Id": 3025101,
     "MonsterManual": 3025100,
     "Model": "Actor/Monster/30251ShengDanZhongGuanZi/30251ShengDanZhongGuanZi_Actor",
-    "RunAnimationSpd": 10000,
-    "WalkAnimationSpd": 10000,
-    "BarHeight": 10000,
+    "RunAnimationSpd": 20000,
+    "WalkAnimationSpd": 20000,
+    "BarHeight": 8000,
     "ModelScale": 10000,
     "ColliderScale": 10000
   },
@@ -2702,7 +2702,7 @@
   },
   "5007101": {
     "Id": 5007101,
-    "MonsterManual": 5006121,
+    "MonsterManual": 5007121,
     "Model": "Actor/Monster/50071ZhongShiLaiMu/50071ZhongShiLaiMu_Actor",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 60000,
@@ -4628,7 +4628,6 @@
   },
   "5025112": {
     "Id": 5025112,
-    "MonsterManual": 5025161,
     "Model": "Actor/Monster/50251ShanDianLieQuan/50251ShanDianLieQuan_Actor_dark",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 15000,
@@ -4647,7 +4646,6 @@
   },
   "5025113": {
     "Id": 5025113,
-    "MonsterManual": 5025141,
     "Model": "Actor/Monster/50251ShanDianLieQuan/50251ShanDianLieQuan_Actor_wind",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 15000,
@@ -4677,7 +4675,7 @@
   },
   "5025134": {
     "Id": 5025134,
-    "MonsterManual": 5025131,
+    "MonsterManual": 5025136,
     "Model": "Actor/Monster/50251ShanDianLieQuan/50251ShanDianLieQuan_Actor_fire",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 15000,
@@ -4687,7 +4685,6 @@
   },
   "5025117": {
     "Id": 5025117,
-    "MonsterManual": 5025100,
     "Model": "Actor/Monster/50251ShanDianLieQuan/50251ShanDianLieQuan_Actor_nothing",
     "RunAnimationSpd": 60000,
     "WalkAnimationSpd": 15000,
@@ -5192,6 +5189,27 @@
   "5058201": {
     "Id": 5058201,
     "Model": "Actor/Monster/50582FeiXingDengPao/50582FeiXingDengPao_Actor",
+    "RunAnimationSpd": 40000,
+    "WalkAnimationSpd": 40000,
+    "BarHeight": 10000,
+    "ModelScale": 10000,
+    "ColliderScale": 10000
+  },
+  "3200101": {
+    "Id": 3200101,
+    "MonsterManual": 3200105,
+    "Model": "Actor/Monster/32001DuoBiTaiDeng/32001DuoBiTaiDeng_Actor",
+    "RunAnimationSpd": 10000,
+    "WalkAnimationSpd": 10000,
+    "BarHeight": 10000,
+    "ModelScale": 10000,
+    "ColliderScale": 10000,
+    "EffectScaleValue": 18000,
+    "TagEffectScaleValue": 10000
+  },
+  "3200201": {
+    "Id": 3200201,
+    "Model": "Actor/Monster/32002FeiXingDengPao/32002FeiXingDengPao_Actor",
     "RunAnimationSpd": 40000,
     "WalkAnimationSpd": 40000,
     "BarHeight": 10000,
@@ -6178,8 +6196,8 @@
     "ColliderScale": 10000,
     "ForbiddenBehitRot": true
   },
-  "3200101": {
-    "Id": 3200101,
+  "3200199": {
+    "Id": 3200199,
     "Model": "Actor/Monster/99900EmptyMonster/99900EmptyMonster_Actor",
     "RunAnimationSpd": 35000,
     "WalkAnimationSpd": 15000,

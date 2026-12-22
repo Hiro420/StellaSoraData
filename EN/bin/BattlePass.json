@@ -510,5 +510,42 @@
       199006
     ],
     "OutfitPackageShowItem": 86005
+  },
+  "14": {
+    "ID": 15,
+    "Name": "S15",
+    "StartTime": "2027-01-01T04:00:00+08:00",
+    "EndTime": "2027-01-31T03:59:59+08:00",
+    "LuxuryProductId": "battlepass.98",
+    "LuxuryPrice": 1499,
+    "LuxuryShowPrice": "$ 14.99",
+    "LuxuryBonusLevel": 10,
+    "LuxuryTid": 101033,
+    "LuxuryQty": 1,
+    "PremiumProductId": "battlepass.58",
+    "PremiumPrice": 899,
+    "PremiumShowPrice": "$ 8.99",
+    "ComplementaryProductId": "battlepass.50",
+    "ComplementaryPrice": 699,
+    "ComplementaryShowPrice": "$ 6.99",
+    "ComplementaryTid": 101034,
+    "ComplementaryQty": 1,
+    "OriginShowPrice": "$ 15.98",
+    "CoverColor": "#eb7ea0",
+    "Cover": 13404,
+    "PremiumShowItems": [
+      199000,
+      199001,
+      199020,
+      199002,
+      199003,
+      199007
+    ],
+    "LuxuryShowItems": [
+      199035,
+      199036,
+      199006
+    ],
+    "OutfitPackageShowItem": 86006
   }
 }

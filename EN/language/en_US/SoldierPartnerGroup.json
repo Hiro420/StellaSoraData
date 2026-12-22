@@ -2,7 +2,7 @@
   "SoldierPartnerGroup.1.1": "New Star",
   "SoldierPartnerGroup.1.2": "When a New Star Guild member casts a skill, all New Star Guild members gain Daisy.\nDaisy: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>ATK by 5%, and <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritPower\" tint></color>Crit DMG by 10%.\nWhen the total stacks of Daisy on the field reach 30, activates Triple Nova.\nTriple Nova: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_RecoveryEnergy\" tint></color>Energy Recovery Efficiency by 20%, and <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>Crit Rate by 100% for all members for 5s. Clears all Daisy from the field when it ends.",
   "SoldierPartnerGroup.10.1": "United Harvest",
-  "SoldierPartnerGroup.10.2": "Gains bonus <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>Gold through multiple sources. Each <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>Gold gained from this Trait grants 1 stack of Performance.\nPerformance: Each stack grants United Harvest members 2% <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>Max HP and 5% <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>ATK.\nCurrent Performance Stacks: <color=#f98037>==HARVEST==</color>",
+  "SoldierPartnerGroup.10.2": "Gains bonus <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>Gold through multiple sources. Each <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Coin\" tint></color>Gold gained from this Trait grants 1 stack of Performance.\nPerformance: Each stack grants United Harvest members 2% <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>Max HP and 3% <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>ATK.\nCurrent Performance Stacks: <color=#f98037>==HARVEST==</color>",
   "SoldierPartnerGroup.11.1": "Forest Friend",
   "SoldierPartnerGroup.11.2": "Triggers Natural Growth once at fixed intervals.\nNatural Growth: Restores 3% of <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>Max HP to Offense members, effect doubled for Forest Friend members.",
   "SoldierPartnerGroup.12.1": "Sherlock",
@@ -16,7 +16,7 @@
   "SoldierPartnerGroup.16.1": "Apex Warrior",
   "SoldierPartnerGroup.16.2": "When an Apex Warrior member casts a skill, gains 1 stack of Warrior Momentum (up to 5 stacks).\nWarrior Momentum stacks increase <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>Skill DMG.",
   "SoldierPartnerGroup.17.1": "Charm Aura",
-  "SoldierPartnerGroup.17.2": "When a Charm Aura member casts a skill, applies Charm to all enemies.\nCharm: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>DMG taken by 10% for 8s.",
+  "SoldierPartnerGroup.17.2": "When a Charm Aura member casts a skill, applies Charm to all enemies.\nCharm: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_DmgPlusRcd\" tint></color>DMG Taken by 12% for 8s.",
   "SoldierPartnerGroup.18.1": "United Force",
   "SoldierPartnerGroup.18.2": "Each different Trait activated increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>ATK and <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_CritRate\" tint></color>Crit Rate.",
   "SoldierPartnerGroup.19.1": "Master Slacker",
@@ -30,7 +30,7 @@
   "SoldierPartnerGroup.22.1": "Desert Scorpion",
   "SoldierPartnerGroup.22.2": "Summons a Desert Golem to assist in battle.\nThe Desert Golem unlocks more skills as the Trait level increases, and its <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_MaxHp\" tint></color>Max HP and <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_Atk\" tint></color>ATK scale with the total star level of Desert Scorpion members.",
   "SoldierPartnerGroup.23.1": "Sentinel of Dawn",
-  "SoldierPartnerGroup.23.2": "Whenever an enemy dies, Sentinel of Dawn members immediately gain Hunt is On.\nHunt is On: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>Skill DMG by 60%. Casting a skill consumes 1 stack of Hunt is On.",
+  "SoldierPartnerGroup.23.2": "Whenever an enemy dies, Sentinel of Dawn members immediately gain Hunt is On.\nHunt is On: Increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>Final DMG by 60%. Casting a skill consumes 1 stack of Hunt is On.",
   "SoldierPartnerGroup.24.1": "Navigation Expert",
   "SoldierPartnerGroup.24.2": "Randomly triggers a weather effect at the start of battle. Navigation Expert members gain additional bonuses and are immune to severe weather.",
   "SoldierPartnerGroup.25.1": "Ace Agent",
@@ -50,7 +50,7 @@
   "SoldierPartnerGroup.31.1": "Chivalry",
   "SoldierPartnerGroup.31.2": "When a Chivalry member casts a skill, it grants a shield to another deployed member with the lowest Shield.",
   "SoldierPartnerGroup.32.1": "Weapon Master",
-  "SoldierPartnerGroup.32.2": "Dealing <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>Auto ATK DMG grants Weapon Master members 1 stack of Build-Up. Casting a skill consumes all Build-Up to grant an equal number of Aftershock stacks.\nBuild-Up: Each stack increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>Skill DMG by 20%.\nAftershock: Auto Attacks consume 1 stack to deal an additional 60% <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>Auto ATK DMG.",
+  "SoldierPartnerGroup.32.2": "Dealing <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>Auto ATK DMG grants Weapon Master members 1 stack of Build-Up. Casting a skill consumes all Build-Up to grant an equal number of Aftershock stacks.\nBuild-Up: Each stack increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_SkillDmg\" tint></color>Skill DMG by 20%.\nAftershock: Consumes 1 stack per Auto Attack to increase that <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_NormalDmg\" tint></color>Auto ATK DMG by 60%.",
   "SoldierPartnerGroup.33.1": "The Night Watch",
   "SoldierPartnerGroup.33.2": "Activates an effect when Firstlight Noya enters the field.",
   "SoldierPartnerGroup.34.1": "Breaking News",
@@ -72,5 +72,5 @@
   "SoldierPartnerGroup.8.1": "Freelance Trekker",
   "SoldierPartnerGroup.8.2": "When deployed, increases specific stats for the squad. Freelance Trekker members gain an additional 100% boost.",
   "SoldierPartnerGroup.9.1": "Ashwind Clan",
-  "SoldierPartnerGroup.9.2": "When Ashwind Clan members deal DMG to an enemy, they apply Besieged for 5s.\nAshwind Clan members deal 20% increased <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>DMG to Besieged targets."
+  "SoldierPartnerGroup.9.2": "When Ashwind Clan members deal DMG to an enemy, they apply Besieged.\nWhen Ashwind Clan members deal DMG to Besieged targets, each stack of Besieged increases <color=#f98037><sprite name=\"Soldier_00_PartnerAttr_GenDmg\" tint></color>Final DMG by 20%."
 }

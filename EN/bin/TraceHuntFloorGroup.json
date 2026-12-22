@@ -158,5 +158,37 @@
     "SummonLevelUp": true,
     "FloorId": 10044,
     "ScoreGetSwitchGroup": 1002
+  },
+  "611": {
+    "Id": 611,
+    "GroupId": 61,
+    "Difficult": 1,
+    "SummonLevelUp": true,
+    "FloorId": 10045,
+    "ScoreGetSwitchGroup": 1001
+  },
+  "612": {
+    "Id": 612,
+    "GroupId": 61,
+    "Difficult": 2,
+    "SummonLevelUp": true,
+    "FloorId": 10046,
+    "ScoreGetSwitchGroup": 1002
+  },
+  "621": {
+    "Id": 621,
+    "GroupId": 62,
+    "Difficult": 1,
+    "SummonLevelUp": true,
+    "FloorId": 10047,
+    "ScoreGetSwitchGroup": 1001
+  },
+  "622": {
+    "Id": 622,
+    "GroupId": 62,
+    "Difficult": 2,
+    "SummonLevelUp": true,
+    "FloorId": 10048,
+    "ScoreGetSwitchGroup": 1002
   }
 }

@@ -10961,7 +10961,8 @@
     "Id": 11002011,
     "Sort": 1,
     "Effects": [
-      11002011
+      11002011,
+      11002012
     ],
     "Time": 70000,
     "LaminatedNum": 1,
@@ -15368,6 +15369,362 @@
       13796421
     ],
     "Time": 120000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16600012": {
+    "Id": 16600012,
+    "Sort": 1,
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16600013": {
+    "Id": 16600013,
+    "Sort": 1,
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16600014": {
+    "Id": 16600014,
+    "Sort": 1,
+    "Effects": [
+      16600014
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16602011": {
+    "Id": 16602011,
+    "Sort": 1,
+    "Effects": [
+      16602011
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16603011": {
+    "Id": 16603011,
+    "Sort": 1,
+    "Time": 200000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16604011": {
+    "Id": 16604011,
+    "Sort": 1,
+    "Effects": [
+      16604011,
+      16604012
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16605011": {
+    "Id": 16605011,
+    "Sort": 1,
+    "Effects": [
+      16605001
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16607011": {
+    "Id": 16607011,
+    "Sort": 1,
+    "Effects": [
+      16607001,
+      16607002
+    ],
+    "Time": 30000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16607013": {
+    "Id": 16607013,
+    "Sort": 1,
+    "Effects": [
+      16607003
+    ],
+    "Time": 5000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16608011": {
+    "Id": 16608011,
+    "Sort": 1,
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16609011": {
+    "Id": 16609011,
+    "Sort": 1,
+    "Effects": [
+      16609001,
+      16609002
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16610011": {
+    "Id": 16610011,
+    "Sort": 1,
+    "Effects": [
+      16610001
+    ],
+    "Time": 100000,
+    "LaminatedNum": 5,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16611011": {
+    "Id": 16611011,
+    "Sort": 1,
+    "Effects": [
+      16611001
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16611012": {
+    "Id": 16611012,
+    "Sort": 1,
+    "Effects": [
+      16611002
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16612011": {
+    "Id": 16612011,
+    "Sort": 1,
+    "Effects": [
+      16612001
+    ],
+    "Time": 40000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16613011": {
+    "Id": 16613011,
+    "Sort": 1,
+    "Effects": [
+      16613001
+    ],
+    "Time": 120000,
+    "LaminatedNum": 2,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16626011": {
+    "Id": 16626011,
+    "Sort": 1,
+    "Effects": [
+      16626001
+    ],
+    "Time": 50000,
+    "LaminatedNum": 2,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16630011": {
+    "Id": 16630011,
+    "Sort": 1,
+    "Effects": [
+      16630001
+    ],
+    "Time": 40000,
+    "LaminatedNum": 2,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16631011": {
+    "Id": 16631011,
+    "Sort": 1,
+    "Effects": [
+      16631001
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16631012": {
+    "Id": 16631012,
+    "Sort": 1,
+    "Effects": [
+      16631002
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16633011": {
+    "Id": 16633011,
+    "Sort": 1,
+    "Effects": [
+      16633001
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16642011": {
+    "Id": 16642011,
+    "Sort": 1,
+    "Effects": [
+      16642002
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16643011": {
+    "Id": 16643011,
+    "Sort": 1,
+    "Effects": [
+      16643001
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16696111": {
+    "Id": 16696111,
+    "Sort": 1,
+    "Effects": [
+      16696111
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16696112": {
+    "Id": 16696112,
+    "Sort": 1,
+    "Effects": [
+      16696112
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "16696311": {
+    "Id": 16696311,
+    "Sort": 1,
+    "Effects": [
+      16696311,
+      16696312
+    ],
+    "Time": 150000,
     "LaminatedNum": 1,
     "Num": 1,
     "TimeSuperposition": 2,
@@ -22741,6 +23098,20 @@
     "ReplaceType": true,
     "ReplaceMode": true
   },
+  "991210030": {
+    "Id": 991210030,
+    "Sort": 1,
+    "Effects": [
+      991210030
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 2,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
   "501710001": {
     "Id": 501710001,
     "Sort": 1,
@@ -26450,6 +26821,19 @@
     "ReplaceType": true,
     "ReplaceMode": true
   },
+  "320010100": {
+    "Id": 320010100,
+    "Effects": [
+      320010100
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
   "730010101": {
     "Id": 730010101,
     "Effects": [
@@ -28823,6 +29207,44 @@
       290419012
     ],
     "Time": 200000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "29032101": {
+    "Id": 29032101,
+    "Sort": 1,
+    "Effects": [
+      290321012
+    ],
+    "Time": 50000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1
+  },
+  "29032102": {
+    "Id": 29032102,
+    "Sort": 1,
+    "Effects": [
+      290321022
+    ],
+    "Time": 50000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1
+  },
+  "29032601": {
+    "Id": 29032601,
+    "Sort": 1,
+    "Effects": [
+      290326011
+    ],
+    "Time": 30000,
     "LaminatedNum": 1,
     "Num": 1,
     "TimeSuperposition": 2,
@@ -47056,6 +47478,1154 @@
     "ReplaceType": true,
     "ReplaceMode": true
   },
+  "4064021": {
+    "Id": 4064021,
+    "Sort": 1,
+    "Effects": [
+      4064021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4064211": {
+    "Id": 4064211,
+    "Sort": 1,
+    "Effects": [
+      4064211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4064212": {
+    "Id": 4064212,
+    "Sort": 1,
+    "Effects": [
+      4064212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4064213": {
+    "Id": 4064213,
+    "Sort": 1,
+    "Effects": [
+      4064213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4064214": {
+    "Id": 4064214,
+    "Sort": 1,
+    "Effects": [
+      4064214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4064215": {
+    "Id": 4064215,
+    "Sort": 1,
+    "Effects": [
+      4064215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063021": {
+    "Id": 4063021,
+    "Sort": 1,
+    "Effects": [
+      4063021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063211": {
+    "Id": 4063211,
+    "Sort": 1,
+    "Effects": [
+      4063211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063212": {
+    "Id": 4063212,
+    "Sort": 1,
+    "Effects": [
+      4063212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063213": {
+    "Id": 4063213,
+    "Sort": 1,
+    "Effects": [
+      4063213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063214": {
+    "Id": 4063214,
+    "Sort": 1,
+    "Effects": [
+      4063214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4063215": {
+    "Id": 4063215,
+    "Sort": 1,
+    "Effects": [
+      4063215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025021": {
+    "Id": 4025021,
+    "Sort": 1,
+    "Effects": [
+      4025021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025211": {
+    "Id": 4025211,
+    "Sort": 1,
+    "Effects": [
+      4025211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025212": {
+    "Id": 4025212,
+    "Sort": 1,
+    "Effects": [
+      4025212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025213": {
+    "Id": 4025213,
+    "Sort": 1,
+    "Effects": [
+      4025213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025214": {
+    "Id": 4025214,
+    "Sort": 1,
+    "Effects": [
+      4025214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4025215": {
+    "Id": 4025215,
+    "Sort": 1,
+    "Effects": [
+      4025215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035021": {
+    "Id": 4035021,
+    "Sort": 1,
+    "Effects": [
+      4035021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035211": {
+    "Id": 4035211,
+    "Sort": 1,
+    "Effects": [
+      4035211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035212": {
+    "Id": 4035212,
+    "Sort": 1,
+    "Effects": [
+      4035212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035213": {
+    "Id": 4035213,
+    "Sort": 1,
+    "Effects": [
+      4035213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035214": {
+    "Id": 4035214,
+    "Sort": 1,
+    "Effects": [
+      4035214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4035215": {
+    "Id": 4035215,
+    "Sort": 1,
+    "Effects": [
+      4035215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034021": {
+    "Id": 4034021,
+    "Sort": 1,
+    "Effects": [
+      4034021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034211": {
+    "Id": 4034211,
+    "Sort": 1,
+    "Effects": [
+      4034211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034212": {
+    "Id": 4034212,
+    "Sort": 1,
+    "Effects": [
+      4034212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034213": {
+    "Id": 4034213,
+    "Sort": 1,
+    "Effects": [
+      4034213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034214": {
+    "Id": 4034214,
+    "Sort": 1,
+    "Effects": [
+      4034214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4034215": {
+    "Id": 4034215,
+    "Sort": 1,
+    "Effects": [
+      4034215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065021": {
+    "Id": 4065021,
+    "Sort": 1,
+    "Effects": [
+      4065021
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065211": {
+    "Id": 4065211,
+    "Sort": 1,
+    "Effects": [
+      4065211
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065212": {
+    "Id": 4065212,
+    "Sort": 1,
+    "Effects": [
+      4065212
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065213": {
+    "Id": 4065213,
+    "Sort": 1,
+    "Effects": [
+      4065213
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065214": {
+    "Id": 4065214,
+    "Sort": 1,
+    "Effects": [
+      4065214
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4065215": {
+    "Id": 4065215,
+    "Sort": 1,
+    "Effects": [
+      4065215
+    ],
+    "Time": 100000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072000": {
+    "Id": 4072000,
+    "Sort": 1,
+    "Time": 60000,
+    "LaminatedNum": 20,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072001": {
+    "Id": 4072001,
+    "Sort": 1,
+    "Effects": [
+      4072001,
+      4072011
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072002": {
+    "Id": 4072002,
+    "Sort": 1,
+    "Effects": [
+      4072002,
+      4072012
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072003": {
+    "Id": 4072003,
+    "Sort": 1,
+    "Effects": [
+      4072003,
+      4072013
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072004": {
+    "Id": 4072004,
+    "Sort": 1,
+    "Effects": [
+      4072004,
+      4072014
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072005": {
+    "Id": 4072005,
+    "Sort": 1,
+    "Effects": [
+      4072005,
+      4072015
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072006": {
+    "Id": 4072006,
+    "Sort": 1,
+    "Effects": [
+      4072006,
+      4072016
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072031": {
+    "Id": 4072031,
+    "Sort": 1,
+    "Effects": [
+      4072031,
+      4072041
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072032": {
+    "Id": 4072032,
+    "Sort": 1,
+    "Effects": [
+      4072032,
+      4072042
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072033": {
+    "Id": 4072033,
+    "Sort": 1,
+    "Effects": [
+      4072033,
+      4072043
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072034": {
+    "Id": 4072034,
+    "Sort": 1,
+    "Effects": [
+      4072034,
+      4072044
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072035": {
+    "Id": 4072035,
+    "Sort": 1,
+    "Effects": [
+      4072035,
+      4072045
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072036": {
+    "Id": 4072036,
+    "Sort": 1,
+    "Effects": [
+      4072036,
+      4072046
+    ],
+    "Time": 80000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072111": {
+    "Id": 4072111,
+    "Sort": 1,
+    "Effects": [
+      4072111
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072112": {
+    "Id": 4072112,
+    "Sort": 1,
+    "Effects": [
+      4072112
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072113": {
+    "Id": 4072113,
+    "Sort": 1,
+    "Effects": [
+      4072113
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072114": {
+    "Id": 4072114,
+    "Sort": 1,
+    "Effects": [
+      4072114
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072115": {
+    "Id": 4072115,
+    "Sort": 1,
+    "Effects": [
+      4072115
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072201": {
+    "Id": 4072201,
+    "Sort": 1,
+    "Effects": [
+      4072201
+    ],
+    "Time": 150000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072202": {
+    "Id": 4072202,
+    "Sort": 1,
+    "Effects": [
+      4072202
+    ],
+    "Time": 150000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072203": {
+    "Id": 4072203,
+    "Sort": 1,
+    "Effects": [
+      4072203
+    ],
+    "Time": 150000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072204": {
+    "Id": 4072204,
+    "Sort": 1,
+    "Effects": [
+      4072204
+    ],
+    "Time": 150000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072205": {
+    "Id": 4072205,
+    "Sort": 1,
+    "Effects": [
+      4072205
+    ],
+    "Time": 150000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072211": {
+    "Id": 4072211,
+    "Sort": 1,
+    "Effects": [
+      4072211,
+      4072221
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072212": {
+    "Id": 4072212,
+    "Sort": 1,
+    "Effects": [
+      4072212,
+      4072222
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072213": {
+    "Id": 4072213,
+    "Sort": 1,
+    "Effects": [
+      4072213,
+      4072223
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072214": {
+    "Id": 4072214,
+    "Sort": 1,
+    "Effects": [
+      4072214,
+      4072224
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4072215": {
+    "Id": 4072215,
+    "Sort": 1,
+    "Effects": [
+      4072215,
+      4072225
+    ],
+    "Time": 300000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073001": {
+    "Id": 4073001,
+    "Sort": 1,
+    "Effects": [
+      4073001
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073002": {
+    "Id": 4073002,
+    "Sort": 1,
+    "Effects": [
+      4073002
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073003": {
+    "Id": 4073003,
+    "Sort": 1,
+    "Effects": [
+      4073003
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073004": {
+    "Id": 4073004,
+    "Sort": 1,
+    "Effects": [
+      4073004
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073005": {
+    "Id": 4073005,
+    "Sort": 1,
+    "Effects": [
+      4073005
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073006": {
+    "Id": 4073006,
+    "Sort": 1,
+    "Effects": [
+      4073006
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073011": {
+    "Id": 4073011,
+    "Sort": 1,
+    "Effects": [
+      4073011
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073012": {
+    "Id": 4073012,
+    "Sort": 1,
+    "Effects": [
+      4073012
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073013": {
+    "Id": 4073013,
+    "Sort": 1,
+    "Effects": [
+      4073013
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073014": {
+    "Id": 4073014,
+    "Sort": 1,
+    "Effects": [
+      4073014
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073015": {
+    "Id": 4073015,
+    "Sort": 1,
+    "Effects": [
+      4073015
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073016": {
+    "Id": 4073016,
+    "Sort": 1,
+    "Effects": [
+      4073016
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073201": {
+    "Id": 4073201,
+    "Sort": 1,
+    "Effects": [
+      4073201
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073202": {
+    "Id": 4073202,
+    "Sort": 1,
+    "Effects": [
+      4073202
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073203": {
+    "Id": 4073203,
+    "Sort": 1,
+    "Effects": [
+      4073203
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073204": {
+    "Id": 4073204,
+    "Sort": 1,
+    "Effects": [
+      4073204
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "4073205": {
+    "Id": 4073205,
+    "Sort": 1,
+    "Effects": [
+      4073205
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
   "250000001": {
     "Id": 250000001,
     "Sort": 1,
@@ -48417,6 +49987,20 @@
     "ReplaceType": true,
     "ReplaceMode": true
   },
+  "260110513": {
+    "Id": 260110513,
+    "Sort": 1,
+    "Effects": [
+      260110513
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
   "260110521": {
     "Id": 260110521,
     "Sort": 1,
@@ -48651,6 +50235,20 @@
       260111613
     ],
     "Time": -10000,
+    "LaminatedNum": 5,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "260111614": {
+    "Id": 260111614,
+    "Sort": 1,
+    "Effects": [
+      260111614
+    ],
+    "Time": -10000,
     "LaminatedNum": 10,
     "Num": 1,
     "TimeSuperposition": 2,
@@ -48693,7 +50291,21 @@
       260111713
     ],
     "Time": 80000,
-    "LaminatedNum": 999,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "260111714": {
+    "Id": 260111714,
+    "Sort": 1,
+    "Effects": [
+      260111714
+    ],
+    "Time": 80000,
+    "LaminatedNum": 20,
     "Num": 1,
     "TimeSuperposition": 2,
     "Timing": 1,
@@ -49340,6 +50952,21 @@
     "ReplaceType": true,
     "ReplaceMode": true
   },
+  "270010501": {
+    "Id": 270010501,
+    "Sort": 1,
+    "Effects": [
+      270010501,
+      270010502
+    ],
+    "Time": 30000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
   "271001201": {
     "Id": 271001201,
     "Sort": 1,
@@ -49376,6 +51003,510 @@
     ],
     "Time": -10000,
     "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "271002501": {
+    "Id": 271002501,
+    "Sort": 1,
+    "Effects": [
+      271002501
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "271002601": {
+    "Id": 271002601,
+    "Sort": 1,
+    "Effects": [
+      271002601
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "271003501": {
+    "Id": 271003501,
+    "Sort": 1,
+    "Effects": [
+      271003501
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "271003601": {
+    "Id": 271003601,
+    "Sort": 1,
+    "Effects": [
+      271003601
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210101": {
+    "Id": 280210101,
+    "Sort": 1,
+    "Effects": [
+      280210101
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210102": {
+    "Id": 280210102,
+    "Sort": 1,
+    "Effects": [
+      280210102
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210201": {
+    "Id": 280210201,
+    "Sort": 1,
+    "Effects": [
+      280210201
+    ],
+    "Time": -10000,
+    "LaminatedNum": 180,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210301": {
+    "Id": 280210301,
+    "Sort": 1,
+    "Effects": [
+      280210301
+    ],
+    "Time": -10000,
+    "LaminatedNum": 15,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210302": {
+    "Id": 280210302,
+    "Sort": 1,
+    "Effects": [
+      280210302
+    ],
+    "Time": -10000,
+    "LaminatedNum": 99,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280210401": {
+    "Id": 280210401,
+    "Sort": 1,
+    "Effects": [
+      280210401
+    ],
+    "Time": -10000,
+    "LaminatedNum": 300,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220101": {
+    "Id": 280220101,
+    "Sort": 1,
+    "Effects": [
+      280220101
+    ],
+    "Time": -10000,
+    "LaminatedNum": 60,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220102": {
+    "Id": 280220102,
+    "Sort": 1,
+    "Effects": [
+      280220102
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220201": {
+    "Id": 280220201,
+    "Sort": 1,
+    "Effects": [
+      280220201
+    ],
+    "Time": -10000,
+    "LaminatedNum": 30,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220301": {
+    "Id": 280220301,
+    "Sort": 1,
+    "Effects": [
+      280220301
+    ],
+    "Time": 30000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220401": {
+    "Id": 280220401,
+    "Sort": 1,
+    "Effects": [
+      280220401
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280220402": {
+    "Id": 280220402,
+    "Sort": 1,
+    "Effects": [
+      280220402
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280230201": {
+    "Id": 280230201,
+    "Sort": 1,
+    "Effects": [
+      280230201
+    ],
+    "Time": -10000,
+    "LaminatedNum": 30,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280230401": {
+    "Id": 280230401,
+    "Sort": 1,
+    "Effects": [
+      280230401
+    ],
+    "Time": 30000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240101": {
+    "Id": 280240101,
+    "Sort": 1,
+    "Effects": [
+      280240101
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240102": {
+    "Id": 280240102,
+    "Sort": 1,
+    "Effects": [
+      280240102
+    ],
+    "Time": 100000,
+    "LaminatedNum": 10,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240201": {
+    "Id": 280240201,
+    "Sort": 1,
+    "Effects": [
+      280240201
+    ],
+    "Time": -10000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240202": {
+    "Id": 280240202,
+    "Sort": 1,
+    "Effects": [
+      280240202
+    ],
+    "Time": 50000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240203": {
+    "Id": 280240203,
+    "Sort": 1,
+    "Effects": [
+      280240203
+    ],
+    "Time": 20000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240401": {
+    "Id": 280240401,
+    "Sort": 1,
+    "Effects": [
+      280240401
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280240402": {
+    "Id": 280240402,
+    "Sort": 1,
+    "Effects": [
+      280240402
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250101": {
+    "Id": 280250101,
+    "Sort": 1,
+    "Effects": [
+      280250101
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250102": {
+    "Id": 280250102,
+    "Sort": 1,
+    "Effects": [
+      280250102
+    ],
+    "Time": 100000,
+    "LaminatedNum": 1,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250201": {
+    "Id": 280250201,
+    "Sort": 1,
+    "Effects": [
+      280250201
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250202": {
+    "Id": 280250202,
+    "Sort": 1,
+    "Effects": [
+      280250202
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250301": {
+    "Id": 280250301,
+    "Sort": 1,
+    "Effects": [
+      280250301
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250302": {
+    "Id": 280250302,
+    "Sort": 1,
+    "Effects": [
+      280250302
+    ],
+    "Time": -10000,
+    "LaminatedNum": 999,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250401": {
+    "Id": 280250401,
+    "Sort": 1,
+    "Effects": [
+      280250401
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280250402": {
+    "Id": 280250402,
+    "Sort": 1,
+    "Effects": [
+      280250402
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280260101": {
+    "Id": 280260101,
+    "Sort": 1,
+    "Effects": [
+      280260101
+    ],
+    "Time": -10000,
+    "LaminatedNum": 3,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280260301": {
+    "Id": 280260301,
+    "Sort": 1,
+    "Effects": [
+      280260301
+    ],
+    "Time": -10000,
+    "LaminatedNum": 12,
+    "Num": 1,
+    "TimeSuperposition": 2,
+    "Timing": 1,
+    "ReplaceType": true,
+    "ReplaceMode": true
+  },
+  "280260302": {
+    "Id": 280260302,
+    "Sort": 1,
+    "Effects": [
+      280260302
+    ],
+    "Time": -10000,
+    "LaminatedNum": 12,
     "Num": 1,
     "TimeSuperposition": 2,
     "Timing": 1,

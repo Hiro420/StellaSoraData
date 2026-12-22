@@ -661,6 +661,15 @@
     "ScriptPath": "GuideGroup_510",
     "IsActive": true
   },
+  "511": {
+    "Id": 511,
+    "GuideDetectionType": 2,
+    "PassiveMsg": "Guide_Solider_511",
+    "GuidePrepose": 1,
+    "PreposeParams": "[505]",
+    "ScriptPath": "GuideGroup_511",
+    "IsActive": true
+  },
   "521": {
     "Id": 521,
     "GuideDetectionType": 2,

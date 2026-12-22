@@ -1620,6 +1620,36 @@
     "SubNoteSkillGroupId": 4023,
     "SkillScript": "AIScript.Disc.Disc_214023"
   },
+  "214025": {
+    "Id": 214025,
+    "EET": 5,
+    "Tags": [
+      801,
+      808,
+      802
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4025/4025",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21110,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 403,
+    "TransformItemId": 224025,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4025,
+    "SecondarySkillGroupId1": 40251,
+    "SecondarySkillGroupId2": 40252,
+    "SubNoteSkillGroupId": 4025
+  },
   "214026": {
     "Id": 214026,
     "EET": 1,
@@ -1838,6 +1868,66 @@
     "SecondarySkillGroupId2": 40332,
     "SubNoteSkillGroupId": 4033,
     "SkillScript": "AIScript.Disc.Disc_214033"
+  },
+  "214034": {
+    "Id": 214034,
+    "EET": 6,
+    "Tags": [
+      801,
+      810,
+      808
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4034/4034",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21111,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 402,
+    "TransformItemId": 224034,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4034,
+    "SecondarySkillGroupId1": 40341,
+    "SecondarySkillGroupId2": 40342,
+    "SubNoteSkillGroupId": 4034
+  },
+  "214035": {
+    "Id": 214035,
+    "EET": 1,
+    "Tags": [
+      801,
+      807,
+      808
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4035/4035",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21106,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 401,
+    "TransformItemId": 224035,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4035,
+    "SecondarySkillGroupId1": 40351,
+    "SecondarySkillGroupId2": 40352,
+    "SubNoteSkillGroupId": 4035
   },
   "214036": {
     "Id": 214036,
@@ -2960,6 +3050,96 @@
     "SubNoteSkillGroupId": 4062,
     "SkillScript": "AIScript.Disc.Disc_214062"
   },
+  "214063": {
+    "Id": 214063,
+    "EET": 4,
+    "Tags": [
+      801,
+      810,
+      808
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4063/4063",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21109,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 402,
+    "TransformItemId": 224063,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4063,
+    "SecondarySkillGroupId1": 40631,
+    "SecondarySkillGroupId2": 40632,
+    "SubNoteSkillGroupId": 4063
+  },
+  "214064": {
+    "Id": 214064,
+    "EET": 2,
+    "Tags": [
+      801,
+      807,
+      808
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4064/4064",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21107,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 401,
+    "TransformItemId": 224064,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4064,
+    "SecondarySkillGroupId1": 40641,
+    "SecondarySkillGroupId2": 40642,
+    "SubNoteSkillGroupId": 4064
+  },
+  "214065": {
+    "Id": 214065,
+    "EET": 3,
+    "Tags": [
+      801,
+      807,
+      808
+    ],
+    "Visible": true,
+    "Available": true,
+    "CYOSort": 1,
+    "DiscBg": "Disc/4065/4065",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21108,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 403,
+    "TransformItemId": 224065,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4065,
+    "SecondarySkillGroupId1": 40651,
+    "SecondarySkillGroupId2": 40652,
+    "SubNoteSkillGroupId": 4065
+  },
   "214066": {
     "Id": 214066,
     "EET": 5,
@@ -3151,5 +3331,69 @@
     "SecondarySkillGroupId2": 40712,
     "SubNoteSkillGroupId": 4071,
     "SkillScript": "AIScript.Disc.Disc_214071"
+  },
+  "214072": {
+    "Id": 214072,
+    "EET": 4,
+    "Tags": [
+      803,
+      804,
+      823
+    ],
+    "Visible": true,
+    "Available": true,
+    "DiscBg": "Disc/4072/4072",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21051,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 403,
+    "TransformItemId": 224072,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "AVGReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4072,
+    "SecondarySkillGroupId1": 40721,
+    "SecondarySkillGroupId2": 40722,
+    "SubNoteSkillGroupId": 4072,
+    "SkillScript": "AIScript.Disc.Disc_214072"
+  },
+  "214073": {
+    "Id": 214073,
+    "EET": 4,
+    "Tags": [
+      801,
+      803,
+      810
+    ],
+    "Visible": true,
+    "Available": true,
+    "DiscBg": "Disc/4073/4073",
+    "StrengthenGroupId": 41,
+    "AttrBaseGroupId": 21099,
+    "AttrExtraGroupId": 301,
+    "PromoteGroupId": 401,
+    "TransformItemId": 224073,
+    "MaxStarTransformItem": [
+      24,
+      200
+    ],
+    "ReadReward": [
+      2,
+      30
+    ],
+    "MainSkillGroupId": 4073,
+    "SecondarySkillGroupId1": 40731,
+    "SecondarySkillGroupId2": 40732,
+    "SubNoteSkillGroupId": 4073,
+    "SkillScript": "AIScript.Disc.Disc_214073"
   }
 }

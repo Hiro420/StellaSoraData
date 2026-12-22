@@ -362,7 +362,7 @@
     "CharacterId": 156,
     "Skin": 2501008,
     "AIID": 2501008,
-    "Energy": 150,
+    "Energy": 200,
     "InitialEnergy": 70,
     "Recovery": 10.0,
     "Templete": 100020,
@@ -1188,7 +1188,8 @@
     "Support": 101703103,
     "Type": 2,
     "PartnerType": [
-      6
+      6,
+      16
     ],
     "ATKSPD_P": 10000,
     "MovType": 2,
@@ -1882,7 +1883,8 @@
     "Support": 101001702,
     "Type": 1,
     "PartnerType": [
-      5
+      5,
+      25
     ],
     "ATKSPD_P": 10000,
     "MovType": 2,
@@ -2775,7 +2777,7 @@
     "CharacterId": 162,
     "Skin": 2501056,
     "AIID": 2501056,
-    "Energy": 40,
+    "Energy": 80,
     "InitialEnergy": 20,
     "Recovery": 5.0,
     "SkillEndStartRecover": true,
@@ -3081,10 +3083,10 @@
     "AssistSkillAngle": 450000,
     "AssistSkillRadius": 70000,
     "Potential2": [
-      1801101
+      1801102
     ],
     "Potential3": [
-      1801102
+      1801101
     ],
     "StopNormalAttack": true,
     "SearchRadius": 500000,
@@ -3245,7 +3247,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100002": {
     "Id": 100002,
@@ -3276,7 +3279,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100003": {
     "Id": 100003,
@@ -3307,7 +3311,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100004": {
     "Id": 100004,
@@ -3338,7 +3343,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100005": {
     "Id": 100005,
@@ -3369,7 +3375,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100006": {
     "Id": 100006,
@@ -3400,7 +3407,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100007": {
     "Id": 100007,
@@ -3431,7 +3439,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100008": {
     "Id": 100008,
@@ -3462,7 +3471,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100009": {
     "Id": 100009,
@@ -3493,7 +3503,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100010": {
     "Id": 100010,
@@ -3524,7 +3535,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 99,
-    "BlockPriority": 999
+    "BlockPriority": 999,
+    "IsBookHide": true
   },
   "100011": {
     "Id": 100011,
@@ -3555,7 +3567,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 99,
-    "BlockPriority": 999
+    "BlockPriority": 999,
+    "IsBookHide": true
   },
   "100012": {
     "Id": 100012,
@@ -3586,7 +3599,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100013": {
     "Id": 100013,
@@ -3618,7 +3632,8 @@
     "RotAcc": 60000,
     "Weight": 99,
     "BlockPriority": 999,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100014": {
     "Id": 100014,
@@ -3649,7 +3664,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100501": {
     "Id": 100501,
@@ -3680,7 +3696,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 99,
-    "BlockPriority": 999
+    "BlockPriority": 999,
+    "IsBookHide": true
   },
   "100502": {
     "Id": 100502,
@@ -3711,7 +3728,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 99,
-    "BlockPriority": 999
+    "BlockPriority": 999,
+    "IsBookHide": true
   },
   "100503": {
     "Id": 100503,
@@ -3742,7 +3760,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 99,
-    "BlockPriority": 999
+    "BlockPriority": 999,
+    "IsBookHide": true
   },
   "100504": {
     "Id": 100504,
@@ -3773,7 +3792,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 4,
-    "BlockPriority": 3
+    "BlockPriority": 3,
+    "IsBookHide": true
   },
   "100505": {
     "Id": 100505,
@@ -3806,7 +3826,8 @@
     "RotAcc": 60000,
     "Weight": 1,
     "BlockPriority": 2,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100506": {
     "Id": 100506,
@@ -3839,7 +3860,8 @@
     "RotAcc": 60000,
     "Weight": 1,
     "BlockPriority": 2,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   },
   "100507": {
     "Id": 100507,
@@ -3872,7 +3894,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 3,
-    "BlockPriority": 3
+    "BlockPriority": 3,
+    "IsBookHide": true
   },
   "100508": {
     "Id": 100508,
@@ -3905,7 +3928,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "BlockPriority": 2
+    "BlockPriority": 2,
+    "IsBookHide": true
   },
   "100509": {
     "Id": 100509,
@@ -3938,7 +3962,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "BlockPriority": 2
+    "BlockPriority": 2,
+    "IsBookHide": true
   },
   "100510": {
     "Id": 100510,
@@ -3968,7 +3993,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "BlockPriority": 2
+    "BlockPriority": 2,
+    "IsBookHide": true
   },
   "100511": {
     "Id": 100511,
@@ -4001,7 +4027,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 3,
-    "BlockPriority": 3
+    "BlockPriority": 3,
+    "IsBookHide": true
   },
   "100512": {
     "Id": 100512,
@@ -4034,7 +4061,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 1,
-    "BlockPriority": 2
+    "BlockPriority": 2,
+    "IsBookHide": true
   },
   "100513": {
     "Id": 100513,
@@ -4065,7 +4093,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 4,
-    "BlockPriority": 3
+    "BlockPriority": 3,
+    "IsBookHide": true
   },
   "100514": {
     "Id": 100514,
@@ -4096,7 +4125,8 @@
     "RotSpd": 3000000,
     "RotAcc": 60000,
     "Weight": 4,
-    "BlockPriority": 3
+    "BlockPriority": 3,
+    "IsBookHide": true
   },
   "100515": {
     "Id": 100515,
@@ -4128,6 +4158,7 @@
     "RotAcc": 60000,
     "Weight": 99,
     "BlockPriority": 999,
-    "HideBlood": true
+    "HideBlood": true,
+    "IsBookHide": true
   }
 }

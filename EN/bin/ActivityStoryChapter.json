@@ -2,7 +2,7 @@
   "2010102": {
     "Id": 2010102,
     "ChapterId": 20101,
-    "SortOrder": 101,
+    "SortOrder": 301,
     "ActivityGroupType": 2,
     "Title": "ActivityStoryChapter.2010102.1",
     "StoryTime": "ActivityStoryChapter.2010102.2",
@@ -19,7 +19,7 @@
   "1010402": {
     "Id": 1010402,
     "ChapterId": 10104,
-    "SortOrder": 401,
+    "SortOrder": 302,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1010402.1",
     "StoryTime": "ActivityStoryChapter.1010402.2",
@@ -36,7 +36,7 @@
   "1010502": {
     "Id": 1010502,
     "ChapterId": 10105,
-    "SortOrder": 301,
+    "SortOrder": 101,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1010502.1",
     "StoryTime": "ActivityStoryChapter.1010502.2",
@@ -70,7 +70,7 @@
   "1010702": {
     "Id": 1010702,
     "ChapterId": 10107,
-    "SortOrder": 302,
+    "SortOrder": 103,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1010702.1",
     "StoryTime": "ActivityStoryChapter.1010702.2",
@@ -87,7 +87,7 @@
   "1010802": {
     "Id": 1010802,
     "ChapterId": 10108,
-    "SortOrder": 103,
+    "SortOrder": 104,
     "PersonalityId": 1,
     "ActivityGroupType": 1,
     "IsPersonalityTouchMainline": true,
@@ -123,7 +123,7 @@
   "1010902": {
     "Id": 1010902,
     "ChapterId": 10109,
-    "SortOrder": 104,
+    "SortOrder": 105,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1010902.1",
     "StoryTime": "ActivityStoryChapter.1010902.2",
@@ -177,7 +177,7 @@
   "1011102": {
     "Id": 1011102,
     "ChapterId": 10111,
-    "SortOrder": 105,
+    "SortOrder": 106,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1011102.1",
     "StoryTime": "ActivityStoryChapter.1011102.2",
@@ -194,7 +194,7 @@
   "1011302": {
     "Id": 1011302,
     "ChapterId": 10113,
-    "SortOrder": 106,
+    "SortOrder": 204,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1011302.1",
     "StoryTime": "ActivityStoryChapter.1011302.2",
@@ -211,18 +211,35 @@
   "1011402": {
     "Id": 1011402,
     "ChapterId": 10114,
-    "SortOrder": 107,
+    "SortOrder": 401,
     "ActivityGroupType": 1,
     "Title": "ActivityStoryChapter.1011402.1",
     "StoryTime": "ActivityStoryChapter.1011402.2",
     "StoryLineId": 4,
     "PrevChapterType": 1,
-    "PrevChapterId": 10,
+    "PrevChapterId": 8,
     "HandBookId": 31401,
     "IconRes1": "Icon/ActivityReview/zs_10114_title_logo_lang",
     "IconRes2": "Icon/ActivityReview/ep_event_10114_icon",
     "IconRes3": "Icon/ActivityReview/ep_event_10114_bg",
     "Banner": "Icon/ActivityReview/ep_event_10114_banner",
     "PanelId": 593
+  },
+  "2010502": {
+    "Id": 2010502,
+    "ChapterId": 20105,
+    "SortOrder": 501,
+    "ActivityGroupType": 2,
+    "Title": "ActivityStoryChapter.2010502.1",
+    "StoryTime": "ActivityStoryChapter.2010502.2",
+    "StoryLineId": 5,
+    "PrevChapterType": 1,
+    "PrevChapterId": 4,
+    "HandBookId": 31501,
+    "IconRes1": "Icon/ActivityReview/zs_20105_title_logo_lang",
+    "IconRes2": "Icon/ActivityReview/ep_event_20105_icon",
+    "IconRes3": "Icon/ActivityReview/ep_event_20105_bg",
+    "Banner": "Icon/ActivityReview/ep_event_20105_banner",
+    "PanelId": 618
   }
 }

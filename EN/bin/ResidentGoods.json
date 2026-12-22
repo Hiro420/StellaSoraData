@@ -440,6 +440,7 @@
     "MaximumLimit": 6,
     "CurrencyItemId": 34,
     "Price": 200,
+    "DownShelfTime": "2027-01-01T04:00:00+08:00",
     "DisplayMode": 1
   },
   "409": {
@@ -531,6 +532,20 @@
     "MaximumLimit": 5,
     "CurrencyItemId": 34,
     "Price": 2000,
+    "DisplayMode": 1
+  },
+  "416": {
+    "Id": 416,
+    "Name": "ResidentGoods.416.1",
+    "Desc": "ResidentGoods.416.2",
+    "ShopId": 3,
+    "SaleNumber": 8,
+    "ItemId": 82011,
+    "ItemQuantity": 1,
+    "MaximumLimit": 6,
+    "CurrencyItemId": 34,
+    "Price": 200,
+    "UpShelfTime": "2027-01-01T04:00:00+08:00",
     "DisplayMode": 1
   },
   "501": {
@@ -1063,6 +1078,62 @@
     "UpShelfTime": "2026-11-17T12:00:00+08:00",
     "DisplayMode": 1
   },
+  "10220": {
+    "Id": 10220,
+    "Name": "ResidentGoods.10220.1",
+    "Desc": "ResidentGoods.10220.2",
+    "ShopId": 102,
+    "SaleNumber": 119,
+    "ItemId": 214047,
+    "ItemQuantity": 1,
+    "MaximumLimit": 1,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2026-12-22T12:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10221": {
+    "Id": 10221,
+    "Name": "ResidentGoods.10221.1",
+    "Desc": "ResidentGoods.10221.2",
+    "ShopId": 102,
+    "SaleNumber": 120,
+    "ItemId": 224047,
+    "ItemQuantity": 1,
+    "MaximumLimit": 5,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2026-12-22T12:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10222": {
+    "Id": 10222,
+    "Name": "ResidentGoods.10222.1",
+    "Desc": "ResidentGoods.10222.2",
+    "ShopId": 102,
+    "SaleNumber": 121,
+    "ItemId": 214052,
+    "ItemQuantity": 1,
+    "MaximumLimit": 1,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2027-01-05T12:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10223": {
+    "Id": 10223,
+    "Name": "ResidentGoods.10223.1",
+    "Desc": "ResidentGoods.10223.2",
+    "ShopId": 102,
+    "SaleNumber": 122,
+    "ItemId": 224052,
+    "ItemQuantity": 1,
+    "MaximumLimit": 5,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2027-01-05T12:00:00+08:00",
+    "DisplayMode": 1
+  },
   "10224": {
     "Id": 10224,
     "Name": "ResidentGoods.10224.1",
@@ -1089,6 +1160,47 @@
     "CurrencyItemId": 41,
     "Price": 800,
     "UpShelfTime": "2026-12-04T12:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10226": {
+    "Id": 10226,
+    "Name": "ResidentGoods.10226.1",
+    "Desc": "ResidentGoods.10226.2",
+    "ShopId": 102,
+    "SaleNumber": 117,
+    "ItemId": 214050,
+    "ItemQuantity": 1,
+    "MaximumLimit": 1,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2026-12-01T11:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10227": {
+    "Id": 10227,
+    "Name": "ResidentGoods.10227.1",
+    "Desc": "ResidentGoods.10227.2",
+    "ShopId": 102,
+    "SaleNumber": 118,
+    "ItemId": 224050,
+    "ItemQuantity": 1,
+    "MaximumLimit": 5,
+    "CurrencyItemId": 41,
+    "Price": 800,
+    "UpShelfTime": "2026-12-01T11:00:00+08:00",
+    "DisplayMode": 1
+  },
+  "10228": {
+    "Id": 10228,
+    "Name": "ResidentGoods.10228.1",
+    "Desc": "ResidentGoods.10228.2",
+    "ShopId": 102,
+    "SaleNumber": 4,
+    "ItemId": 710019,
+    "ItemQuantity": 1,
+    "MaximumLimit": 1,
+    "CurrencyItemId": 41,
+    "Price": 300,
     "DisplayMode": 1
   }
 }

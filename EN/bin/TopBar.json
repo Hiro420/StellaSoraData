@@ -1566,8 +1566,60 @@
     "Title": "TopBar.BuildGeneratorPanel.1",
     "Coin": true
   },
+  "GingerbreadPanel_400021": {
+    "Id": "GingerbreadPanel_400021",
+    "Title": "TopBar.GingerbreadPanel_400021.1",
+    "EntryId": 401101
+  },
   "InfinityTowerSeasonSelectTower": {
     "Id": "InfinityTowerSeasonSelectTower",
     "Title": "TopBar.InfinityTowerSeasonSelectTower.1"
+  },
+  "ActivityLevelsSelectPanel_20105": {
+    "Id": "ActivityLevelsSelectPanel_20105",
+    "Title": "TopBar.ActivityLevelsSelectPanel_20105.1",
+    "Energy": true
+  },
+  "TrainingTeamPanel": {
+    "Id": "TrainingTeamPanel",
+    "Title": "TopBar.TrainingTeamPanel.1"
+  },
+  "TrainingBuildDetailPanel": {
+    "Id": "TrainingBuildDetailPanel",
+    "Title": "TopBar.TrainingBuildDetailPanel.1",
+    "HideHome": true
+  },
+  "TrainingCharacterDetailPanel": {
+    "Id": "TrainingCharacterDetailPanel",
+    "Title": "TopBar.TrainingCharacterDetailPanel.1",
+    "HideHome": true
+  },
+  "XmasSuspectPanel": {
+    "Id": "XmasSuspectPanel",
+    "Title": "TopBar.XmasSuspectPanel.1",
+    "Coin": true,
+    "CoinIds": [
+      73120
+    ]
+  },
+  "Task_20105": {
+    "Id": "Task_20105",
+    "Title": "TopBar.Task_20105.1",
+    "Coin": true,
+    "CoinIds": [
+      73120
+    ]
+  },
+  "Shop_20105": {
+    "Id": "Shop_20105",
+    "Title": "TopBar.Shop_20105.1",
+    "Coin": true,
+    "CoinIds": [
+      73120
+    ]
+  },
+  "XmasSuspectStory_20105": {
+    "Id": "XmasSuspectStory_20105",
+    "Title": "TopBar.XmasSuspectStory_20105.1"
   }
 }
